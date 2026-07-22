@@ -1,0 +1,8002 @@
+[
+  {
+    "id": 1,
+    "titulo": "A Light in the Attic",
+    "precio": 51.77,
+    "categoria": "Poetry",
+    "rating": 3,
+    "autor": "Shel Silverstein"
+  },
+  {
+    "id": 2,
+    "titulo": "Tipping the Velvet",
+    "precio": 53.74,
+    "categoria": "Historical Fiction",
+    "rating": 1,
+    "autor": "Sarah Waters"
+  },
+  {
+    "id": 3,
+    "titulo": "Soumission",
+    "precio": 50.1,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Michel Houellebecq"
+  },
+  {
+    "id": 4,
+    "titulo": "Sharp Objects",
+    "precio": 47.82,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": "Gillian Flynn"
+  },
+  {
+    "id": 5,
+    "titulo": "Sapiens: A Brief History of Humankind",
+    "precio": 54.23,
+    "categoria": "History",
+    "rating": 5,
+    "autor": "BookNation"
+  },
+  {
+    "id": 6,
+    "titulo": "The Requiem Red",
+    "precio": 22.65,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Brynn Chapman"
+  },
+  {
+    "id": 7,
+    "titulo": "The Dirty Little Secrets of Getting Your Dream Job",
+    "precio": 33.34,
+    "categoria": "Business",
+    "rating": 4,
+    "autor": "Don Raskin"
+  },
+  {
+    "id": 8,
+    "titulo": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+    "precio": 17.93,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 9,
+    "titulo": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+    "precio": 22.6,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "BookNation"
+  },
+  {
+    "id": 10,
+    "titulo": "The Black Maria",
+    "precio": 52.15,
+    "categoria": "Poetry",
+    "rating": 1,
+    "autor": "Aracelis Girmay"
+  },
+  {
+    "id": 11,
+    "titulo": "Starving Hearts (Triangular Trade Trilogy, #1)",
+    "precio": 13.99,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 12,
+    "titulo": "Shakespeare's Sonnets",
+    "precio": 20.66,
+    "categoria": "Poetry",
+    "rating": 4,
+    "autor": "James Schiffer"
+  },
+  {
+    "id": 13,
+    "titulo": "Set Me Free",
+    "precio": 17.46,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Denise Robins"
+  },
+  {
+    "id": 14,
+    "titulo": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+    "precio": 52.29,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": "Bryan Lee O'Malley"
+  },
+  {
+    "id": 15,
+    "titulo": "Rip it Up and Start Again",
+    "precio": 35.02,
+    "categoria": "Music",
+    "rating": 5,
+    "autor": "Simon Reynolds"
+  },
+  {
+    "id": 16,
+    "titulo": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+    "precio": 57.25,
+    "categoria": "Music",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 17,
+    "titulo": "Olio",
+    "precio": 23.88,
+    "categoria": "Poetry",
+    "rating": 1,
+    "autor": "Tyehimba Jess"
+  },
+  {
+    "id": 18,
+    "titulo": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+    "precio": 37.59,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 19,
+    "titulo": "Libertarianism for Beginners",
+    "precio": 51.33,
+    "categoria": "Politics",
+    "rating": 2,
+    "autor": "Todd Seavey"
+  },
+  {
+    "id": 20,
+    "titulo": "It's Only the Himalayas",
+    "precio": 45.17,
+    "categoria": "Travel",
+    "rating": 2,
+    "autor": "S. Bedford"
+  },
+  {
+    "id": 21,
+    "titulo": "In Her Wake",
+    "precio": 12.84,
+    "categoria": "Thriller",
+    "rating": 1,
+    "autor": "Amanda Jennings"
+  },
+  {
+    "id": 22,
+    "titulo": "How Music Works",
+    "precio": 37.32,
+    "categoria": "Music",
+    "rating": 2,
+    "autor": "David Byrne"
+  },
+  {
+    "id": 23,
+    "titulo": "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",
+    "precio": 30.52,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 24,
+    "titulo": "Chase Me (Paris Nights #2)",
+    "precio": 25.27,
+    "categoria": "Romance",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 25,
+    "titulo": "Black Dust",
+    "precio": 34.53,
+    "categoria": "Romance",
+    "rating": 5,
+    "autor": "Adrian Phoenix"
+  },
+  {
+    "id": 26,
+    "titulo": "Birdsong: A Story in Pictures",
+    "precio": 54.64,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 27,
+    "titulo": "America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana",
+    "precio": 22.5,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 28,
+    "titulo": "Aladdin and His Wonderful Lamp",
+    "precio": 53.13,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Arthur Michell Ransome"
+  },
+  {
+    "id": 29,
+    "titulo": "Worlds Elsewhere: Journeys Around Shakespeareâs Globe",
+    "precio": 40.3,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 30,
+    "titulo": "Wall and Piece",
+    "precio": 44.18,
+    "categoria": "Art",
+    "rating": 4,
+    "autor": "Banksy"
+  },
+  {
+    "id": 31,
+    "titulo": "The Four Agreements: A Practical Guide to Personal Freedom",
+    "precio": 17.66,
+    "categoria": "Spirituality",
+    "rating": 5,
+    "autor": "Ruiz, Miguel, 1952-"
+  },
+  {
+    "id": 32,
+    "titulo": "The Five Love Languages: How to Express Heartfelt Commitment to Your Mate",
+    "precio": 31.05,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 33,
+    "titulo": "The Elephant Tree",
+    "precio": 23.82,
+    "categoria": "Thriller",
+    "rating": 5,
+    "autor": "R. D. Ronald"
+  },
+  {
+    "id": 34,
+    "titulo": "The Bear and the Piano",
+    "precio": 36.89,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "David Litchfield"
+  },
+  {
+    "id": 35,
+    "titulo": "Sophie's World",
+    "precio": 15.94,
+    "categoria": "Philosophy",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 36,
+    "titulo": "Penny Maybe",
+    "precio": 33.29,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Kathleen Martin"
+  },
+  {
+    "id": 37,
+    "titulo": "Maude (1883-1993):She Grew Up with the country",
+    "precio": 18.02,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 38,
+    "titulo": "In a Dark, Dark Wood",
+    "precio": 19.63,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": "Ruth Ware"
+  },
+  {
+    "id": 39,
+    "titulo": "Behind Closed Doors",
+    "precio": 52.22,
+    "categoria": "Thriller",
+    "rating": 4,
+    "autor": "Jane Donnelly"
+  },
+  {
+    "id": 40,
+    "titulo": "You can't bury them all: Poems",
+    "precio": 33.63,
+    "categoria": "Poetry",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 41,
+    "titulo": "Slow States of Collapse: Poems",
+    "precio": 57.31,
+    "categoria": "Poetry",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 42,
+    "titulo": "Reasons to Stay Alive",
+    "precio": 26.41,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Matt Haig"
+  },
+  {
+    "id": 43,
+    "titulo": "Private Paris (Private #10)",
+    "precio": 47.61,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "James Patterson"
+  },
+  {
+    "id": 44,
+    "titulo": "#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.",
+    "precio": 23.11,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 45,
+    "titulo": "Without Borders (Wanderlove #1)",
+    "precio": 45.07,
+    "categoria": "New Adult",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 46,
+    "titulo": "When We Collided",
+    "precio": 31.77,
+    "categoria": "Contemporary",
+    "rating": 1,
+    "autor": "Emery Lord"
+  },
+  {
+    "id": 47,
+    "titulo": "We Love You, Charlie Freeman",
+    "precio": 50.27,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Kaitlyn Greenidge"
+  },
+  {
+    "id": 48,
+    "titulo": "Untitled Collection: Sabbath Poems 2014",
+    "precio": 14.27,
+    "categoria": "Poetry",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 49,
+    "titulo": "Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",
+    "precio": 44.18,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 50,
+    "titulo": "Unicorn Tracks",
+    "precio": 18.78,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": "Julia Ember"
+  },
+  {
+    "id": 51,
+    "titulo": "Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",
+    "precio": 25.52,
+    "categoria": "History",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 52,
+    "titulo": "Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)",
+    "precio": 16.28,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 53,
+    "titulo": "Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity",
+    "precio": 31.12,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 54,
+    "titulo": "This One Summer",
+    "precio": 19.49,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": "Mariko Tamaki"
+  },
+  {
+    "id": 55,
+    "titulo": "Thirst",
+    "precio": 17.27,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Varsha Bajaj"
+  },
+  {
+    "id": 56,
+    "titulo": "The Torch Is Passed: A Harding Family Story",
+    "precio": 19.09,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 57,
+    "titulo": "The Secret of Dreadwillow Carse",
+    "precio": 56.13,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "Brian Farrey"
+  },
+  {
+    "id": 58,
+    "titulo": "The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",
+    "precio": 56.41,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": "Ree Drummond"
+  },
+  {
+    "id": 59,
+    "titulo": "The Past Never Ends",
+    "precio": 56.5,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": "Jackson Burnett"
+  },
+  {
+    "id": 60,
+    "titulo": "The Natural History of Us (The Fine Art of Pretending #2)",
+    "precio": 45.22,
+    "categoria": "Young Adult",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 61,
+    "titulo": "The Nameless City (The Nameless City #1)",
+    "precio": 38.16,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": "Faith Erin Hicks"
+  },
+  {
+    "id": 62,
+    "titulo": "The Murder That Never Was (Forensic Instincts #5)",
+    "precio": 54.11,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 63,
+    "titulo": "The Most Perfect Thing: Inside (and Outside) a Bird's Egg",
+    "precio": 42.96,
+    "categoria": "Science",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 64,
+    "titulo": "The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",
+    "precio": 23.89,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 65,
+    "titulo": "The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing",
+    "precio": 16.77,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Worth Books Staff"
+  },
+  {
+    "id": 66,
+    "titulo": "The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",
+    "precio": 20.59,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 67,
+    "titulo": "The Gutsy Girl: Escapades for Your Life of Epic Adventure",
+    "precio": 37.13,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 68,
+    "titulo": "The Electric Pencil: Drawings from Inside State Hospital No. 3",
+    "precio": 56.06,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 69,
+    "titulo": "The Death of Humanity: and the Case for Life",
+    "precio": 58.11,
+    "categoria": "Philosophy",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 70,
+    "titulo": "The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",
+    "precio": 49.05,
+    "categoria": "Health",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 71,
+    "titulo": "The Art Forger",
+    "precio": 40.76,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Eric Hebborn"
+  },
+  {
+    "id": 72,
+    "titulo": "The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind",
+    "precio": 19.73,
+    "categoria": "History",
+    "rating": 1,
+    "autor": "A. C. Grayling"
+  },
+  {
+    "id": 73,
+    "titulo": "The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution",
+    "precio": 32.24,
+    "categoria": "Spirituality",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 74,
+    "titulo": "Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up",
+    "precio": 41.83,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 75,
+    "titulo": "Soul Reader",
+    "precio": 39.58,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "David Brackett"
+  },
+  {
+    "id": 76,
+    "titulo": "Security",
+    "precio": 39.25,
+    "categoria": "Horror",
+    "rating": 2,
+    "autor": "Benjamin Graham"
+  },
+  {
+    "id": 77,
+    "titulo": "Saga, Volume 6 (Saga (Collected Editions) #6)",
+    "precio": 25.02,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 78,
+    "titulo": "Saga, Volume 5 (Saga (Collected Editions) #5)",
+    "precio": 51.04,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 79,
+    "titulo": "Reskilling America: Learning to Labor in the Twenty-First Century",
+    "precio": 19.83,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 80,
+    "titulo": "Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",
+    "precio": 50.4,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 81,
+    "titulo": "Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",
+    "precio": 13.61,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 82,
+    "titulo": "Princess Between Worlds (Wide-Awake Princess #5)",
+    "precio": 13.34,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 83,
+    "titulo": "Pop Gun War, Volume 1: Gift",
+    "precio": 18.97,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 84,
+    "titulo": "Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",
+    "precio": 36.28,
+    "categoria": "History",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 85,
+    "titulo": "Patience",
+    "precio": 10.16,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": "Isabel Miller"
+  },
+  {
+    "id": 86,
+    "titulo": "Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",
+    "precio": 15.44,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 87,
+    "titulo": "orange: The Complete Collection 1 (orange: The Complete Collection #1)",
+    "precio": 48.41,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 88,
+    "titulo": "Online Marketing for Busy Authors: A Step-By-Step Guide",
+    "precio": 46.35,
+    "categoria": "Self Help",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 89,
+    "titulo": "On a Midnight Clear",
+    "precio": 14.07,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Bruce Hammack"
+  },
+  {
+    "id": 90,
+    "titulo": "Obsidian (Lux #1)",
+    "precio": 14.86,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": "Jennifer L. Armentrout"
+  },
+  {
+    "id": 91,
+    "titulo": "My Paris Kitchen: Recipes and Stories",
+    "precio": 33.37,
+    "categoria": "Food and Drink",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 92,
+    "titulo": "Masks and Shadows",
+    "precio": 56.4,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "Stephanie Burgis"
+  },
+  {
+    "id": 93,
+    "titulo": "Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",
+    "precio": 14.02,
+    "categoria": "Food and Drink",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 94,
+    "titulo": "Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",
+    "precio": 46.91,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 95,
+    "titulo": "Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",
+    "precio": 45.61,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 96,
+    "titulo": "Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12)",
+    "precio": 19.92,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 97,
+    "titulo": "Layered: Baking, Building, and Styling Spectacular Cakes",
+    "precio": 40.11,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 98,
+    "titulo": "Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners)",
+    "precio": 53.9,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 99,
+    "titulo": "Join",
+    "precio": 35.67,
+    "categoria": "Science Fiction",
+    "rating": 5,
+    "autor": "Johanna Lindsey"
+  },
+  {
+    "id": 100,
+    "titulo": "In the Country We Love: My Family Divided",
+    "precio": 22.0,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 101,
+    "titulo": "Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine",
+    "precio": 57.36,
+    "categoria": "Science",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 102,
+    "titulo": "I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",
+    "precio": 29.17,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 103,
+    "titulo": "I am a Hero Omnibus Volume 1",
+    "precio": 54.63,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 104,
+    "titulo": "How to Be Miserable: 40 Strategies You Already Use",
+    "precio": 46.03,
+    "categoria": "Self Help",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 105,
+    "titulo": "Her Backup Boyfriend (The Sorensen Family #1)",
+    "precio": 33.97,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 106,
+    "titulo": "Giant Days, Vol. 2 (Giant Days #5-8)",
+    "precio": 22.11,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": "John Allison"
+  },
+  {
+    "id": 107,
+    "titulo": "Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton",
+    "precio": 29.69,
+    "categoria": "Historical Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 108,
+    "titulo": "First and First (Five Boroughs #3)",
+    "precio": 15.97,
+    "categoria": "Romance",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 109,
+    "titulo": "Fifty Shades Darker (Fifty Shades #2)",
+    "precio": 21.96,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": "E. L. James"
+  },
+  {
+    "id": 110,
+    "titulo": "Everydata: The Misinformation Hidden in the Little Data You Consume Every Day",
+    "precio": 54.35,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 111,
+    "titulo": "Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",
+    "precio": 37.97,
+    "categoria": "Religion",
+    "rating": 2,
+    "autor": "Brad Warner"
+  },
+  {
+    "id": 112,
+    "titulo": "Danganronpa Volume 1",
+    "precio": 51.99,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 113,
+    "titulo": "Crown of Midnight (Throne of Glass #2)",
+    "precio": 43.29,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": "Sarah J. Maas"
+  },
+  {
+    "id": 114,
+    "titulo": "Codename Baboushka, Volume 1: The Conclave of Death",
+    "precio": 36.72,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 115,
+    "titulo": "Camp Midnight",
+    "precio": 17.08,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": "Steven T. Seagle"
+  },
+  {
+    "id": 116,
+    "titulo": "Call the Nurse: True Stories of a Country Nurse on a Scottish Isle",
+    "precio": 29.14,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 117,
+    "titulo": "Burning",
+    "precio": 28.81,
+    "categoria": "Young Adult",
+    "rating": 3,
+    "autor": "William Gibson"
+  },
+  {
+    "id": 118,
+    "titulo": "Bossypants",
+    "precio": 49.46,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Tina Fey"
+  },
+  {
+    "id": 119,
+    "titulo": "Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions))",
+    "precio": 37.92,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 120,
+    "titulo": "Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",
+    "precio": 28.09,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "Gene Luen Yang"
+  },
+  {
+    "id": 121,
+    "titulo": "Algorithms to Live By: The Computer Science of Human Decisions",
+    "precio": 30.81,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 122,
+    "titulo": "A World of Flavor: Your Gluten Free Passport",
+    "precio": 42.95,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 123,
+    "titulo": "A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations",
+    "precio": 56.76,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 124,
+    "titulo": "A Murder in Time",
+    "precio": 16.64,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": "Julie McElwain"
+  },
+  {
+    "id": 125,
+    "titulo": "A Flight of Arrows (The Pathfinders #2)",
+    "precio": 55.53,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 126,
+    "titulo": "A Fierce and Subtle Poison",
+    "precio": 28.13,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "Samantha Mabry"
+  },
+  {
+    "id": 127,
+    "titulo": "A Court of Thorns and Roses (A Court of Thorns and Roses #1)",
+    "precio": 52.37,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": "Sarah J. Maas"
+  },
+  {
+    "id": 128,
+    "titulo": "(Un)Qualified: How God Uses Broken People to Do Big Things",
+    "precio": 54.0,
+    "categoria": "Christian",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 129,
+    "titulo": "You Are What You Love: The Spiritual Power of Habit",
+    "precio": 21.87,
+    "categoria": "Religion",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 130,
+    "titulo": "William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4)",
+    "precio": 43.3,
+    "categoria": "Science Fiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 131,
+    "titulo": "Tuesday Nights in 1980",
+    "precio": 21.04,
+    "categoria": "Fiction",
+    "rating": 2,
+    "autor": "Molly Prentiss"
+  },
+  {
+    "id": 132,
+    "titulo": "Tracing Numbers on a Train",
+    "precio": 41.6,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "James McDonald"
+  },
+  {
+    "id": 133,
+    "titulo": "Throne of Glass (Throne of Glass #1)",
+    "precio": 35.07,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": "Sarah J. Maas"
+  },
+  {
+    "id": 134,
+    "titulo": "Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History",
+    "precio": 59.64,
+    "categoria": "History",
+    "rating": 1,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 135,
+    "titulo": "Thirteen Reasons Why",
+    "precio": 52.72,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Jay Asher"
+  },
+  {
+    "id": 136,
+    "titulo": "The White Cat and the Monk: A Retelling of the Poem âPangur BÃ¡nâ",
+    "precio": 58.08,
+    "categoria": "Childrens",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 137,
+    "titulo": "The Wedding Dress",
+    "precio": 24.12,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": "Danielle Steel"
+  },
+  {
+    "id": 138,
+    "titulo": "The Vacationers",
+    "precio": 42.15,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Emma Straub"
+  },
+  {
+    "id": 139,
+    "titulo": "The Third Wave: An Entrepreneurâs Vision of the Future",
+    "precio": 12.61,
+    "categoria": "Business",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 140,
+    "titulo": "The Stranger",
+    "precio": 17.44,
+    "categoria": "Philosophy",
+    "rating": 4,
+    "autor": "Mark Twain"
+  },
+  {
+    "id": 141,
+    "titulo": "The Shadow Hero (The Shadow Hero)",
+    "precio": 33.14,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": "David A. Gemmell"
+  },
+  {
+    "id": 142,
+    "titulo": "The Secret (The Secret #1)",
+    "precio": 27.37,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "The Secret The Secret Footballer"
+  },
+  {
+    "id": 143,
+    "titulo": "The Regional Office Is Under Attack!",
+    "precio": 51.36,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Manuel Gonzales"
+  },
+  {
+    "id": 144,
+    "titulo": "The Psychopath Test: A Journey Through the Madness Industry",
+    "precio": 36.0,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 145,
+    "titulo": "The Project",
+    "precio": 10.65,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": "Graeme Simsion"
+  },
+  {
+    "id": 146,
+    "titulo": "The Power of Now: A Guide to Spiritual Enlightenment",
+    "precio": 43.54,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 147,
+    "titulo": "The Omnivore's Dilemma: A Natural History of Four Meals",
+    "precio": 38.21,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 148,
+    "titulo": "The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us",
+    "precio": 37.34,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 149,
+    "titulo": "The Murder of Roger Ackroyd (Hercule Poirot #4)",
+    "precio": 44.1,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 150,
+    "titulo": "The Mistake (Off-Campus #2)",
+    "precio": 43.29,
+    "categoria": "New Adult",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 151,
+    "titulo": "The Matchmaker's Playbook (Wingmen Inc. #1)",
+    "precio": 55.85,
+    "categoria": "New Adult",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 152,
+    "titulo": "The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking",
+    "precio": 37.6,
+    "categoria": "Food and Drink",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 153,
+    "titulo": "The Long Shadow of Small Ghosts: Murder and Memory in an American City",
+    "precio": 10.97,
+    "categoria": "Crime",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 154,
+    "titulo": "The Kite Runner",
+    "precio": 41.82,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Khaled Hosseini"
+  },
+  {
+    "id": 155,
+    "titulo": "The House by the Lake",
+    "precio": 36.95,
+    "categoria": "Historical Fiction",
+    "rating": 1,
+    "autor": "Eleanor Farnes"
+  },
+  {
+    "id": 156,
+    "titulo": "The Glittering Court (The Glittering Court #1)",
+    "precio": 44.28,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": "Richelle Mead"
+  },
+  {
+    "id": 157,
+    "titulo": "The Girl on the Train",
+    "precio": 55.02,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Paula Hawkins"
+  },
+  {
+    "id": 158,
+    "titulo": "The Genius of Birds",
+    "precio": 17.24,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Jennifer Ackerman"
+  },
+  {
+    "id": 159,
+    "titulo": "The Emerald Mystery",
+    "precio": 23.15,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "j. a. lath"
+  },
+  {
+    "id": 160,
+    "titulo": "The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First",
+    "precio": 41.25,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": "Jory John"
+  },
+  {
+    "id": 161,
+    "titulo": "The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.",
+    "precio": 32.0,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 162,
+    "titulo": "The Artist's Way: A Spiritual Path to Higher Creativity",
+    "precio": 38.49,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 163,
+    "titulo": "The Art of War",
+    "precio": 33.34,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "孙武 (Sun Tzu)"
+  },
+  {
+    "id": 164,
+    "titulo": "The Argonauts",
+    "precio": 10.93,
+    "categoria": "Autobiography",
+    "rating": 2,
+    "autor": "Maggie Nelson"
+  },
+  {
+    "id": 165,
+    "titulo": "The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job",
+    "precio": 27.55,
+    "categoria": "Business",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 166,
+    "titulo": "Suddenly in Love (Lake Haven #1)",
+    "precio": 55.99,
+    "categoria": "Romance",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 167,
+    "titulo": "Something More Than This",
+    "precio": 16.24,
+    "categoria": "Romance",
+    "rating": 4,
+    "autor": "Barbie Bohrman"
+  },
+  {
+    "id": 168,
+    "titulo": "Soft Apocalypse",
+    "precio": 26.12,
+    "categoria": "Science Fiction",
+    "rating": 2,
+    "autor": "Will McIntosh"
+  },
+  {
+    "id": 169,
+    "titulo": "So You've Been Publicly Shamed",
+    "precio": 12.23,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Jon Ronson"
+  },
+  {
+    "id": 170,
+    "titulo": "Shoe Dog: A Memoir by the Creator of NIKE",
+    "precio": 23.99,
+    "categoria": "Business",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 171,
+    "titulo": "Shobu Samurai, Project Aryoku (#3)",
+    "precio": 29.06,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 172,
+    "titulo": "Secrets and Lace (Fatal Hearts #1)",
+    "precio": 20.27,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 173,
+    "titulo": "Scarlett Epstein Hates It Here",
+    "precio": 43.55,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Anna Breslaw"
+  },
+  {
+    "id": 174,
+    "titulo": "Romero and Juliet: A Tragic Tale of Love and Zombies",
+    "precio": 36.94,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 175,
+    "titulo": "Redeeming Love",
+    "precio": 20.47,
+    "categoria": "Christian Fiction",
+    "rating": 5,
+    "autor": "Francine Rivers"
+  },
+  {
+    "id": 176,
+    "titulo": "Poses for Artists Volume 1 - Dynamic and Sitting Poses: An Essential Reference for Figure Drawing and the Human Form",
+    "precio": 41.06,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 177,
+    "titulo": "Poems That Make Grown Women Cry",
+    "precio": 14.19,
+    "categoria": "Poetry",
+    "rating": 4,
+    "autor": "Anthony Holden"
+  },
+  {
+    "id": 178,
+    "titulo": "Nightingale, Sing",
+    "precio": 38.28,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Marjorie Warby"
+  },
+  {
+    "id": 179,
+    "titulo": "Night Sky with Exit Wounds",
+    "precio": 41.05,
+    "categoria": "Poetry",
+    "rating": 1,
+    "autor": "Ocean Vuong"
+  },
+  {
+    "id": 180,
+    "titulo": "Mrs. Houdini",
+    "precio": 30.25,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": "Victoria Kelly"
+  },
+  {
+    "id": 181,
+    "titulo": "Modern Romance",
+    "precio": 28.26,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": "Aziz Ansari"
+  },
+  {
+    "id": 182,
+    "titulo": "Miss Peregrineâs Home for Peculiar Children (Miss Peregrineâs Peculiar Children #1)",
+    "precio": 10.76,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 183,
+    "titulo": "Louisa: The Extraordinary Life of Mrs. Adams",
+    "precio": 16.85,
+    "categoria": "Biography",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 184,
+    "titulo": "Little Red",
+    "precio": 13.47,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": "Sarah Mountbatten-Windsor Duchess of York"
+  },
+  {
+    "id": 185,
+    "titulo": "Library of Souls (Miss Peregrineâs Peculiar Children #3)",
+    "precio": 48.56,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 186,
+    "titulo": "Large Print Heart of the Pride",
+    "precio": 19.15,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 187,
+    "titulo": "I Had a Nice Time And Other Lies...: How to find love & sh*t like that",
+    "precio": 57.36,
+    "categoria": "Womens Fiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 188,
+    "titulo": "Hollow City (Miss Peregrineâs Peculiar Children #2)",
+    "precio": 42.98,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 189,
+    "titulo": "Grumbles",
+    "precio": 22.16,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Roger Hargreaves"
+  },
+  {
+    "id": 190,
+    "titulo": "Full Moon over Noahâs Ark: An Odyssey to Mount Ararat and Beyond",
+    "precio": 49.43,
+    "categoria": "Travel",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 191,
+    "titulo": "Frostbite (Vampire Academy #2)",
+    "precio": 29.99,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 192,
+    "titulo": "Follow You Home",
+    "precio": 21.36,
+    "categoria": "Horror",
+    "rating": 1,
+    "autor": "Edwards, Mark (Fiction writer)"
+  },
+  {
+    "id": 193,
+    "titulo": "First Steps for New Christians (Print Edition)",
+    "precio": 29.0,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 194,
+    "titulo": "Finders Keepers (Bill Hodges Trilogy #2)",
+    "precio": 53.53,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 195,
+    "titulo": "Fables, Vol. 1: Legends in Exile (Fables #1)",
+    "precio": 41.62,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 196,
+    "titulo": "Eureka Trivia 6.0",
+    "precio": 54.59,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 197,
+    "titulo": "Drive: The Surprising Truth About What Motivates Us",
+    "precio": 34.95,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 198,
+    "titulo": "Done Rubbed Out (Reightman & Bailey #1)",
+    "precio": 37.72,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 199,
+    "titulo": "Doing It Over (Most Likely To #1)",
+    "precio": 35.61,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 200,
+    "titulo": "Deliciously Ella Every Day: Quick and Easy Recipes for Gluten-Free Snacks, Packed Lunches, and Simple Meals",
+    "precio": 42.16,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 201,
+    "titulo": "Dark Notes",
+    "precio": 19.19,
+    "categoria": "Erotica",
+    "rating": 5,
+    "autor": "Pam Godwin`"
+  },
+  {
+    "id": 202,
+    "titulo": "Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",
+    "precio": 19.43,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Brené Brown"
+  },
+  {
+    "id": 203,
+    "titulo": "Close to You",
+    "precio": 49.46,
+    "categoria": "Christian Fiction",
+    "rating": 4,
+    "autor": "Christina Dodd"
+  },
+  {
+    "id": 204,
+    "titulo": "Chasing Heaven: What Dying Taught Me About Living",
+    "precio": 37.8,
+    "categoria": "Spirituality",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 205,
+    "titulo": "Big Magic: Creative Living Beyond Fear",
+    "precio": 30.8,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 206,
+    "titulo": "Becoming Wise: An Inquiry into the Mystery and Art of Living",
+    "precio": 27.43,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 207,
+    "titulo": "Beauty Restored (Riley Family Legacy Novellas #3)",
+    "precio": 11.11,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 208,
+    "titulo": "Batman: The Long Halloween (Batman)",
+    "precio": 36.5,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": "Jeph Loeb"
+  },
+  {
+    "id": 209,
+    "titulo": "Batman: The Dark Knight Returns (Batman)",
+    "precio": 15.38,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": "Frank Miller"
+  },
+  {
+    "id": 210,
+    "titulo": "Ayumi's Violin",
+    "precio": 15.48,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Mariko Tatsumoto"
+  },
+  {
+    "id": 211,
+    "titulo": "Anonymous",
+    "precio": 46.82,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Somme Sketcher"
+  },
+  {
+    "id": 212,
+    "titulo": "Amy Meets the Saints and Sages",
+    "precio": 18.46,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Ernie Rosenberg"
+  },
+  {
+    "id": 213,
+    "titulo": "Amid the Chaos",
+    "precio": 36.58,
+    "categoria": "Cultural",
+    "rating": 1,
+    "autor": "Brown, Tanya (Life coach)"
+  },
+  {
+    "id": 214,
+    "titulo": "Amatus",
+    "precio": 50.54,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Maite López Las Heras"
+  },
+  {
+    "id": 215,
+    "titulo": "Agnostic: A Spirited Manifesto",
+    "precio": 12.51,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 216,
+    "titulo": "Zealot: The Life and Times of Jesus of Nazareth",
+    "precio": 24.7,
+    "categoria": "History",
+    "rating": 3,
+    "autor": "Reza Aslan"
+  },
+  {
+    "id": 217,
+    "titulo": "You (You #1)",
+    "precio": 43.61,
+    "categoria": "Thriller",
+    "rating": 5,
+    "autor": "Brianna Wiest"
+  },
+  {
+    "id": 218,
+    "titulo": "Wonder Woman: Earth One, Volume One (Wonder Woman: Earth One #1)",
+    "precio": 37.34,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 219,
+    "titulo": "Wild Swans",
+    "precio": 14.36,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": "Jung Chang"
+  },
+  {
+    "id": 220,
+    "titulo": "Why the Right Went Wrong: Conservatism--From Goldwater to the Tea Party and Beyond",
+    "precio": 52.65,
+    "categoria": "Politics",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 221,
+    "titulo": "Whole Lotta Creativity Going On: 60 Fun and Unusual Exercises to Awaken and Strengthen Your Creativity",
+    "precio": 38.2,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 222,
+    "titulo": "What's It Like in Space?: Stories from Astronauts Who've Been There",
+    "precio": 19.6,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 223,
+    "titulo": "We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1)",
+    "precio": 53.9,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 224,
+    "titulo": "Walt Disney's Alice in Wonderland",
+    "precio": 12.96,
+    "categoria": "Childrens",
+    "rating": 5,
+    "autor": "Teddy Slater"
+  },
+  {
+    "id": 225,
+    "titulo": "V for Vendetta (V for Vendetta Complete)",
+    "precio": 37.1,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 226,
+    "titulo": "Until Friday Night (The Field Party #1)",
+    "precio": 46.31,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 227,
+    "titulo": "Unbroken: A World War II Story of Survival, Resilience, and Redemption",
+    "precio": 45.95,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 228,
+    "titulo": "Twenty Yawns",
+    "precio": 22.08,
+    "categoria": "Childrens",
+    "rating": 2,
+    "autor": "Jane Smiley"
+  },
+  {
+    "id": 229,
+    "titulo": "Through the Woods",
+    "precio": 25.38,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": "Emily Carroll"
+  },
+  {
+    "id": 230,
+    "titulo": "This Is Where It Ends",
+    "precio": 27.12,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": "Marieke Nijkamp"
+  },
+  {
+    "id": 231,
+    "titulo": "The Year of Magical Thinking",
+    "precio": 43.04,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Joan Didion"
+  },
+  {
+    "id": 232,
+    "titulo": "The Wright Brothers",
+    "precio": 56.8,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "David McCullough"
+  },
+  {
+    "id": 233,
+    "titulo": "The White Queen (The Cousins' War #1)",
+    "precio": 25.91,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 234,
+    "titulo": "The Wedding Pact (The O'Malleys #2)",
+    "precio": 32.61,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 235,
+    "titulo": "The Time Keeper",
+    "precio": 27.88,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Mitch Albom"
+  },
+  {
+    "id": 236,
+    "titulo": "The Testament of Mary",
+    "precio": 52.67,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Colm Tóibín"
+  },
+  {
+    "id": 237,
+    "titulo": "The Star-Touched Queen",
+    "precio": 46.02,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "Roshani Chokshi"
+  },
+  {
+    "id": 238,
+    "titulo": "The Songs of the Gods",
+    "precio": 44.48,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Dimitrios Spyridon Chytiris"
+  },
+  {
+    "id": 239,
+    "titulo": "The Song of Achilles",
+    "precio": 37.4,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": "Madeline Miller"
+  },
+  {
+    "id": 240,
+    "titulo": "The Rosie Project (Don Tillman #1)",
+    "precio": 54.04,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 241,
+    "titulo": "The Power of Habit: Why We Do What We Do in Life and Business",
+    "precio": 16.88,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 242,
+    "titulo": "The Marriage of Opposites",
+    "precio": 28.08,
+    "categoria": "Historical Fiction",
+    "rating": 4,
+    "autor": "Alice Hoffman"
+  },
+  {
+    "id": 243,
+    "titulo": "The Lucifer Effect: Understanding How Good People Turn Evil",
+    "precio": 10.4,
+    "categoria": "Psychology",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 244,
+    "titulo": "The Long Haul (Diary of a Wimpy Kid #9)",
+    "precio": 44.07,
+    "categoria": "Humor",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 245,
+    "titulo": "The Loney",
+    "precio": 23.4,
+    "categoria": "Horror",
+    "rating": 1,
+    "autor": "Andrew Michael Hurley"
+  },
+  {
+    "id": 246,
+    "titulo": "The Literature Book (Big Ideas Simply Explained)",
+    "precio": 17.43,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 247,
+    "titulo": "The Last Mile (Amos Decker #2)",
+    "precio": 54.21,
+    "categoria": "Mystery",
+    "rating": 2,
+    "autor": "David Baldacci"
+  },
+  {
+    "id": 248,
+    "titulo": "The Immortal Life of Henrietta Lacks",
+    "precio": 40.67,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "Rebecca Skloot"
+  },
+  {
+    "id": 249,
+    "titulo": "The Hidden Oracle (The Trials of Apollo #1)",
+    "precio": 52.26,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "John Pennington"
+  },
+  {
+    "id": 250,
+    "titulo": "The Help Yourself Cookbook for Kids: 60 Easy Plant-Based Recipes Kids Can Make to Stay Healthy and Save the Earth",
+    "precio": 28.77,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 251,
+    "titulo": "The Guilty (Will Robie #4)",
+    "precio": 13.82,
+    "categoria": "Thriller",
+    "rating": 2,
+    "autor": "David Baldacci"
+  },
+  {
+    "id": 252,
+    "titulo": "The First Hostage (J.B. Collins #2)",
+    "precio": 25.85,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 253,
+    "titulo": "The Dovekeepers",
+    "precio": 48.78,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "Alice Hoffman"
+  },
+  {
+    "id": 254,
+    "titulo": "The Darkest Lie",
+    "precio": 35.35,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Gena Showalter,"
+  },
+  {
+    "id": 255,
+    "titulo": "The Bane Chronicles (The Bane Chronicles #1-11)",
+    "precio": 44.73,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "Cassandra Clare"
+  },
+  {
+    "id": 256,
+    "titulo": "The Bad-Ass Librarians of Timbuktu: And Their Race to Save the Worldâs Most Precious Manuscripts",
+    "precio": 15.77,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 257,
+    "titulo": "The 14th Colony (Cotton Malone #11)",
+    "precio": 39.24,
+    "categoria": "Thriller",
+    "rating": 1,
+    "autor": "Steve Berry"
+  },
+  {
+    "id": 258,
+    "titulo": "That Darkness (Gardiner and Renner #1)",
+    "precio": 13.92,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": "Lisa Black"
+  },
+  {
+    "id": 259,
+    "titulo": "Tastes Like Fear (DI Marnie Rome #3)",
+    "precio": 10.69,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 260,
+    "titulo": "Take Me with You",
+    "precio": 45.21,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Mary Burchell"
+  },
+  {
+    "id": 261,
+    "titulo": "Swell: A Year of Waves",
+    "precio": 45.58,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 262,
+    "titulo": "Superman Vol. 1: Before Truth (Superman by Gene Luen Yang #1)",
+    "precio": 11.89,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 263,
+    "titulo": "Still Life with Bread Crumbs",
+    "precio": 26.41,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Anna Quindlen"
+  },
+  {
+    "id": 264,
+    "titulo": "Steve Jobs",
+    "precio": 39.5,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Walter Isaacson"
+  },
+  {
+    "id": 265,
+    "titulo": "Sorting the Beef from the Bull: The Science of Food Fraud Forensics",
+    "precio": 44.74,
+    "categoria": "Science",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 266,
+    "titulo": "Someone Like You (The Harrisons #2)",
+    "precio": 52.79,
+    "categoria": "Contemporary",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 267,
+    "titulo": "So Cute It Hurts!!, Vol. 6 (So Cute It Hurts!! #6)",
+    "precio": 35.43,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 268,
+    "titulo": "Shtum",
+    "precio": 55.84,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Jem Lester"
+  },
+  {
+    "id": 269,
+    "titulo": "See America: A Celebration of Our National Parks & Treasured Sites",
+    "precio": 48.87,
+    "categoria": "Travel",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 270,
+    "titulo": "salt.",
+    "precio": 46.78,
+    "categoria": "Poetry",
+    "rating": 4,
+    "autor": "Patricia Highsmith"
+  },
+  {
+    "id": 271,
+    "titulo": "Robin War",
+    "precio": 47.82,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": "Tom King"
+  },
+  {
+    "id": 272,
+    "titulo": "Red Hood/Arsenal, Vol. 1: Open for Business (Red Hood/Arsenal #1)",
+    "precio": 25.48,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 273,
+    "titulo": "Rain Fish",
+    "precio": 23.57,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": "Jerry Dennis"
+  },
+  {
+    "id": 274,
+    "titulo": "Quarter Life Poetry: Poems for the Young, Broke and Hangry",
+    "precio": 50.89,
+    "categoria": "Poetry",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 275,
+    "titulo": "Pet Sematary",
+    "precio": 10.56,
+    "categoria": "Horror",
+    "rating": 3,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 276,
+    "titulo": "Overload: How to Unplug, Unwind, and Unleash Yourself from the Pressure of Stress",
+    "precio": 52.15,
+    "categoria": "Self Help",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 277,
+    "titulo": "Once Was a Time",
+    "precio": 18.28,
+    "categoria": "Childrens",
+    "rating": 2,
+    "autor": "Leila Sales"
+  },
+  {
+    "id": 278,
+    "titulo": "Old School (Diary of a Wimpy Kid #10)",
+    "precio": 11.83,
+    "categoria": "Humor",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 279,
+    "titulo": "No Dream Is Too High: Life Lessons From a Man Who Walked on the Moon",
+    "precio": 21.95,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 280,
+    "titulo": "Naruto (3-in-1 Edition), Vol. 14: Includes Vols. 40, 41 & 42 (Naruto: Omnibus #14)",
+    "precio": 38.39,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 281,
+    "titulo": "My Name Is Lucy Barton",
+    "precio": 41.56,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Elizabeth Strout"
+  },
+  {
+    "id": 282,
+    "titulo": "My Mrs. Brown",
+    "precio": 24.48,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Mr. William Norwich"
+  },
+  {
+    "id": 283,
+    "titulo": "My Kind of Crazy",
+    "precio": 40.36,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Robin Reul"
+  },
+  {
+    "id": 284,
+    "titulo": "Mr. Mercedes (Bill Hodges Trilogy #1)",
+    "precio": 28.9,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 285,
+    "titulo": "More Than Music (Chasing the Dream #1)",
+    "precio": 37.61,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 286,
+    "titulo": "Made to Stick: Why Some Ideas Survive and Others Die",
+    "precio": 38.85,
+    "categoria": "Business",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 287,
+    "titulo": "Luis Paints the World",
+    "precio": 53.95,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": "Terry Farish"
+  },
+  {
+    "id": 288,
+    "titulo": "Luckiest Girl Alive",
+    "precio": 49.83,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Jessica Knoll"
+  },
+  {
+    "id": 289,
+    "titulo": "Lowriders to the Center of the Earth (Lowriders in Space #2)",
+    "precio": 51.51,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 290,
+    "titulo": "Love Is a Mix Tape (Music #1)",
+    "precio": 18.03,
+    "categoria": "Music",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 291,
+    "titulo": "Looking for Lovely: Collecting the Moments that Matter",
+    "precio": 29.14,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Annie F. Downs"
+  },
+  {
+    "id": 292,
+    "titulo": "Living Leadership by Insight: A Good Leader Achieves, a Great Leader Builds Monuments",
+    "precio": 46.91,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 293,
+    "titulo": "Let It Out: A Journey Through Journaling",
+    "precio": 26.79,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 294,
+    "titulo": "Lady Midnight (The Dark Artifices #1)",
+    "precio": 16.28,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Cassandra Clare"
+  },
+  {
+    "id": 295,
+    "titulo": "It's All Easy: Healthy, Delicious Weeknight Meals in under 30 Minutes",
+    "precio": 19.55,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 296,
+    "titulo": "Island of Dragons (Unwanteds #7)",
+    "precio": 29.65,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 297,
+    "titulo": "I Know What I'm Doing -- and Other Lies I Tell Myself: Dispatches from a Life Under Construction",
+    "precio": 25.98,
+    "categoria": "Humor",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 298,
+    "titulo": "I Am Pilgrim (Pilgrim #1)",
+    "precio": 10.6,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Terry Hayes"
+  },
+  {
+    "id": 299,
+    "titulo": "Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",
+    "precio": 14.75,
+    "categoria": "Humor",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 300,
+    "titulo": "Hush, Hush (Hush, Hush #1)",
+    "precio": 47.02,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Becca Fitzpatrick"
+  },
+  {
+    "id": 301,
+    "titulo": "Hold Your Breath (Search and Rescue #1)",
+    "precio": 28.82,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 302,
+    "titulo": "Hamilton: The Revolution",
+    "precio": 58.79,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "John Clark Ridpath"
+  },
+  {
+    "id": 303,
+    "titulo": "Greek Mythic History",
+    "precio": 10.23,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 304,
+    "titulo": "God: The Most Unpleasant Character in All Fiction",
+    "precio": 30.03,
+    "categoria": "Religion",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 305,
+    "titulo": "Glory over Everything: Beyond The Kitchen House",
+    "precio": 45.84,
+    "categoria": "Historical Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 306,
+    "titulo": "Feathers: Displays of Brilliant Plumage",
+    "precio": 49.05,
+    "categoria": "Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 307,
+    "titulo": "Far & Away: Places on the Brink of Change: Seven Continents, Twenty-Five Years",
+    "precio": 15.06,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Thomas Hardy"
+  },
+  {
+    "id": 308,
+    "titulo": "Every Last Word",
+    "precio": 46.47,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Tamara Ireland Stone"
+  },
+  {
+    "id": 309,
+    "titulo": "Eligible (The Austen Project #4)",
+    "precio": 27.09,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 310,
+    "titulo": "El Deafo",
+    "precio": 57.62,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": "Cece Bell"
+  },
+  {
+    "id": 311,
+    "titulo": "Eight Hundred Grapes",
+    "precio": 14.39,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Laura Dave"
+  },
+  {
+    "id": 312,
+    "titulo": "Eaternity: More than 150 Deliciously Easy Vegan Recipes for a Long, Healthy, Satisfied, Joyful Life",
+    "precio": 51.75,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 313,
+    "titulo": "Eat Fat, Get Thin",
+    "precio": 54.07,
+    "categoria": "Health",
+    "rating": 2,
+    "autor": "Mark Hyman"
+  },
+  {
+    "id": 314,
+    "titulo": "Don't Get Caught",
+    "precio": 55.35,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Kurt Dinan"
+  },
+  {
+    "id": 315,
+    "titulo": "Doctor Sleep (The Shining #2)",
+    "precio": 40.12,
+    "categoria": "Horror",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 316,
+    "titulo": "Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3)",
+    "precio": 37.51,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "Rick Riordan"
+  },
+  {
+    "id": 317,
+    "titulo": "Dear Mr. Knightley",
+    "precio": 11.21,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Katherine Reay"
+  },
+  {
+    "id": 318,
+    "titulo": "Daily Fantasy Sports",
+    "precio": 36.58,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Jay Correia"
+  },
+  {
+    "id": 319,
+    "titulo": "Crazy Love: Overwhelmed by a Relentless God",
+    "precio": 47.72,
+    "categoria": "Christian",
+    "rating": 2,
+    "autor": "Chris Tomlin"
+  },
+  {
+    "id": 320,
+    "titulo": "Cometh the Hour (The Clifton Chronicles #6)",
+    "precio": 25.01,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 321,
+    "titulo": "Code Name Verity (Code Name Verity #1)",
+    "precio": 22.13,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "Elizabeth Wein"
+  },
+  {
+    "id": 322,
+    "titulo": "Clockwork Angel (The Infernal Devices #1)",
+    "precio": 44.14,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Dan brown"
+  },
+  {
+    "id": 323,
+    "titulo": "City of Glass (The Mortal Instruments #3)",
+    "precio": 56.02,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "Cassandra Clare"
+  },
+  {
+    "id": 324,
+    "titulo": "City of Fallen Angels (The Mortal Instruments #4)",
+    "precio": 11.23,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 325,
+    "titulo": "City of Bones (The Mortal Instruments #1)",
+    "precio": 43.28,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Mimi O'Connor"
+  },
+  {
+    "id": 326,
+    "titulo": "City of Ashes (The Mortal Instruments #2)",
+    "precio": 47.27,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Cassandra Clare"
+  },
+  {
+    "id": 327,
+    "titulo": "Cell",
+    "precio": 20.29,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 328,
+    "titulo": "Catching Jordan (Hundred Oaks)",
+    "precio": 50.83,
+    "categoria": "Young Adult",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 329,
+    "titulo": "Carry On, Warrior: Thoughts on Life Unarmed",
+    "precio": 31.85,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Glennon Melton"
+  },
+  {
+    "id": 330,
+    "titulo": "Carrie",
+    "precio": 46.23,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 331,
+    "titulo": "Buying In: The Secret Dialogue Between What We Buy and Who We Are",
+    "precio": 37.8,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 332,
+    "titulo": "Brain on Fire: My Month of Madness",
+    "precio": 49.32,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Paul Adams / Bookhabits"
+  },
+  {
+    "id": 333,
+    "titulo": "Batman: Europa",
+    "precio": 32.01,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 334,
+    "titulo": "Barefoot Contessa Back to Basics",
+    "precio": 28.01,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": "Ina Garten"
+  },
+  {
+    "id": 335,
+    "titulo": "Barefoot Contessa at Home: Everyday Recipes You'll Make Over and Over Again",
+    "precio": 50.62,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 336,
+    "titulo": "Balloon Animals",
+    "precio": 17.03,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Megan Atwood"
+  },
+  {
+    "id": 337,
+    "titulo": "Art Ops Vol. 1",
+    "precio": 48.8,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": "Shaun Simon"
+  },
+  {
+    "id": 338,
+    "titulo": "Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1)",
+    "precio": 58.14,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "Benjamin Alire Sáenz"
+  },
+  {
+    "id": 339,
+    "titulo": "Angels Walking (Angels Walking #1)",
+    "precio": 34.2,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "Karen Kingsbury"
+  },
+  {
+    "id": 340,
+    "titulo": "Angels & Demons (Robert Langdon #1)",
+    "precio": 51.48,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Dan Brown"
+  },
+  {
+    "id": 341,
+    "titulo": "All the Light We Cannot See",
+    "precio": 29.87,
+    "categoria": "Historical",
+    "rating": 5,
+    "autor": "Anthony Doerr"
+  },
+  {
+    "id": 342,
+    "titulo": "Adulthood Is a Myth: A \"Sarah's Scribbles\" Collection",
+    "precio": 10.9,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 343,
+    "titulo": "Abstract City",
+    "precio": 56.37,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Christoph Niemann"
+  },
+  {
+    "id": 344,
+    "titulo": "A Time of Torment (Charlie Parker #14)",
+    "precio": 48.35,
+    "categoria": "Mystery",
+    "rating": 5,
+    "autor": "John Connolly"
+  },
+  {
+    "id": 345,
+    "titulo": "A Study in Scarlet (Sherlock Holmes #1)",
+    "precio": 16.73,
+    "categoria": "Mystery",
+    "rating": 2,
+    "autor": "Inc Diamond Comic Distributors"
+  },
+  {
+    "id": 346,
+    "titulo": "A Series of Catastrophes and Miracles: A True Story of Love, Science, and Cancer",
+    "precio": 56.48,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 347,
+    "titulo": "A People's History of the United States",
+    "precio": 40.79,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "Howard Zinn"
+  },
+  {
+    "id": 348,
+    "titulo": "A Man Called Ove",
+    "precio": 39.72,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "FastReads"
+  },
+  {
+    "id": 349,
+    "titulo": "A Distant Mirror: The Calamitous 14th Century",
+    "precio": 14.58,
+    "categoria": "History",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 350,
+    "titulo": "A Brush of Wings (Angels Walking #3)",
+    "precio": 55.51,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 351,
+    "titulo": "1491: New Revelations of the Americas Before Columbus",
+    "precio": 21.8,
+    "categoria": "History",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 352,
+    "titulo": "The Three Searches, Meaning, and the Story",
+    "precio": 13.33,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "John H.T. Francis"
+  },
+  {
+    "id": 353,
+    "titulo": "Searching for Meaning in Gailana",
+    "precio": 38.73,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": "John H. T. Francis"
+  },
+  {
+    "id": 354,
+    "titulo": "Rook",
+    "precio": 37.86,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "Daniel O'Malley"
+  },
+  {
+    "id": 355,
+    "titulo": "My Kitchen Year: 136 Recipes That Saved My Life",
+    "precio": 11.53,
+    "categoria": "Food and Drink",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 356,
+    "titulo": "13 Hours: The Inside Account of What Really Happened In Benghazi",
+    "precio": 27.06,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 357,
+    "titulo": "Will You Won't You Want Me?",
+    "precio": 13.86,
+    "categoria": "Womens Fiction",
+    "rating": 3,
+    "autor": "Nora Zelevansky"
+  },
+  {
+    "id": 358,
+    "titulo": "Tipping Point for Planet Earth: How Close Are We to the Edge?",
+    "precio": 37.55,
+    "categoria": "Science",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 359,
+    "titulo": "The Star-Touched Queen",
+    "precio": 32.3,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "Roshani Chokshi"
+  },
+  {
+    "id": 360,
+    "titulo": "The Silent Sister (Riley MacPherson #1)",
+    "precio": 46.29,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 361,
+    "titulo": "The Midnight Watch: A Novel of the Titanic and the Californian",
+    "precio": 26.2,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 362,
+    "titulo": "The Lonely City: Adventures in the Art of Being Alone",
+    "precio": 33.26,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 363,
+    "titulo": "The Gray Rhino: How to Recognize and Act on the Obvious Dangers We Ignore",
+    "precio": 59.15,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 364,
+    "titulo": "The Golden Condom: And Other Essays on Love Lost and Found",
+    "precio": 39.43,
+    "categoria": "Psychology",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 365,
+    "titulo": "The Epidemic (The Program 0.6)",
+    "precio": 14.44,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 366,
+    "titulo": "The Dinner Party",
+    "precio": 56.54,
+    "categoria": "Fiction",
+    "rating": 2,
+    "autor": "Neil Simon"
+  },
+  {
+    "id": 367,
+    "titulo": "The Diary of a Young Girl",
+    "precio": 59.9,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Anne Frank"
+  },
+  {
+    "id": 368,
+    "titulo": "The Children",
+    "precio": 11.88,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Edith Nesbit"
+  },
+  {
+    "id": 369,
+    "titulo": "Stars Above (The Lunar Chronicles #4.5)",
+    "precio": 48.05,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 370,
+    "titulo": "Snatched: How A Drug Queen Went Undercover for the DEA and Was Kidnapped By Colombian Guerillas",
+    "precio": 21.21,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 371,
+    "titulo": "Raspberry Pi Electronics Projects for the Evil Genius",
+    "precio": 49.67,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Norris, Donald (Electrical engineer)"
+  },
+  {
+    "id": 372,
+    "titulo": "Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two",
+    "precio": 43.14,
+    "categoria": "Business",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 373,
+    "titulo": "Psycho: Sanitarium (Psycho #1.5)",
+    "precio": 36.97,
+    "categoria": "Horror",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 374,
+    "titulo": "Poisonous (Max Revere Novels #3)",
+    "precio": 26.8,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 375,
+    "titulo": "One with You (Crossfire #5)",
+    "precio": 15.71,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 376,
+    "titulo": "No Love Allowed (Dodge Cove #1)",
+    "precio": 54.65,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 377,
+    "titulo": "Murder at the 42nd Street Library (Raymond Ambler #1)",
+    "precio": 54.36,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 378,
+    "titulo": "Most Wanted",
+    "precio": 35.28,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": "Celeste Bradley"
+  },
+  {
+    "id": 379,
+    "titulo": "Love, Lies and Spies",
+    "precio": 20.55,
+    "categoria": "Historical Fiction",
+    "rating": 2,
+    "autor": "Cindy Anstey"
+  },
+  {
+    "id": 380,
+    "titulo": "How to Speak Golf: An Illustrated Guide to Links Lingo",
+    "precio": 58.32,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 381,
+    "titulo": "Hide Away (Eve Duncan #20)",
+    "precio": 11.84,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 382,
+    "titulo": "Furiously Happy: A Funny Book About Horrible Things",
+    "precio": 41.46,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 383,
+    "titulo": "Everyday Italian: 125 Simple and Delicious Recipes",
+    "precio": 20.1,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 384,
+    "titulo": "Equal Is Unfair: America's Misguided Fight Against Income Inequality",
+    "precio": 56.86,
+    "categoria": "Politics",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 385,
+    "titulo": "Eleanor & Park",
+    "precio": 56.51,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Rainbow Rowell"
+  },
+  {
+    "id": 386,
+    "titulo": "Dirty (Dive Bar #1)",
+    "precio": 40.83,
+    "categoria": "Romance",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 387,
+    "titulo": "Can You Keep a Secret? (Fear Street Relaunch #4)",
+    "precio": 48.64,
+    "categoria": "Horror",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 388,
+    "titulo": "Boar Island (Anna Pigeon #19)",
+    "precio": 59.48,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 389,
+    "titulo": "A Paris Apartment",
+    "precio": 39.01,
+    "categoria": "Historical Fiction",
+    "rating": 4,
+    "autor": "Michelle Gable"
+  },
+  {
+    "id": 390,
+    "titulo": "A la Mode: 120 Recipes in 60 Pairings: Pies, Tarts, Cakes, Crisps, and More Topped with Ice Cream, Gelato, Frozen Custard, and More",
+    "precio": 38.77,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 391,
+    "titulo": "Troublemaker: Surviving Hollywood and Scientology",
+    "precio": 48.39,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 392,
+    "titulo": "The Widow",
+    "precio": 27.26,
+    "categoria": "Mystery",
+    "rating": 2,
+    "autor": "Georgette Heyer"
+  },
+  {
+    "id": 393,
+    "titulo": "The Sleep Revolution: Transforming Your Life, One Night at a Time",
+    "precio": 11.68,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 394,
+    "titulo": "The Improbability of Love",
+    "precio": 59.45,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Hannah Rothschild"
+  },
+  {
+    "id": 395,
+    "titulo": "The Art of Startup Fundraising",
+    "precio": 21.0,
+    "categoria": "Business",
+    "rating": 3,
+    "autor": "Alejandro Cremades"
+  },
+  {
+    "id": 396,
+    "titulo": "Take Me Home Tonight (Rock Star Romance #3)",
+    "precio": 53.98,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 397,
+    "titulo": "Sleeping Giants (Themis Files #1)",
+    "precio": 48.74,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 398,
+    "titulo": "Setting the World on Fire: The Brief, Astonishing Life of St. Catherine of Siena",
+    "precio": 21.15,
+    "categoria": "Biography",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 399,
+    "titulo": "Playing with Fire",
+    "precio": 13.71,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": "Derek Landy"
+  },
+  {
+    "id": 400,
+    "titulo": "Off the Hook (Fishing for Trouble #1)",
+    "precio": 47.67,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 401,
+    "titulo": "Mothering Sunday",
+    "precio": 13.34,
+    "categoria": "Fiction",
+    "rating": 2,
+    "autor": "Graham Swift"
+  },
+  {
+    "id": 402,
+    "titulo": "Mother, Can You Not?",
+    "precio": 16.89,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Kate Siegel"
+  },
+  {
+    "id": 403,
+    "titulo": "M Train",
+    "precio": 27.18,
+    "categoria": "Autobiography",
+    "rating": 1,
+    "autor": "Patti Smith"
+  },
+  {
+    "id": 404,
+    "titulo": "Lilac Girls",
+    "precio": 17.28,
+    "categoria": "Historical Fiction",
+    "rating": 2,
+    "autor": "Martha Hall Kelly"
+  },
+  {
+    "id": 405,
+    "titulo": "Lies and Other Acts of Love",
+    "precio": 45.14,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Kristy Woodson Harvey"
+  },
+  {
+    "id": 406,
+    "titulo": "Lab Girl",
+    "precio": 40.85,
+    "categoria": "Autobiography",
+    "rating": 1,
+    "autor": "Hope Jahren"
+  },
+  {
+    "id": 407,
+    "titulo": "Keep Me Posted",
+    "precio": 20.46,
+    "categoria": "Womens Fiction",
+    "rating": 4,
+    "autor": "Lisa Beazley"
+  },
+  {
+    "id": 408,
+    "titulo": "It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle",
+    "precio": 56.27,
+    "categoria": "Psychology",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 409,
+    "titulo": "Grey (Fifty Shades #4)",
+    "precio": 48.49,
+    "categoria": "Womens Fiction",
+    "rating": 4,
+    "autor": "E. L. James"
+  },
+  {
+    "id": 410,
+    "titulo": "Exit, Pursued by a Bear",
+    "precio": 51.34,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "E. K. Johnston"
+  },
+  {
+    "id": 411,
+    "titulo": "Daredevils",
+    "precio": 16.34,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Rosemary Carter"
+  },
+  {
+    "id": 412,
+    "titulo": "Cravings: Recipes for What You Want to Eat",
+    "precio": 20.5,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 413,
+    "titulo": "Born for This: How to Find the Work You Were Meant to Do",
+    "precio": 21.59,
+    "categoria": "Business",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 414,
+    "titulo": "Arena",
+    "precio": 21.36,
+    "categoria": "Science Fiction",
+    "rating": 4,
+    "autor": "William R. Forstchen"
+  },
+  {
+    "id": 415,
+    "titulo": "Adultery",
+    "precio": 20.88,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Paulo Coelho"
+  },
+  {
+    "id": 416,
+    "titulo": "A Mother's Reckoning: Living in the Aftermath of Tragedy",
+    "precio": 19.53,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 417,
+    "titulo": "A Gentleman's Position (Society of Gentlemen #3)",
+    "precio": 14.75,
+    "categoria": "Romance",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 418,
+    "titulo": "11/22/63",
+    "precio": 48.48,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 419,
+    "titulo": "10% Happier: How I Tamed the Voice in My Head, Reduced Stress Without Losing My Edge, and Found Self-Help That Actually Works",
+    "precio": 24.57,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 420,
+    "titulo": "10-Day Green Smoothie Cleanse: Lose Up to 15 Pounds in 10 Days!",
+    "precio": 49.71,
+    "categoria": "Health",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 421,
+    "titulo": "Without Shame",
+    "precio": 48.27,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": "Dennis Craig Smith"
+  },
+  {
+    "id": 422,
+    "titulo": "Watchmen",
+    "precio": 58.05,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "Alan Moore"
+  },
+  {
+    "id": 423,
+    "titulo": "Unlimited Intuition Now",
+    "precio": 58.87,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Catherine Carrigan"
+  },
+  {
+    "id": 424,
+    "titulo": "Underlying Notes",
+    "precio": 11.82,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Eva Pasco"
+  },
+  {
+    "id": 425,
+    "titulo": "The Shack",
+    "precio": 28.03,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "William P. Young"
+  },
+  {
+    "id": 426,
+    "titulo": "The New Brand You: Your New Image Makes the Sale for You",
+    "precio": 44.05,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 427,
+    "titulo": "The Moosewood Cookbook: Recipes from Moosewood Restaurant, Ithaca, New York",
+    "precio": 12.34,
+    "categoria": "Food and Drink",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 428,
+    "titulo": "The Flowers Lied",
+    "precio": 16.68,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Michael Goldberg"
+  },
+  {
+    "id": 429,
+    "titulo": "The Fabric of the Cosmos: Space, Time, and the Texture of Reality",
+    "precio": 55.91,
+    "categoria": "Science",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 430,
+    "titulo": "The Book of Mormon",
+    "precio": 24.57,
+    "categoria": "Religion",
+    "rating": 3,
+    "autor": "Joseph Smith, Jr."
+  },
+  {
+    "id": 431,
+    "titulo": "The Art and Science of Low Carbohydrate Living",
+    "precio": 52.98,
+    "categoria": "Health",
+    "rating": 5,
+    "autor": "Jeff Volek"
+  },
+  {
+    "id": 432,
+    "titulo": "The Alien Club",
+    "precio": 54.4,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Trel W Sidoruk"
+  },
+  {
+    "id": 433,
+    "titulo": "Suzie Snowflake: One beautiful flake (a self-esteem story)",
+    "precio": 54.81,
+    "categoria": "Novels",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 434,
+    "titulo": "Nap-a-Roo",
+    "precio": 25.08,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "Kristy Kurjan"
+  },
+  {
+    "id": 435,
+    "titulo": "NaNo What Now? Finding your editing process, revising your NaNoWriMo book and building a writing career through publishing and beyond",
+    "precio": 10.41,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 436,
+    "titulo": "Modern Day Fables",
+    "precio": 47.44,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Jason Petersen"
+  },
+  {
+    "id": 437,
+    "titulo": "If I Gave You God's Phone Number....: Searching for Spirituality in America",
+    "precio": 20.91,
+    "categoria": "Spirituality",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 438,
+    "titulo": "Fruits Basket, Vol. 9 (Fruits Basket #9)",
+    "precio": 33.95,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 439,
+    "titulo": "Dress Your Family in Corduroy and Denim",
+    "precio": 43.68,
+    "categoria": "Humor",
+    "rating": 3,
+    "autor": "David Sedaris"
+  },
+  {
+    "id": 440,
+    "titulo": "Don't Forget Steven",
+    "precio": 33.23,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "P. D. Workman"
+  },
+  {
+    "id": 441,
+    "titulo": "Chernobyl 01:23:40: The Incredible True Story of the World's Worst Nuclear Disaster",
+    "precio": 35.92,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 442,
+    "titulo": "Art and Fear: Observations on the Perils (and Rewards) of Artmaking",
+    "precio": 48.63,
+    "categoria": "Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 443,
+    "titulo": "A Shard of Ice (The Black Symphony Saga #1)",
+    "precio": 56.63,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 444,
+    "titulo": "A Hero's Curse (The Unseen Chronicles #1)",
+    "precio": 50.49,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 445,
+    "titulo": "23 Degrees South: A Tropical Tale of Changing Whether...",
+    "precio": 35.79,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 446,
+    "titulo": "Zero to One: Notes on Startups, or How to Build the Future",
+    "precio": 34.06,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Whizbooks"
+  },
+  {
+    "id": 447,
+    "titulo": "Why Not Me?",
+    "precio": 17.76,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Mindy Kaling"
+  },
+  {
+    "id": 448,
+    "titulo": "When Breath Becomes Air",
+    "precio": 39.36,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Paul Kalanithi"
+  },
+  {
+    "id": 449,
+    "titulo": "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
+    "precio": 36.94,
+    "categoria": "Travel",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 450,
+    "titulo": "The Unlikely Pilgrimage of Harold Fry (Harold Fry #1)",
+    "precio": 43.62,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Rachel Joyce"
+  },
+  {
+    "id": 451,
+    "titulo": "The New Drawing on the Right Side of the Brain",
+    "precio": 43.02,
+    "categoria": "Art",
+    "rating": 3,
+    "autor": "Betty Edwards"
+  },
+  {
+    "id": 452,
+    "titulo": "The Midnight Assassin: Panic, Scandal, and the Hunt for America's First Serial Killer",
+    "precio": 28.45,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 453,
+    "titulo": "The Martian (The Martian #1)",
+    "precio": 41.39,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "George du Maurier"
+  },
+  {
+    "id": 454,
+    "titulo": "The High Mountains of Portugal",
+    "precio": 51.15,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Yann Martel"
+  },
+  {
+    "id": 455,
+    "titulo": "The Grownup",
+    "precio": 35.88,
+    "categoria": "Short Stories",
+    "rating": 1,
+    "autor": "Gillian Flynn"
+  },
+  {
+    "id": 456,
+    "titulo": "The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It",
+    "precio": 36.91,
+    "categoria": "Business",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 457,
+    "titulo": "South of Sunshine",
+    "precio": 28.93,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Dana Elmendorf"
+  },
+  {
+    "id": 458,
+    "titulo": "Smarter Faster Better: The Secrets of Being Productive in Life and Business",
+    "precio": 38.89,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 459,
+    "titulo": "Silence in the Dark (Logan Point #4)",
+    "precio": 58.33,
+    "categoria": "Suspense",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 460,
+    "titulo": "Shadows of the Past (Logan Point #1)",
+    "precio": 39.67,
+    "categoria": "Christian Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 461,
+    "titulo": "Roller Girl",
+    "precio": 14.1,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": "Victoria Jamieson"
+  },
+  {
+    "id": 462,
+    "titulo": "Rising Strong",
+    "precio": 21.82,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Brené Brown"
+  },
+  {
+    "id": 463,
+    "titulo": "Proofs of God: Classical Arguments from Tertullian to Barth",
+    "precio": 54.21,
+    "categoria": "Philosophy",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 464,
+    "titulo": "Please Kill Me: The Uncensored Oral History of Punk",
+    "precio": 31.19,
+    "categoria": "Music",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 465,
+    "titulo": "Out of Print: City Lights Spotlight No. 14",
+    "precio": 53.64,
+    "categoria": "Poetry",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 466,
+    "titulo": "My Life Next Door (My Life Next Door )",
+    "precio": 36.39,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Huntley Fitzpatrick"
+  },
+  {
+    "id": 467,
+    "titulo": "Miller's Valley",
+    "precio": 58.54,
+    "categoria": "Fiction",
+    "rating": 2,
+    "autor": "Anna Quindlen"
+  },
+  {
+    "id": 468,
+    "titulo": "Man's Search for Meaning",
+    "precio": 29.48,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Viktor E. Frankl"
+  },
+  {
+    "id": 469,
+    "titulo": "Love That Boy: What Two Presidents, Eight Road Trips, and My Son Taught Me About a Parent's Expectations",
+    "precio": 25.06,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Ron Fournier"
+  },
+  {
+    "id": 470,
+    "titulo": "Living Forward: A Proven Plan to Stop Drifting and Get the Life You Want",
+    "precio": 12.55,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 471,
+    "titulo": "Les Fleurs du Mal",
+    "precio": 29.04,
+    "categoria": "Poetry",
+    "rating": 5,
+    "autor": "Charles Baudelaire"
+  },
+  {
+    "id": 472,
+    "titulo": "Left Behind (Left Behind #1)",
+    "precio": 40.72,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Jerry B. Jenkins"
+  },
+  {
+    "id": 473,
+    "titulo": "Kill 'Em and Leave: Searching for James Brown and the American Soul",
+    "precio": 45.05,
+    "categoria": "Music",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 474,
+    "titulo": "Kierkegaard: A Christian Missionary to Christians",
+    "precio": 47.13,
+    "categoria": "Philosophy",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 475,
+    "titulo": "John Vassos: Industrial Design for Modern Life",
+    "precio": 20.22,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 476,
+    "titulo": "I'll Give You the Sun",
+    "precio": 56.48,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Jandy Nelson"
+  },
+  {
+    "id": 477,
+    "titulo": "I Will Find You",
+    "precio": 44.21,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Harlan Coben"
+  },
+  {
+    "id": 478,
+    "titulo": "Hystopia: A Novel",
+    "precio": 21.96,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "David Means"
+  },
+  {
+    "id": 479,
+    "titulo": "Howl and Other Poems",
+    "precio": 40.45,
+    "categoria": "Poetry",
+    "rating": 2,
+    "autor": "Allen Ginsberg"
+  },
+  {
+    "id": 480,
+    "titulo": "History of Beauty",
+    "precio": 10.29,
+    "categoria": "Art",
+    "rating": 4,
+    "autor": "Umberto Eco"
+  },
+  {
+    "id": 481,
+    "titulo": "Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back",
+    "precio": 52.86,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Todd Burpo"
+  },
+  {
+    "id": 482,
+    "titulo": "Future Shock (Future Shock #1)",
+    "precio": 55.65,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Alvin Toffler"
+  },
+  {
+    "id": 483,
+    "titulo": "Ender's Game (The Ender Quintet #1)",
+    "precio": 43.64,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 484,
+    "titulo": "Diary of a Citizen Scientist: Chasing Tiger Beetles and Other New Ways of Engaging the World",
+    "precio": 28.41,
+    "categoria": "Science",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 485,
+    "titulo": "Death by Leisure: A Cautionary Tale",
+    "precio": 37.51,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Chris Ayres"
+  },
+  {
+    "id": 486,
+    "titulo": "Brilliant Beacons: A History of the American Lighthouse",
+    "precio": 11.45,
+    "categoria": "History",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 487,
+    "titulo": "Brazen: The Courage to Find the You That's Been Hiding",
+    "precio": 19.22,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 488,
+    "titulo": "Between the World and Me",
+    "precio": 56.91,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Ta-Nehisi Coates"
+  },
+  {
+    "id": 489,
+    "titulo": "Being Mortal: Medicine and What Matters in the End",
+    "precio": 55.06,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "EssentialReads"
+  },
+  {
+    "id": 490,
+    "titulo": "A Murder Over a Girl: Justice, Gender, Junior High",
+    "precio": 13.2,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 491,
+    "titulo": "32 Yolks",
+    "precio": 53.63,
+    "categoria": "Food and Drink",
+    "rating": 2,
+    "autor": "Eric Ripert"
+  },
+  {
+    "id": 492,
+    "titulo": "\"Most Blessed of the Patriarchs\": Thomas Jefferson and the Empire of the Imagination",
+    "precio": 44.48,
+    "categoria": "History",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 493,
+    "titulo": "You Are a Badass: How to Stop Doubting Your Greatness and Start Living an Awesome Life",
+    "precio": 12.08,
+    "categoria": "Self Help",
+    "rating": 3,
+    "autor": "alex"
+  },
+  {
+    "id": 494,
+    "titulo": "Wildlife of New York: A Five-Borough Coloring Book",
+    "precio": 22.14,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 495,
+    "titulo": "What Happened on Beale Street (Secrets of the South Mysteries #2)",
+    "precio": 25.37,
+    "categoria": "Mystery",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 496,
+    "titulo": "Unreasonable Hope: Finding Faith in the God Who Brings Purpose to Your Pain",
+    "precio": 46.33,
+    "categoria": "Spirituality",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 497,
+    "titulo": "Under the Tuscan Sun",
+    "precio": 37.33,
+    "categoria": "Travel",
+    "rating": 3,
+    "autor": "Frances Mayes"
+  },
+  {
+    "id": 498,
+    "titulo": "Toddlers Are A**holes: It's Not Your Fault",
+    "precio": 25.55,
+    "categoria": "Humor",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 499,
+    "titulo": "The Year of Living Biblically: One Man's Humble Quest to Follow the Bible as Literally as Possible",
+    "precio": 34.72,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 500,
+    "titulo": "The Whale",
+    "precio": 35.96,
+    "categoria": "Childrens",
+    "rating": 4,
+    "autor": "Julia Donaldson"
+  },
+  {
+    "id": 501,
+    "titulo": "The Story of Art",
+    "precio": 41.14,
+    "categoria": "Art",
+    "rating": 4,
+    "autor": "E. H. Gombrich"
+  },
+  {
+    "id": 502,
+    "titulo": "The Origin of Species",
+    "precio": 10.01,
+    "categoria": "Science",
+    "rating": 4,
+    "autor": "Charles Darwin"
+  },
+  {
+    "id": 503,
+    "titulo": "The Great Gatsby",
+    "precio": 36.05,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "F. Scott Fitzgerald"
+  },
+  {
+    "id": 504,
+    "titulo": "The Good Girl",
+    "precio": 49.03,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Mary Kubica"
+  },
+  {
+    "id": 505,
+    "titulo": "The Glass Castle",
+    "precio": 16.24,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "Jeannette Walls"
+  },
+  {
+    "id": 506,
+    "titulo": "The Faith of Christopher Hitchens: The Restless Soul of the World's Most Notorious Atheist",
+    "precio": 39.55,
+    "categoria": "Biography",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 507,
+    "titulo": "The Drowning Girls",
+    "precio": 35.67,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Caitlín R. Kiernan"
+  },
+  {
+    "id": 508,
+    "titulo": "The Constant Princess (The Tudor Court #1)",
+    "precio": 16.62,
+    "categoria": "Historical Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 509,
+    "titulo": "The Bourne Identity (Jason Bourne #1)",
+    "precio": 42.78,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Robert Ludlum"
+  },
+  {
+    "id": 510,
+    "titulo": "The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)",
+    "precio": 52.3,
+    "categoria": "Mystery",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 511,
+    "titulo": "The Art Book",
+    "precio": 32.34,
+    "categoria": "Art",
+    "rating": 2,
+    "autor": "Robert Crumb"
+  },
+  {
+    "id": 512,
+    "titulo": "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change",
+    "precio": 33.17,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Whizbooks"
+  },
+  {
+    "id": 513,
+    "titulo": "Team of Rivals: The Political Genius of Abraham Lincoln",
+    "precio": 20.12,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 514,
+    "titulo": "Steal Like an Artist: 10 Things Nobody Told You About Being Creative",
+    "precio": 20.9,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 515,
+    "titulo": "Sit, Stay, Love",
+    "precio": 20.9,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": "Howard, J.J"
+  },
+  {
+    "id": 516,
+    "titulo": "Sister Dear",
+    "precio": 40.2,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Kate William"
+  },
+  {
+    "id": 517,
+    "titulo": "Shrunken Treasures: Literary Classics, Short, Sweet, and Silly",
+    "precio": 52.87,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 518,
+    "titulo": "Rich Dad, Poor Dad",
+    "precio": 51.74,
+    "categoria": "Business",
+    "rating": 1,
+    "autor": "Robert T. Kiyosaki"
+  },
+  {
+    "id": 519,
+    "titulo": "Raymie Nightingale",
+    "precio": 34.41,
+    "categoria": "Childrens",
+    "rating": 2,
+    "autor": "Kate DiCamillo"
+  },
+  {
+    "id": 520,
+    "titulo": "Playing from the Heart",
+    "precio": 32.38,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "Peter H. Reynolds"
+  },
+  {
+    "id": 521,
+    "titulo": "Nightstruck: A Novel",
+    "precio": 50.35,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 522,
+    "titulo": "Naturally Lean: 125 Nourishing Gluten-Free, Plant-Based Recipes--All Under 300 Calories",
+    "precio": 11.38,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 523,
+    "titulo": "Meternity",
+    "precio": 43.58,
+    "categoria": "Womens Fiction",
+    "rating": 3,
+    "autor": "Meghann Foye"
+  },
+  {
+    "id": 524,
+    "titulo": "Memoirs of a Geisha",
+    "precio": 49.67,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Arthur Golden"
+  },
+  {
+    "id": 525,
+    "titulo": "Like Never Before (Walker Family #2)",
+    "precio": 28.77,
+    "categoria": "Christian Fiction",
+    "rating": 2,
+    "autor": "Melissa Tagg"
+  },
+  {
+    "id": 526,
+    "titulo": "Life of Pi",
+    "precio": 13.22,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Yann Martel"
+  },
+  {
+    "id": 527,
+    "titulo": "Leave This Song Behind: Teen Poetry at Its Best",
+    "precio": 51.17,
+    "categoria": "Poetry",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 528,
+    "titulo": "King's Folly (The Kinsman Chronicles #1)",
+    "precio": 39.61,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "Jill Williamson"
+  },
+  {
+    "id": 529,
+    "titulo": "John Adams",
+    "precio": 57.43,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "David McCullough"
+  },
+  {
+    "id": 530,
+    "titulo": "How to Cook Everything Vegetarian: Simple Meatless Recipes for Great Food (How to Cook Everything)",
+    "precio": 46.01,
+    "categoria": "Food and Drink",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 531,
+    "titulo": "How to Be a Domestic Goddess: Baking and the Art of Comfort Cooking",
+    "precio": 28.25,
+    "categoria": "Food and Drink",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 532,
+    "titulo": "Good in Bed (Cannie Shapiro #1)",
+    "precio": 37.05,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 533,
+    "titulo": "Fruits Basket, Vol. 7 (Fruits Basket #7)",
+    "precio": 19.57,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 534,
+    "titulo": "For the Love: Fighting for Grace in a World of Impossible Standards",
+    "precio": 45.13,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 535,
+    "titulo": "Finding God in the Ruins: How God Redeems Pain",
+    "precio": 46.64,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 536,
+    "titulo": "Every Heart a Doorway (Every Heart A Doorway #1)",
+    "precio": 12.16,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "Seanan McGuire"
+  },
+  {
+    "id": 537,
+    "titulo": "Delivering the Truth (Quaker Midwife Mystery #1)",
+    "precio": 20.89,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 538,
+    "titulo": "Counted With the Stars (Out from Egypt #1)",
+    "precio": 17.97,
+    "categoria": "Christian Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 539,
+    "titulo": "Chronicles, Vol. 1",
+    "precio": 52.6,
+    "categoria": "Music",
+    "rating": 2,
+    "autor": "Elizabeth Jane Howard"
+  },
+  {
+    "id": 540,
+    "titulo": "Blue Like Jazz: Nonreligious Thoughts on Christian Spirituality",
+    "precio": 25.77,
+    "categoria": "Christian",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 541,
+    "titulo": "Benjamin Franklin: An American Life",
+    "precio": 48.19,
+    "categoria": "Biography",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 542,
+    "titulo": "At The Existentialist CafÃ©: Freedom, Being, and apricot cocktails with: Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger, Edmund Husserl, Karl Jaspers, Maurice Merleau-Ponty and others",
+    "precio": 29.93,
+    "categoria": "Philosophy",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 543,
+    "titulo": "A Summer In Europe",
+    "precio": 44.34,
+    "categoria": "Travel",
+    "rating": 2,
+    "autor": "Marilyn Brant"
+  },
+  {
+    "id": 544,
+    "titulo": "A Short History of Nearly Everything",
+    "precio": 52.4,
+    "categoria": "History",
+    "rating": 5,
+    "autor": "Bill Bryson"
+  },
+  {
+    "id": 545,
+    "titulo": "A Gathering of Shadows (Shades of Magic #2)",
+    "precio": 44.81,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 546,
+    "titulo": "The Sound Of Love",
+    "precio": 57.84,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Norma Frances Greco"
+  },
+  {
+    "id": 547,
+    "titulo": "The Rise and Fall of the Third Reich: A History of Nazi Germany",
+    "precio": 39.67,
+    "categoria": "History",
+    "rating": 2,
+    "autor": "WILLIAM L. SHIRER"
+  },
+  {
+    "id": 548,
+    "titulo": "The Perks of Being a Wallflower",
+    "precio": 55.02,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Stephen Chbosky"
+  },
+  {
+    "id": 549,
+    "titulo": "The Mysterious Affair at Styles (Hercule Poirot #1)",
+    "precio": 24.8,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 550,
+    "titulo": "The Man Who Mistook His Wife for a Hat and Other Clinical Tales",
+    "precio": 59.45,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Oliver Sacks"
+  },
+  {
+    "id": 551,
+    "titulo": "The Makings of a Fatherless Child",
+    "precio": 31.58,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Chandler Alexander"
+  },
+  {
+    "id": 552,
+    "titulo": "The Joy of Cooking",
+    "precio": 43.27,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "Irma S. Rombauer"
+  },
+  {
+    "id": 553,
+    "titulo": "The Invention of Wings",
+    "precio": 37.34,
+    "categoria": "Historical Fiction",
+    "rating": 1,
+    "autor": "Sue Monk Kidd"
+  },
+  {
+    "id": 554,
+    "titulo": "The Hobbit (Middle-Earth Universe)",
+    "precio": 17.8,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 555,
+    "titulo": "The Great Railway Bazaar",
+    "precio": 30.54,
+    "categoria": "Travel",
+    "rating": 1,
+    "autor": "Paul Theroux"
+  },
+  {
+    "id": 556,
+    "titulo": "The Golden Compass (His Dark Materials #1)",
+    "precio": 18.77,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 557,
+    "titulo": "The God Delusion",
+    "precio": 46.85,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Richard Dawkins"
+  },
+  {
+    "id": 558,
+    "titulo": "The Girl You Left Behind (The Girl You Left Behind #1)",
+    "precio": 15.79,
+    "categoria": "Historical",
+    "rating": 1,
+    "autor": "Jojo Moyes"
+  },
+  {
+    "id": 559,
+    "titulo": "The Fellowship of the Ring (The Lord of the Rings #1)",
+    "precio": 10.27,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Alison Sage"
+  },
+  {
+    "id": 560,
+    "titulo": "The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1)",
+    "precio": 15.42,
+    "categoria": "Poetry",
+    "rating": 5,
+    "autor": "Richard J. Finneran"
+  },
+  {
+    "id": 561,
+    "titulo": "The Barefoot Contessa Cookbook",
+    "precio": 59.92,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": "Ina Garten"
+  },
+  {
+    "id": 562,
+    "titulo": "Tell the Wolves I'm Home",
+    "precio": 50.96,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": "Carol Rifka Brunt"
+  },
+  {
+    "id": 563,
+    "titulo": "Ship Leaves Harbor: Essays on Travel by a Recovering Journeyman",
+    "precio": 30.6,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 564,
+    "titulo": "Pride and Prejudice",
+    "precio": 19.27,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": "Jane Austen"
+  },
+  {
+    "id": 565,
+    "titulo": "Musicophilia: Tales of Music and the Brain",
+    "precio": 46.58,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Key Key Summaries"
+  },
+  {
+    "id": 566,
+    "titulo": "Mere Christianity",
+    "precio": 48.51,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "C. S. Lewis"
+  },
+  {
+    "id": 567,
+    "titulo": "Me Before You (Me Before You #1)",
+    "precio": 19.02,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Rachel Banks"
+  },
+  {
+    "id": 568,
+    "titulo": "In the Woods (Dublin Murder Squad #1)",
+    "precio": 38.38,
+    "categoria": "Mystery",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 569,
+    "titulo": "In Cold Blood",
+    "precio": 49.98,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Truman Capote"
+  },
+  {
+    "id": 570,
+    "titulo": "How to Stop Worrying and Start Living",
+    "precio": 46.49,
+    "categoria": "Self Help",
+    "rating": 5,
+    "autor": "Dale Carnegie"
+  },
+  {
+    "id": 571,
+    "titulo": "Give It Back",
+    "precio": 18.32,
+    "categoria": "Thriller",
+    "rating": 2,
+    "autor": "Naja Marie Aidt"
+  },
+  {
+    "id": 572,
+    "titulo": "Girl, Interrupted",
+    "precio": 42.14,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Susanna Kaysen"
+  },
+  {
+    "id": 573,
+    "titulo": "Fun Home: A Family Tragicomic",
+    "precio": 56.59,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 574,
+    "titulo": "Fruits Basket, Vol. 6 (Fruits Basket #6)",
+    "precio": 20.96,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 575,
+    "titulo": "Deception Point",
+    "precio": 40.32,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Dan Brown"
+  },
+  {
+    "id": 576,
+    "titulo": "Death Note, Vol. 6: Give-and-Take (Death Note #6)",
+    "precio": 36.39,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 577,
+    "titulo": "Catherine the Great: Portrait of a Woman",
+    "precio": 58.55,
+    "categoria": "History",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 578,
+    "titulo": "Better Homes and Gardens New Cook Book",
+    "precio": 39.61,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": "Better Homes and Gardens"
+  },
+  {
+    "id": 579,
+    "titulo": "An Unquiet Mind: A Memoir of Moods and Madness",
+    "precio": 21.3,
+    "categoria": "Psychology",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 580,
+    "titulo": "A Year in Provence (Provence #1)",
+    "precio": 56.88,
+    "categoria": "Travel",
+    "rating": 4,
+    "autor": "Peter Mayle"
+  },
+  {
+    "id": 581,
+    "titulo": "World Without End (The Pillars of the Earth #2)",
+    "precio": 32.97,
+    "categoria": "Historical Fiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 582,
+    "titulo": "Will Grayson, Will Grayson (Will Grayson, Will Grayson)",
+    "precio": 47.31,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "John Green"
+  },
+  {
+    "id": 583,
+    "titulo": "Why Save the Bankers?: And Other Essays on Our Economic and Political Crisis",
+    "precio": 48.67,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 584,
+    "titulo": "Where She Went (If I Stay #2)",
+    "precio": 41.73,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "Book*Sense"
+  },
+  {
+    "id": 585,
+    "titulo": "What If?: Serious Scientific Answers to Absurd Hypothetical Questions",
+    "precio": 53.68,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Randall Munroe"
+  },
+  {
+    "id": 586,
+    "titulo": "Two Summers",
+    "precio": 14.64,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Nora Roberts"
+  },
+  {
+    "id": 587,
+    "titulo": "This Is Your Brain on Music: The Science of a Human Obsession",
+    "precio": 38.4,
+    "categoria": "Music",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 588,
+    "titulo": "The Secret Garden",
+    "precio": 15.08,
+    "categoria": "Classics",
+    "rating": 4,
+    "autor": "Frances Hodgson Burnett"
+  },
+  {
+    "id": 589,
+    "titulo": "The Raven King (The Raven Cycle #4)",
+    "precio": 30.57,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 590,
+    "titulo": "The Raven Boys (The Raven Cycle #1)",
+    "precio": 57.74,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 591,
+    "titulo": "The Power Greens Cookbook: 140 Delicious Superfood Recipes",
+    "precio": 11.05,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 592,
+    "titulo": "The Metamorphosis",
+    "precio": 28.58,
+    "categoria": "Classics",
+    "rating": 1,
+    "autor": "Kuper, Peter"
+  },
+  {
+    "id": 593,
+    "titulo": "The Mathews Men: Seven Brothers and the War Against Hitler's U-boats",
+    "precio": 42.91,
+    "categoria": "History",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 594,
+    "titulo": "The Little Paris Bookshop",
+    "precio": 24.73,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Nina George"
+  },
+  {
+    "id": 595,
+    "titulo": "The Hiding Place",
+    "precio": 55.91,
+    "categoria": "History",
+    "rating": 4,
+    "autor": "Corrie ten Boom"
+  },
+  {
+    "id": 596,
+    "titulo": "The Grand Design",
+    "precio": 13.76,
+    "categoria": "Science",
+    "rating": 3,
+    "autor": "Stephen Hawking"
+  },
+  {
+    "id": 597,
+    "titulo": "The Firm",
+    "precio": 45.56,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "John Grisham"
+  },
+  {
+    "id": 598,
+    "titulo": "The Fault in Our Stars",
+    "precio": 47.22,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "John Green"
+  },
+  {
+    "id": 599,
+    "titulo": "The False Prince (The Ascendance Trilogy #1)",
+    "precio": 56.0,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 600,
+    "titulo": "The Expatriates",
+    "precio": 44.58,
+    "categoria": "Fiction",
+    "rating": 2,
+    "autor": "Janice Y. K. Lee"
+  },
+  {
+    "id": 601,
+    "titulo": "The Dream Thieves (The Raven Cycle #2)",
+    "precio": 34.5,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 602,
+    "titulo": "The Darkest Corners",
+    "precio": 11.33,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Elizabeth Haynes"
+  },
+  {
+    "id": 603,
+    "titulo": "The Crossover",
+    "precio": 38.77,
+    "categoria": "Poetry",
+    "rating": 4,
+    "autor": "Kwame Alexander"
+  },
+  {
+    "id": 604,
+    "titulo": "The 5th Wave (The 5th Wave #1)",
+    "precio": 11.83,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Richard Yancey"
+  },
+  {
+    "id": 605,
+    "titulo": "Tell the Wind and Fire",
+    "precio": 45.51,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": "Sarah Rees Brennan"
+  },
+  {
+    "id": 606,
+    "titulo": "Tell Me Three Things",
+    "precio": 41.81,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Julie Buxbaum"
+  },
+  {
+    "id": 607,
+    "titulo": "Talking to Girls About Duran Duran: One Young Man's Quest for True Love and a Cooler Haircut",
+    "precio": 25.15,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 608,
+    "titulo": "Siddhartha",
+    "precio": 34.22,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Hermann Hesse"
+  },
+  {
+    "id": 609,
+    "titulo": "Shiver (The Wolves of Mercy Falls #1)",
+    "precio": 16.23,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 610,
+    "titulo": "Remember Me?",
+    "precio": 11.48,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Christopher Pike"
+  },
+  {
+    "id": 611,
+    "titulo": "Red Dragon (Hannibal Lecter #1)",
+    "precio": 23.37,
+    "categoria": "Horror",
+    "rating": 3,
+    "autor": "Thomas Harris"
+  },
+  {
+    "id": 612,
+    "titulo": "Peak: Secrets from the New Science of Expertise",
+    "precio": 16.28,
+    "categoria": "Science",
+    "rating": 2,
+    "autor": "Anders Ericsson"
+  },
+  {
+    "id": 613,
+    "titulo": "My Mother Was Nuts",
+    "precio": 31.63,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Penny Marshall"
+  },
+  {
+    "id": 614,
+    "titulo": "Mexican Today: New and Rediscovered Recipes for Contemporary Kitchens",
+    "precio": 24.91,
+    "categoria": "Food and Drink",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 615,
+    "titulo": "Maybe Something Beautiful: How Art Transformed a Neighborhood",
+    "precio": 22.54,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 616,
+    "titulo": "Lola and the Boy Next Door (Anna and the French Kiss #2)",
+    "precio": 23.63,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 617,
+    "titulo": "Logan Kade (Fallen Crest High #5.5)",
+    "precio": 13.12,
+    "categoria": "Academic",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 618,
+    "titulo": "Last One Home (New Beginnings #1)",
+    "precio": 59.98,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 619,
+    "titulo": "Killing Floor (Jack Reacher #1)",
+    "precio": 31.49,
+    "categoria": "Thriller",
+    "rating": 4,
+    "autor": "Lee Child"
+  },
+  {
+    "id": 620,
+    "titulo": "Kill the Boy Band",
+    "precio": 15.52,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Goldy Moldavsky"
+  },
+  {
+    "id": 621,
+    "titulo": "Isla and the Happily Ever After (Anna and the French Kiss #3)",
+    "precio": 48.13,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 622,
+    "titulo": "If I Stay (If I Stay #1)",
+    "precio": 38.13,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Gayle Forman"
+  },
+  {
+    "id": 623,
+    "titulo": "I Know Why the Caged Bird Sings (Maya Angelou's Autobiography #1)",
+    "precio": 36.55,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 624,
+    "titulo": "Harry Potter and the Deathly Hallows (Harry Potter #7)",
+    "precio": 23.32,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 625,
+    "titulo": "Fruits Basket, Vol. 5 (Fruits Basket #5)",
+    "precio": 16.33,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 626,
+    "titulo": "Foundation (Foundation (Publication Order) #1)",
+    "precio": 32.42,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 627,
+    "titulo": "Fool Me Once",
+    "precio": 16.96,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Fern Michaels"
+  },
+  {
+    "id": 628,
+    "titulo": "Find Her (Detective D.D. Warren #8)",
+    "precio": 22.37,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 629,
+    "titulo": "Evicted: Poverty and Profit in the American City",
+    "precio": 42.27,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 630,
+    "titulo": "Drama",
+    "precio": 38.7,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Raina Telgemeier"
+  },
+  {
+    "id": 631,
+    "titulo": "Dracula the Un-Dead",
+    "precio": 35.63,
+    "categoria": "Horror",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 632,
+    "titulo": "Digital Fortress",
+    "precio": 58.0,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Dan Brown"
+  },
+  {
+    "id": 633,
+    "titulo": "Death Note, Vol. 5: Whiteout (Death Note #5)",
+    "precio": 52.41,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 634,
+    "titulo": "Data, A Love Story: How I Gamed Online Dating to Meet My Match",
+    "precio": 32.35,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 635,
+    "titulo": "Critique of Pure Reason",
+    "precio": 20.75,
+    "categoria": "Philosophy",
+    "rating": 1,
+    "autor": "Immanuel Kant"
+  },
+  {
+    "id": 636,
+    "titulo": "Booked",
+    "precio": 17.49,
+    "categoria": "Poetry",
+    "rating": 5,
+    "autor": "Markus Zusak"
+  },
+  {
+    "id": 637,
+    "titulo": "Blue Lily, Lily Blue (The Raven Cycle #3)",
+    "precio": 34.13,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 638,
+    "titulo": "Approval Junkie: Adventures in Caring Too Much",
+    "precio": 58.81,
+    "categoria": "Autobiography",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 639,
+    "titulo": "An Abundance of Katherines",
+    "precio": 10.0,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "John Green"
+  },
+  {
+    "id": 640,
+    "titulo": "America's War for the Greater Middle East: A Military History",
+    "precio": 51.22,
+    "categoria": "History",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 641,
+    "titulo": "Alight (The Generations Trilogy #2)",
+    "precio": 58.59,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 642,
+    "titulo": "A Girl's Guide to Moving On (New Beginnings #2)",
+    "precio": 31.3,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 643,
+    "titulo": "A Game of Thrones (A Song of Ice and Fire #1)",
+    "precio": 46.42,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "George R. R. Martin"
+  },
+  {
+    "id": 644,
+    "titulo": "A Feast for Crows (A Song of Ice and Fire #4)",
+    "precio": 17.21,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "George R. R. Martin"
+  },
+  {
+    "id": 645,
+    "titulo": "A Clash of Kings (A Song of Ice and Fire #2)",
+    "precio": 10.79,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "George R. R. Martin"
+  },
+  {
+    "id": 646,
+    "titulo": "Vogue Colors A to Z: A Fashion Coloring Book",
+    "precio": 52.35,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 647,
+    "titulo": "The Shining (The Shining #1)",
+    "precio": 27.88,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 648,
+    "titulo": "The Pilgrim's Progress",
+    "precio": 50.26,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "John Bunyan"
+  },
+  {
+    "id": 649,
+    "titulo": "The Perfect Play (Play by Play #1)",
+    "precio": 59.99,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": "Margaret Elizabeth Child- Villiers (C"
+  },
+  {
+    "id": 650,
+    "titulo": "The Passion of Dolssa",
+    "precio": 28.32,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": "Julie Berry"
+  },
+  {
+    "id": 651,
+    "titulo": "The Jazz of Physics: The Secret Link Between Music and the Structure of the Universe",
+    "precio": 38.71,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 652,
+    "titulo": "The Hunger Games (The Hunger Games #1)",
+    "precio": 29.85,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Suzanne Collins"
+  },
+  {
+    "id": 653,
+    "titulo": "The Hound of the Baskervilles (Sherlock Holmes #5)",
+    "precio": 14.82,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "Arthur Conan Doyle"
+  },
+  {
+    "id": 654,
+    "titulo": "The Gunning of America: Business and the Making of American Gun Culture",
+    "precio": 16.81,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Pamela Haag"
+  },
+  {
+    "id": 655,
+    "titulo": "The Geography of Bliss: One Grump's Search for the Happiest Places in the World",
+    "precio": 28.23,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 656,
+    "titulo": "The Demonists (Demonist #1)",
+    "precio": 52.11,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 657,
+    "titulo": "The Demon Prince of Momochi House, Vol. 4 (The Demon Prince of Momochi House #4)",
+    "precio": 27.88,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": "Aya Shouoto"
+  },
+  {
+    "id": 658,
+    "titulo": "The Bone Hunters (Lexy Vaughan & Steven Macaulay #2)",
+    "precio": 59.71,
+    "categoria": "Thriller",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 659,
+    "titulo": "The Beast (Black Dagger Brotherhood #14)",
+    "precio": 46.08,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 660,
+    "titulo": "Some Women",
+    "precio": 13.73,
+    "categoria": "Womens Fiction",
+    "rating": 5,
+    "autor": "Robert Mapplethorpe"
+  },
+  {
+    "id": 661,
+    "titulo": "Shopaholic Ties the Knot (Shopaholic #3)",
+    "precio": 48.39,
+    "categoria": "Womens Fiction",
+    "rating": 5,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 662,
+    "titulo": "Paper and Fire (The Great Library #2)",
+    "precio": 49.45,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "Rachel Caine"
+  },
+  {
+    "id": 663,
+    "titulo": "Outlander (Outlander #1)",
+    "precio": 19.67,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Diana Gabaldon"
+  },
+  {
+    "id": 664,
+    "titulo": "Orchestra of Exiles: The Story of Bronislaw Huberman, the Israel Philharmonic, and the One Thousand Jews He Saved from Nazi Horrors",
+    "precio": 12.36,
+    "categoria": "Music",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 665,
+    "titulo": "No One Here Gets Out Alive",
+    "precio": 20.02,
+    "categoria": "Music",
+    "rating": 5,
+    "autor": "Jerry Hopkins"
+  },
+  {
+    "id": 666,
+    "titulo": "Night Shift (Night Shift #1-20)",
+    "precio": 12.75,
+    "categoria": "Horror",
+    "rating": 4,
+    "autor": "Nora Roberts"
+  },
+  {
+    "id": 667,
+    "titulo": "Needful Things",
+    "precio": 47.51,
+    "categoria": "Horror",
+    "rating": 4,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 668,
+    "titulo": "Mockingjay (The Hunger Games #3)",
+    "precio": 20.44,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": "Suzanne Collins"
+  },
+  {
+    "id": 669,
+    "titulo": "Misery",
+    "precio": 34.79,
+    "categoria": "Horror",
+    "rating": 2,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 670,
+    "titulo": "Little Women (Little Women #1)",
+    "precio": 28.07,
+    "categoria": "Classics",
+    "rating": 4,
+    "autor": "Louisa May Alcott"
+  },
+  {
+    "id": 671,
+    "titulo": "It",
+    "precio": 25.01,
+    "categoria": "Horror",
+    "rating": 3,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 672,
+    "titulo": "Harry Potter and the Sorcerer's Stone (Harry Potter #1)",
+    "precio": 13.9,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Drew Struzan"
+  },
+  {
+    "id": 673,
+    "titulo": "Harry Potter and the Prisoner of Azkaban (Harry Potter #3)",
+    "precio": 24.17,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 674,
+    "titulo": "Harry Potter and the Order of the Phoenix (Harry Potter #5)",
+    "precio": 31.63,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 675,
+    "titulo": "Harry Potter and the Half-Blood Prince (Harry Potter #6)",
+    "precio": 48.75,
+    "categoria": "Fantasy",
+    "rating": 5,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 676,
+    "titulo": "Harry Potter and the Chamber of Secrets (Harry Potter #2)",
+    "precio": 14.74,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 677,
+    "titulo": "Gone with the Wind",
+    "precio": 32.49,
+    "categoria": "Classics",
+    "rating": 3,
+    "autor": "Margaret Mitchell"
+  },
+  {
+    "id": 678,
+    "titulo": "God Is Not Great: How Religion Poisons Everything",
+    "precio": 27.8,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 679,
+    "titulo": "Girl With a Pearl Earring",
+    "precio": 26.77,
+    "categoria": "Historical Fiction",
+    "rating": 1,
+    "autor": "Tracy Chevalier"
+  },
+  {
+    "id": 680,
+    "titulo": "Fruits Basket, Vol. 4 (Fruits Basket #4)",
+    "precio": 50.44,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": "高屋奈月"
+  },
+  {
+    "id": 681,
+    "titulo": "Far From True (Promise Falls Trilogy #2)",
+    "precio": 34.93,
+    "categoria": "Thriller",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 682,
+    "titulo": "Dark Lover (Black Dagger Brotherhood #1)",
+    "precio": 12.87,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 683,
+    "titulo": "Confessions of a Shopaholic (Shopaholic #1)",
+    "precio": 48.94,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 684,
+    "titulo": "Changing the Game (Play by Play #2)",
+    "precio": 13.38,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": "Jaci Burton"
+  },
+  {
+    "id": 685,
+    "titulo": "Candide",
+    "precio": 58.63,
+    "categoria": "Classics",
+    "rating": 3,
+    "autor": "Voltaire"
+  },
+  {
+    "id": 686,
+    "titulo": "Can You Keep a Secret?",
+    "precio": 21.94,
+    "categoria": "Womens Fiction",
+    "rating": 1,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 687,
+    "titulo": "Atlas Shrugged",
+    "precio": 26.58,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Ayn Rand"
+  },
+  {
+    "id": 688,
+    "titulo": "Animal Farm",
+    "precio": 57.22,
+    "categoria": "Classics",
+    "rating": 3,
+    "autor": "George Orwell"
+  },
+  {
+    "id": 689,
+    "titulo": "A Walk to Remember",
+    "precio": 56.43,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": "Nicholas Sparks"
+  },
+  {
+    "id": 690,
+    "titulo": "A New Earth: Awakening to Your Life's Purpose",
+    "precio": 55.65,
+    "categoria": "Spirituality",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 691,
+    "titulo": "A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam",
+    "precio": 27.62,
+    "categoria": "Religion",
+    "rating": 1,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 692,
+    "titulo": "'Salem's Lot",
+    "precio": 49.56,
+    "categoria": "Horror",
+    "rating": 4,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 693,
+    "titulo": "Zero History (Blue Ant #3)",
+    "precio": 34.77,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 694,
+    "titulo": "Wuthering Heights",
+    "precio": 17.73,
+    "categoria": "Classics",
+    "rating": 3,
+    "autor": "Emily Brontë"
+  },
+  {
+    "id": 695,
+    "titulo": "World War Z: An Oral History of the Zombie War",
+    "precio": 21.8,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 696,
+    "titulo": "Wild: From Lost to Found on the Pacific Crest Trail",
+    "precio": 46.02,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Whizbooks"
+  },
+  {
+    "id": 697,
+    "titulo": "Where'd You Go, Bernadette",
+    "precio": 18.13,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Maria Semple"
+  },
+  {
+    "id": 698,
+    "titulo": "When You Are Engulfed in Flames",
+    "precio": 30.89,
+    "categoria": "Humor",
+    "rating": 5,
+    "autor": "David Sedaris"
+  },
+  {
+    "id": 699,
+    "titulo": "We the People: The Modern-Day Figures Who Have Reshaped and Affirmed the Founding Fathers' Vision of America",
+    "precio": 31.95,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 700,
+    "titulo": "We Are All Completely Beside Ourselves",
+    "precio": 24.04,
+    "categoria": "Contemporary",
+    "rating": 1,
+    "autor": "Karen Joy Fowler"
+  },
+  {
+    "id": 701,
+    "titulo": "Walk the Edge (Thunder Road #2)",
+    "precio": 32.36,
+    "categoria": "Young Adult",
+    "rating": 3,
+    "autor": "Katie McGarry"
+  },
+  {
+    "id": 702,
+    "titulo": "Voyager (Outlander #3)",
+    "precio": 21.07,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 703,
+    "titulo": "Very Good Lives: The Fringe Benefits of Failure and the Importance of Imagination",
+    "precio": 50.66,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 704,
+    "titulo": "Vegan Vegetarian Omnivore: Dinner for Everyone at the Table",
+    "precio": 13.66,
+    "categoria": "Food and Drink",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 705,
+    "titulo": "Unstuffed: Decluttering Your Home, Mind, and Soul",
+    "precio": 58.09,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 706,
+    "titulo": "Under the Banner of Heaven: A Story of Violent Faith",
+    "precio": 30.0,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Jon Jon"
+  },
+  {
+    "id": 707,
+    "titulo": "Two Boys Kissing",
+    "precio": 32.74,
+    "categoria": "Young Adult",
+    "rating": 2,
+    "autor": "David Levithan"
+  },
+  {
+    "id": 708,
+    "titulo": "Twilight (Twilight #1)",
+    "precio": 41.93,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Stephenie Meyer"
+  },
+  {
+    "id": 709,
+    "titulo": "Twenties Girl",
+    "precio": 42.8,
+    "categoria": "Womens Fiction",
+    "rating": 2,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 710,
+    "titulo": "Trespassing Across America: One Man's Epic, Never-Done-Before (and Sort of Illegal) Hike Across the Heartland",
+    "precio": 53.51,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 711,
+    "titulo": "Three-Martini Lunch",
+    "precio": 23.21,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Suzanne Rindell"
+  },
+  {
+    "id": 712,
+    "titulo": "Thinking, Fast and Slow",
+    "precio": 21.14,
+    "categoria": "Psychology",
+    "rating": 1,
+    "autor": "Daniel Kahneman"
+  },
+  {
+    "id": 713,
+    "titulo": "The Wild Robot",
+    "precio": 56.07,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": "Peter Brown"
+  },
+  {
+    "id": 714,
+    "titulo": "The Wicked + The Divine, Vol. 3: Commercial Suicide (The Wicked + The Divine)",
+    "precio": 14.41,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 715,
+    "titulo": "The Undomestic Goddess",
+    "precio": 45.75,
+    "categoria": "Womens Fiction",
+    "rating": 4,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 716,
+    "titulo": "The Travelers",
+    "precio": 15.77,
+    "categoria": "Thriller",
+    "rating": 1,
+    "autor": "Audrey Niffenegger"
+  },
+  {
+    "id": 717,
+    "titulo": "The Tipping Point: How Little Things Can Make a Big Difference",
+    "precio": 10.02,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 718,
+    "titulo": "The Thing About Jellyfish",
+    "precio": 48.77,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "Ali Benjamin"
+  },
+  {
+    "id": 719,
+    "titulo": "The Stand",
+    "precio": 57.86,
+    "categoria": "Horror",
+    "rating": 2,
+    "autor": "Stephen King"
+  },
+  {
+    "id": 720,
+    "titulo": "The Smitten Kitchen Cookbook",
+    "precio": 23.59,
+    "categoria": "Food and Drink",
+    "rating": 1,
+    "autor": "Deb Perelman"
+  },
+  {
+    "id": 721,
+    "titulo": "The Silkworm (Cormoran Strike #2)",
+    "precio": 23.05,
+    "categoria": "Mystery",
+    "rating": 5,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 722,
+    "titulo": "The Sandman, Vol. 3: Dream Country (The Sandman (volumes) #3)",
+    "precio": 55.55,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 723,
+    "titulo": "The Rose & the Dagger (The Wrath and the Dawn #2)",
+    "precio": 58.64,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 724,
+    "titulo": "The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+    "precio": 23.21,
+    "categoria": "Travel",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 725,
+    "titulo": "The Rise of Theodore Roosevelt (Theodore Roosevelt #1)",
+    "precio": 42.57,
+    "categoria": "Biography",
+    "rating": 3,
+    "autor": "Edmund Morris"
+  },
+  {
+    "id": 726,
+    "titulo": "The Restaurant at the End of the Universe (Hitchhiker's Guide to the Galaxy #2)",
+    "precio": 10.92,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": "Douglas Adams"
+  },
+  {
+    "id": 727,
+    "titulo": "The Rest Is Noise: Listening to the Twentieth Century",
+    "precio": 34.77,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 728,
+    "titulo": "The Red Tent",
+    "precio": 35.66,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": "Anita Diamant"
+  },
+  {
+    "id": 729,
+    "titulo": "The Purpose Driven Life: What on Earth Am I Here for?",
+    "precio": 37.19,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Rick Warren"
+  },
+  {
+    "id": 730,
+    "titulo": "The Purest Hook (Second Circle Tattoos #3)",
+    "precio": 12.25,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 731,
+    "titulo": "The Picture of Dorian Gray",
+    "precio": 29.7,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "Oscar Wilde"
+  },
+  {
+    "id": 732,
+    "titulo": "The Paris Wife",
+    "precio": 36.8,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Paula McLain"
+  },
+  {
+    "id": 733,
+    "titulo": "The Obsession",
+    "precio": 45.43,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": "Danielle Lori"
+  },
+  {
+    "id": 734,
+    "titulo": "The Nightingale",
+    "precio": 26.26,
+    "categoria": "Fiction",
+    "rating": 4,
+    "autor": "Kristin Hannah"
+  },
+  {
+    "id": 735,
+    "titulo": "The New Guy (and Other Senior Year Distractions)",
+    "precio": 44.92,
+    "categoria": "Young Adult",
+    "rating": 3,
+    "autor": "Amy Spalding"
+  },
+  {
+    "id": 736,
+    "titulo": "The Nanny Diaries (Nanny #1)",
+    "precio": 52.53,
+    "categoria": "Womens Fiction",
+    "rating": 5,
+    "autor": "Emma McLaughlin"
+  },
+  {
+    "id": 737,
+    "titulo": "The Name of God is Mercy",
+    "precio": 37.25,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Francis Pope"
+  },
+  {
+    "id": 738,
+    "titulo": "The Maze Runner (The Maze Runner #1)",
+    "precio": 20.93,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "James Dashner"
+  },
+  {
+    "id": 739,
+    "titulo": "The Lover's Dictionary",
+    "precio": 58.09,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "David Levithan"
+  },
+  {
+    "id": 740,
+    "titulo": "The Lonely Ones",
+    "precio": 43.59,
+    "categoria": "Childrens",
+    "rating": 5,
+    "autor": "Louis L'Amour"
+  },
+  {
+    "id": 741,
+    "titulo": "The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
+    "precio": 33.92,
+    "categoria": "Business",
+    "rating": 3,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 742,
+    "titulo": "The Last Painting of Sara de Vos",
+    "precio": 55.55,
+    "categoria": "Historical Fiction",
+    "rating": 2,
+    "autor": "Dominic Smith"
+  },
+  {
+    "id": 743,
+    "titulo": "The Land of 10,000 Madonnas",
+    "precio": 29.64,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "Kate Hattemer"
+  },
+  {
+    "id": 744,
+    "titulo": "The Infinities",
+    "precio": 27.41,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "David Deutsch"
+  },
+  {
+    "id": 745,
+    "titulo": "The Husband's Secret",
+    "precio": 52.51,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Liane Moriarty"
+  },
+  {
+    "id": 746,
+    "titulo": "The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1)",
+    "precio": 47.8,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Douglas Adams"
+  },
+  {
+    "id": 747,
+    "titulo": "The Guns of August",
+    "precio": 14.54,
+    "categoria": "History",
+    "rating": 2,
+    "autor": "Barbara Tuchman"
+  },
+  {
+    "id": 748,
+    "titulo": "The Guernsey Literary and Potato Peel Pie Society",
+    "precio": 49.53,
+    "categoria": "Historical Fiction",
+    "rating": 1,
+    "autor": "Mary Ann Shaffer"
+  },
+  {
+    "id": 749,
+    "titulo": "The Goldfinch",
+    "precio": 43.58,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Donna Tartt"
+  },
+  {
+    "id": 750,
+    "titulo": "The Giver (The Giver Quartet #1)",
+    "precio": 12.3,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Whizbooks"
+  },
+  {
+    "id": 751,
+    "titulo": "The Girl with All the Gifts",
+    "precio": 49.47,
+    "categoria": "Horror",
+    "rating": 3,
+    "autor": "Mike Carey"
+  },
+  {
+    "id": 752,
+    "titulo": "The Girl Who Played with Fire (Millennium Trilogy #2)",
+    "precio": 22.14,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 753,
+    "titulo": "The Girl Who Kicked the Hornet's Nest (Millennium Trilogy #3)",
+    "precio": 57.48,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 754,
+    "titulo": "The Exiled",
+    "precio": 43.45,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": "Cinda Williams Chima"
+  },
+  {
+    "id": 755,
+    "titulo": "The End of Faith: Religion, Terror, and the Future of Reason",
+    "precio": 22.13,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 756,
+    "titulo": "The Elegant Universe: Superstrings, Hidden Dimensions, and the Quest for the Ultimate Theory",
+    "precio": 13.03,
+    "categoria": "Science",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 757,
+    "titulo": "The Disappearing Spoon: And Other True Tales of Madness, Love, and the History of the World from the Periodic Table of the Elements",
+    "precio": 57.35,
+    "categoria": "Science",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 758,
+    "titulo": "The Devil Wears Prada (The Devil Wears Prada #1)",
+    "precio": 44.29,
+    "categoria": "Womens Fiction",
+    "rating": 1,
+    "autor": "Evelyn Gick"
+  },
+  {
+    "id": 759,
+    "titulo": "The Demon-Haunted World: Science as a Candle in the Dark",
+    "precio": 52.25,
+    "categoria": "Default",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 760,
+    "titulo": "The Day the Crayons Came Home (Crayons)",
+    "precio": 26.33,
+    "categoria": "Childrens",
+    "rating": 5,
+    "autor": "Drew Daywalt"
+  },
+  {
+    "id": 761,
+    "titulo": "The Da Vinci Code (Robert Langdon #2)",
+    "precio": 22.96,
+    "categoria": "Fiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 762,
+    "titulo": "The Cuckoo's Calling (Cormoran Strike #1)",
+    "precio": 19.21,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 763,
+    "titulo": "The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition])",
+    "precio": 26.78,
+    "categoria": "Classics",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 764,
+    "titulo": "The Complete Poems",
+    "precio": 41.32,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": "Anne Sexton"
+  },
+  {
+    "id": 765,
+    "titulo": "The Catcher in the Rye",
+    "precio": 24.55,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "J. D. Salinger"
+  },
+  {
+    "id": 766,
+    "titulo": "The Cat in the Hat (Beginner Books B-1)",
+    "precio": 16.26,
+    "categoria": "Childrens",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 767,
+    "titulo": "The Case for Christ (Cases for Christianity)",
+    "precio": 47.84,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "Immanuel Bourne"
+  },
+  {
+    "id": 768,
+    "titulo": "The Book Thief",
+    "precio": 53.49,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Markus Zusak"
+  },
+  {
+    "id": 769,
+    "titulo": "The Book of Basketball: The NBA According to The Sports Guy",
+    "precio": 44.84,
+    "categoria": "Sports and Games",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 770,
+    "titulo": "The Blind Side: Evolution of a Game",
+    "precio": 53.71,
+    "categoria": "Add a comment",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 771,
+    "titulo": "The Autobiography of Malcolm X",
+    "precio": 23.43,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Harold Bloom"
+  },
+  {
+    "id": 772,
+    "titulo": "The Art of Simple Food: Notes, Lessons, and Recipes from a Delicious Revolution",
+    "precio": 34.32,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 773,
+    "titulo": "The Art of Fielding",
+    "precio": 22.1,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Chad Harbach"
+  },
+  {
+    "id": 774,
+    "titulo": "Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",
+    "precio": 25.83,
+    "categoria": "Science",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 775,
+    "titulo": "Stiff: The Curious Lives of Human Cadavers",
+    "precio": 36.74,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 776,
+    "titulo": "Spilled Milk: Based on a True Story",
+    "precio": 49.51,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 777,
+    "titulo": "Something Borrowed (Darcy & Rachel #1)",
+    "precio": 48.96,
+    "categoria": "Womens Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 778,
+    "titulo": "Something Blue (Darcy & Rachel #2)",
+    "precio": 54.62,
+    "categoria": "Womens Fiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 779,
+    "titulo": "Soldier (Talon #3)",
+    "precio": 24.72,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "Julie Kagawa"
+  },
+  {
+    "id": 780,
+    "titulo": "Shopaholic & Baby (Shopaholic #5)",
+    "precio": 46.45,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 781,
+    "titulo": "Seven Days in the Art World",
+    "precio": 52.33,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "Sarah Thornton"
+  },
+  {
+    "id": 782,
+    "titulo": "Seven Brief Lessons on Physics",
+    "precio": 30.6,
+    "categoria": "Science",
+    "rating": 4,
+    "autor": "Carlo Rovelli"
+  },
+  {
+    "id": 783,
+    "titulo": "Scarlet (The Lunar Chronicles #2)",
+    "precio": 14.57,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 784,
+    "titulo": "Sarah's Key",
+    "precio": 46.29,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "Tatiana de Rosnay"
+  },
+  {
+    "id": 785,
+    "titulo": "Saga, Volume 3 (Saga (Collected Editions) #3)",
+    "precio": 21.57,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 786,
+    "titulo": "Running with Scissors",
+    "precio": 12.91,
+    "categoria": "Autobiography",
+    "rating": 4,
+    "autor": "Augusten Burroughs"
+  },
+  {
+    "id": 787,
+    "titulo": "Rogue Lawyer (Rogue Lawyer #1)",
+    "precio": 50.11,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "John Grisham"
+  },
+  {
+    "id": 788,
+    "titulo": "Rise of the Rocket Girls: The Women Who Propelled Us, from Missiles to the Moon to Mars",
+    "precio": 41.67,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 789,
+    "titulo": "Rework",
+    "precio": 44.88,
+    "categoria": "Business",
+    "rating": 2,
+    "autor": "Jason Fried"
+  },
+  {
+    "id": 790,
+    "titulo": "Reservations for Two",
+    "precio": 11.1,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": "Jennifer Lohmann"
+  },
+  {
+    "id": 791,
+    "titulo": "Red: The True Story of Red Riding Hood",
+    "precio": 28.54,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": "Liesl Shurtliff"
+  },
+  {
+    "id": 792,
+    "titulo": "Ready Player One",
+    "precio": 19.07,
+    "categoria": "Science Fiction",
+    "rating": 4,
+    "autor": "Ernest Cline"
+  },
+  {
+    "id": 793,
+    "titulo": "Quiet: The Power of Introverts in a World That Can't Stop Talking",
+    "precio": 43.55,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Goldmine Reads"
+  },
+  {
+    "id": 794,
+    "titulo": "Prodigy: The Graphic Novel (Legend: The Graphic Novel #2)",
+    "precio": 43.63,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 795,
+    "titulo": "Persepolis: The Story of a Childhood (Persepolis #1-2)",
+    "precio": 39.13,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 796,
+    "titulo": "Packing for Mars: The Curious Science of Life in the Void",
+    "precio": 56.68,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 797,
+    "titulo": "Outliers: The Story of Success",
+    "precio": 14.16,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "BookCaps Study Guides Staff"
+  },
+  {
+    "id": 798,
+    "titulo": "Original Fake",
+    "precio": 31.45,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": "Kirstin Cronn-Mills"
+  },
+  {
+    "id": 799,
+    "titulo": "Orange Is the New Black",
+    "precio": 24.61,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Piper Kerman"
+  },
+  {
+    "id": 800,
+    "titulo": "One for the Money (Stephanie Plum #1)",
+    "precio": 32.87,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 801,
+    "titulo": "Notes from a Small Island (Notes From a Small Island #1)",
+    "precio": 40.17,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Bill Bryson"
+  },
+  {
+    "id": 802,
+    "titulo": "Night (The Night Trilogy #1)",
+    "precio": 13.51,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 803,
+    "titulo": "Neither Here nor There: Travels in Europe",
+    "precio": 38.95,
+    "categoria": "Travel",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 804,
+    "titulo": "Naked",
+    "precio": 31.69,
+    "categoria": "Humor",
+    "rating": 3,
+    "autor": "William S. Burroughs"
+  },
+  {
+    "id": 805,
+    "titulo": "Morning Star (Red Rising #3)",
+    "precio": 29.4,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 806,
+    "titulo": "Miracles from Heaven: A Little Girl, Her Journey to Heaven, and Her Amazing Story of Healing",
+    "precio": 57.83,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 807,
+    "titulo": "Midnight Riot (Peter Grant/ Rivers of London - books #1)",
+    "precio": 55.46,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 808,
+    "titulo": "Me Talk Pretty One Day",
+    "precio": 57.6,
+    "categoria": "Autobiography",
+    "rating": 2,
+    "autor": "David Sedaris"
+  },
+  {
+    "id": 809,
+    "titulo": "Manuscript Found in Accra",
+    "precio": 34.98,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "Paulo Coelho"
+  },
+  {
+    "id": 810,
+    "titulo": "Lust & Wonder",
+    "precio": 11.87,
+    "categoria": "Autobiography",
+    "rating": 2,
+    "autor": "Irving Stone"
+  },
+  {
+    "id": 811,
+    "titulo": "Lila (Gilead #3)",
+    "precio": 12.47,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 812,
+    "titulo": "Life, the Universe and Everything (Hitchhiker's Guide to the Galaxy #3)",
+    "precio": 33.26,
+    "categoria": "Science Fiction",
+    "rating": 2,
+    "autor": "Douglas Adams"
+  },
+  {
+    "id": 813,
+    "titulo": "Life Without a Recipe",
+    "precio": 59.04,
+    "categoria": "Autobiography",
+    "rating": 5,
+    "autor": "Diana Abu-Jaber"
+  },
+  {
+    "id": 814,
+    "titulo": "Life After Life",
+    "precio": 26.13,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Kate Atkinson"
+  },
+  {
+    "id": 815,
+    "titulo": "Letter to a Christian Nation",
+    "precio": 22.2,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Sam Harris"
+  },
+  {
+    "id": 816,
+    "titulo": "Let's Pretend This Never Happened: A Mostly True Memoir",
+    "precio": 45.11,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Jennie Goodrich"
+  },
+  {
+    "id": 817,
+    "titulo": "Legend (Legend #1)",
+    "precio": 43.69,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "Washington Irving"
+  },
+  {
+    "id": 818,
+    "titulo": "Lean In: Women, Work, and the Will to Lead",
+    "precio": 25.02,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 819,
+    "titulo": "Lamb: The Gospel According to Biff, Christ's Childhood Pal",
+    "precio": 55.5,
+    "categoria": "Humor",
+    "rating": 5,
+    "autor": "Christopher Moore"
+  },
+  {
+    "id": 820,
+    "titulo": "Lady Renegades (Rebel Belle #3)",
+    "precio": 53.04,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 821,
+    "titulo": "Jurassic Park (Jurassic Park #1)",
+    "precio": 44.97,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Michael Crichton"
+  },
+  {
+    "id": 822,
+    "titulo": "It's Never Too Late to Begin Again: Discovering Creativity and Meaning at Midlife and Beyond",
+    "precio": 42.38,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 823,
+    "titulo": "Is Everyone Hanging Out Without Me? (And Other Concerns)",
+    "precio": 20.11,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Mindy Kaling"
+  },
+  {
+    "id": 824,
+    "titulo": "Into the Wild",
+    "precio": 56.7,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Jon Krakauer"
+  },
+  {
+    "id": 825,
+    "titulo": "Inferno (Robert Langdon #4)",
+    "precio": 41.0,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Stephen Harvard"
+  },
+  {
+    "id": 826,
+    "titulo": "In the Garden of Beasts: Love, Terror, and an American Family in Hitler's Berlin",
+    "precio": 28.85,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 827,
+    "titulo": "If I Run (If I Run #1)",
+    "precio": 49.97,
+    "categoria": "Christian Fiction",
+    "rating": 4,
+    "autor": "Terri Blackstock"
+  },
+  {
+    "id": 828,
+    "titulo": "I've Got Your Number",
+    "precio": 19.69,
+    "categoria": "Womens Fiction",
+    "rating": 1,
+    "autor": "Sophie Kinsella"
+  },
+  {
+    "id": 829,
+    "titulo": "I Am Malala: The Girl Who Stood Up for Education and Was Shot by the Taliban",
+    "precio": 28.88,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": "Malala Yousafzai"
+  },
+  {
+    "id": 830,
+    "titulo": "Hungry Girl Clean & Hungry: Easy All-Natural Recipes for Healthy Eating in the Real World",
+    "precio": 33.14,
+    "categoria": "Food and Drink",
+    "rating": 3,
+    "autor": "Lisa Lillien"
+  },
+  {
+    "id": 831,
+    "titulo": "House of Lost Worlds: Dinosaurs, Dynasties, and the Story of Life on Earth",
+    "precio": 43.7,
+    "categoria": "History",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 832,
+    "titulo": "House of Leaves",
+    "precio": 54.89,
+    "categoria": "Horror",
+    "rating": 1,
+    "autor": "Mark Z. Danielewski"
+  },
+  {
+    "id": 833,
+    "titulo": "Horrible Bear!",
+    "precio": 37.52,
+    "categoria": "Childrens",
+    "rating": 2,
+    "autor": "Dyckman, Ame"
+  },
+  {
+    "id": 834,
+    "titulo": "Holidays on Ice",
+    "precio": 51.07,
+    "categoria": "Humor",
+    "rating": 2,
+    "autor": "David Sedaris"
+  },
+  {
+    "id": 835,
+    "titulo": "Heir to the Sky",
+    "precio": 44.07,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "Amanda Sun"
+  },
+  {
+    "id": 836,
+    "titulo": "Green Eggs and Ham (Beginner Books B-16)",
+    "precio": 10.79,
+    "categoria": "Childrens",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 837,
+    "titulo": "Grayson, Vol 3: Nemesis (Grayson #3)",
+    "precio": 42.72,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 838,
+    "titulo": "Gratitude",
+    "precio": 26.66,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Oliver Sacks"
+  },
+  {
+    "id": 839,
+    "titulo": "Gone Girl",
+    "precio": 37.6,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Gillian Flynn"
+  },
+  {
+    "id": 840,
+    "titulo": "Golden (Heart of Dread #3)",
+    "precio": 42.21,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 841,
+    "titulo": "Girl in the Blue Coat",
+    "precio": 46.83,
+    "categoria": "Historical Fiction",
+    "rating": 2,
+    "autor": "Monica Hesse"
+  },
+  {
+    "id": 842,
+    "titulo": "Fruits Basket, Vol. 3 (Fruits Basket #3)",
+    "precio": 45.17,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 843,
+    "titulo": "Friday Night Lights: A Town, a Team, and a Dream",
+    "precio": 51.22,
+    "categoria": "Sports and Games",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 844,
+    "titulo": "Fire Bound (Sea Haven/Sisters of the Heart #5)",
+    "precio": 21.28,
+    "categoria": "Add a comment",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 845,
+    "titulo": "Fifty Shades Freed (Fifty Shades #3)",
+    "precio": 15.36,
+    "categoria": "Adult Fiction",
+    "rating": 5,
+    "autor": "Speedyreads"
+  },
+  {
+    "id": 846,
+    "titulo": "Fellside",
+    "precio": 38.62,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Mike Carey"
+  },
+  {
+    "id": 847,
+    "titulo": "Extreme Prey (Lucas Davenport #26)",
+    "precio": 25.4,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 848,
+    "titulo": "Eragon (The Inheritance Cycle #1)",
+    "precio": 43.87,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": "Christopher Paolini"
+  },
+  {
+    "id": 849,
+    "titulo": "Eclipse (Twilight #3)",
+    "precio": 18.74,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Mark Cotta Vaz"
+  },
+  {
+    "id": 850,
+    "titulo": "Dune (Dune #1)",
+    "precio": 54.86,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": "Frank Herbert"
+  },
+  {
+    "id": 851,
+    "titulo": "Dracula",
+    "precio": 52.62,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": "Bram Stoker"
+  },
+  {
+    "id": 852,
+    "titulo": "Do Androids Dream of Electric Sheep? (Blade Runner #1)",
+    "precio": 51.48,
+    "categoria": "Science Fiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 853,
+    "titulo": "Disrupted: My Misadventure in the Start-Up Bubble",
+    "precio": 15.28,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 854,
+    "titulo": "Dead Wake: The Last Crossing of the Lusitania",
+    "precio": 39.24,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 855,
+    "titulo": "David and Goliath: Underdogs, Misfits, and the Art of Battling Giants",
+    "precio": 17.81,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 856,
+    "titulo": "Darkfever (Fever #1)",
+    "precio": 56.02,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": "Karen Marie Moning"
+  },
+  {
+    "id": 857,
+    "titulo": "Dark Places",
+    "precio": 23.9,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Gillian Flynn"
+  },
+  {
+    "id": 858,
+    "titulo": "Crazy Rich Asians (Crazy Rich Asians #1)",
+    "precio": 49.13,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Kevin Kwan"
+  },
+  {
+    "id": 859,
+    "titulo": "Counting Thyme",
+    "precio": 10.62,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "Melanie Conklin"
+  },
+  {
+    "id": 860,
+    "titulo": "Cosmos",
+    "precio": 36.17,
+    "categoria": "Add a comment",
+    "rating": 2,
+    "autor": "Carl Sagan"
+  },
+  {
+    "id": 861,
+    "titulo": "Civilization and Its Discontents",
+    "precio": 59.95,
+    "categoria": "Psychology",
+    "rating": 2,
+    "autor": "Sigmund Freud"
+  },
+  {
+    "id": 862,
+    "titulo": "Cinder (The Lunar Chronicles #1)",
+    "precio": 26.09,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Rowan Black"
+  },
+  {
+    "id": 863,
+    "titulo": "Catastrophic Happiness: Finding Joy in Childhood's Messy Years",
+    "precio": 37.35,
+    "categoria": "Parenting",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 864,
+    "titulo": "Career of Evil (Cormoran Strike #3)",
+    "precio": 24.72,
+    "categoria": "Mystery",
+    "rating": 2,
+    "autor": "J. K. Rowling"
+  },
+  {
+    "id": 865,
+    "titulo": "Breaking Dawn (Twilight #4)",
+    "precio": 35.28,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Carter Burwell"
+  },
+  {
+    "id": 866,
+    "titulo": "Brave Enough",
+    "precio": 51.32,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Cheryl Strayed"
+  },
+  {
+    "id": 867,
+    "titulo": "Boy Meets Boy",
+    "precio": 21.12,
+    "categoria": "Young Adult",
+    "rating": 3,
+    "autor": "David Levithan"
+  },
+  {
+    "id": 868,
+    "titulo": "Born to Run: A Hidden Tribe, Superathletes, and the Greatest Race the World Has Never Seen",
+    "precio": 27.35,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 869,
+    "titulo": "Blink: The Power of Thinking Without Thinking",
+    "precio": 21.74,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 870,
+    "titulo": "Black Flags: The Rise of ISIS",
+    "precio": 40.87,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Worth Books"
+  },
+  {
+    "id": 871,
+    "titulo": "Black Butler, Vol. 1 (Black Butler #1)",
+    "precio": 49.31,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": "Yana Toboso"
+  },
+  {
+    "id": 872,
+    "titulo": "Big Little Lies",
+    "precio": 22.11,
+    "categoria": "Fiction",
+    "rating": 1,
+    "autor": "Liane Moriarty"
+  },
+  {
+    "id": 873,
+    "titulo": "Between Shades of Gray",
+    "precio": 20.79,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": "Ruta Sepetys"
+  },
+  {
+    "id": 874,
+    "titulo": "Best of My Love (Fool's Gold #20)",
+    "precio": 27.41,
+    "categoria": "Romance",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 875,
+    "titulo": "Beowulf",
+    "precio": 38.35,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "Seamus Heaney"
+  },
+  {
+    "id": 876,
+    "titulo": "Beautiful Creatures (Caster Chronicles #1)",
+    "precio": 21.55,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 877,
+    "titulo": "Awkward",
+    "precio": 38.02,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": "Svetlana Chmakova"
+  },
+  {
+    "id": 878,
+    "titulo": "Ash",
+    "precio": 22.06,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "Frank McCourt"
+  },
+  {
+    "id": 879,
+    "titulo": "Are We There Yet?",
+    "precio": 10.66,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": "David Levithan"
+  },
+  {
+    "id": 880,
+    "titulo": "Are We Smart Enough to Know How Smart Animals Are?",
+    "precio": 56.58,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": "Frans de Waal"
+  },
+  {
+    "id": 881,
+    "titulo": "Annie on My Mind",
+    "precio": 36.83,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Nancy Garden"
+  },
+  {
+    "id": 882,
+    "titulo": "And Then There Were None",
+    "precio": 35.01,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "Agatha Christie"
+  },
+  {
+    "id": 883,
+    "titulo": "A Walk in the Woods: Rediscovering America on the Appalachian Trail",
+    "precio": 30.48,
+    "categoria": "Nonfiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 884,
+    "titulo": "A Visit from the Goon Squad",
+    "precio": 14.08,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Jennifer Egan"
+  },
+  {
+    "id": 885,
+    "titulo": "A Storm of Swords (A Song of Ice and Fire #3)",
+    "precio": 31.22,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "George R. R. Martin"
+  },
+  {
+    "id": 886,
+    "titulo": "A Heartbreaking Work of Staggering Genius",
+    "precio": 54.29,
+    "categoria": "Autobiography",
+    "rating": 5,
+    "autor": "Dave Eggers"
+  },
+  {
+    "id": 887,
+    "titulo": "8 Keys to Mental Health Through Exercise",
+    "precio": 31.04,
+    "categoria": "Psychology",
+    "rating": 1,
+    "autor": "Christina G. Hibbert"
+  },
+  {
+    "id": 888,
+    "titulo": "#GIRLBOSS",
+    "precio": 50.96,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 889,
+    "titulo": "The Suffragettes (Little Black Classics, #96)",
+    "precio": 11.89,
+    "categoria": "Nonfiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 890,
+    "titulo": "The Sense of an Ending",
+    "precio": 31.38,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Julian Barnes"
+  },
+  {
+    "id": 891,
+    "titulo": "The Sandman, Vol. 2: The Doll's House (The Sandman (volumes) #2)",
+    "precio": 54.81,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 892,
+    "titulo": "The Course of Love",
+    "precio": 16.78,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Alain De Botton"
+  },
+  {
+    "id": 893,
+    "titulo": "Sugar Rush (Offensive Line #2)",
+    "precio": 24.42,
+    "categoria": "Sports and Games",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 894,
+    "titulo": "Saga, Volume 2 (Saga (Collected Editions) #2)",
+    "precio": 11.75,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 895,
+    "titulo": "Run, Spot, Run: The Ethics of Keeping Pets",
+    "precio": 20.02,
+    "categoria": "Philosophy",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 896,
+    "titulo": "New Moon (Twilight #2)",
+    "precio": 12.86,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "wattpad.com"
+  },
+  {
+    "id": 897,
+    "titulo": "Life",
+    "precio": 31.58,
+    "categoria": "Music",
+    "rating": 5,
+    "autor": "Hanya Yanagihara"
+  },
+  {
+    "id": 898,
+    "titulo": "Kindle Paperwhite User's Guide",
+    "precio": 34.0,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Sharon Hurley"
+  },
+  {
+    "id": 899,
+    "titulo": "H is for Hawk",
+    "precio": 57.42,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": "Helen Macdonald"
+  },
+  {
+    "id": 900,
+    "titulo": "Girl Online On Tour (Girl Online #2)",
+    "precio": 53.47,
+    "categoria": "Young Adult",
+    "rating": 1,
+    "autor": "Zoe Sugg"
+  },
+  {
+    "id": 901,
+    "titulo": "Fruits Basket, Vol. 2 (Fruits Basket #2)",
+    "precio": 11.64,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 902,
+    "titulo": "Diary of a Minecraft Zombie Book 1: A Scare of a Dare (An Unofficial Minecraft Book)",
+    "precio": 52.88,
+    "categoria": "Childrens",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 903,
+    "titulo": "Y: The Last Man, Vol. 1: Unmanned (Y: The Last Man #1)",
+    "precio": 18.51,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 904,
+    "titulo": "While You Were Mine",
+    "precio": 41.32,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": "Ann Howard Creel"
+  },
+  {
+    "id": 905,
+    "titulo": "Where Lightning Strikes (Bleeding Stars #3)",
+    "precio": 39.77,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 906,
+    "titulo": "When I'm Gone",
+    "precio": 51.96,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Nicole Fiorina"
+  },
+  {
+    "id": 907,
+    "titulo": "Ways of Seeing",
+    "precio": 39.51,
+    "categoria": "Art",
+    "rating": 5,
+    "autor": "John Berger"
+  },
+  {
+    "id": 908,
+    "titulo": "Vampire Knight, Vol. 1 (Vampire Knight #1)",
+    "precio": 15.4,
+    "categoria": "Paranormal",
+    "rating": 1,
+    "autor": "樋野 まつり"
+  },
+  {
+    "id": 909,
+    "titulo": "Vampire Girl (Vampire Girl #1)",
+    "precio": 53.82,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "Chloe Neill"
+  },
+  {
+    "id": 910,
+    "titulo": "Twenty Love Poems and a Song of Despair",
+    "precio": 30.95,
+    "categoria": "Poetry",
+    "rating": 4,
+    "autor": "J. Simon Harris"
+  },
+  {
+    "id": 911,
+    "titulo": "Travels with Charley: In Search of America",
+    "precio": 57.82,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 912,
+    "titulo": "Three Wishes (River of Time: California #1)",
+    "precio": 44.18,
+    "categoria": "Science Fiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 913,
+    "titulo": "This One Moment (Pushing Limits #1)",
+    "precio": 48.71,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 914,
+    "titulo": "The Zombie Room",
+    "precio": 19.69,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "R. D. Ronald"
+  },
+  {
+    "id": 915,
+    "titulo": "The Wicked + The Divine, Vol. 1: The Faust Act (The Wicked + The Divine)",
+    "precio": 36.52,
+    "categoria": "Sequential Art",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 916,
+    "titulo": "The Tumor",
+    "precio": 41.56,
+    "categoria": "Nonfiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 917,
+    "titulo": "The Story of Hong Gildong",
+    "precio": 43.19,
+    "categoria": "Classics",
+    "rating": 4,
+    "autor": "Kyun Hŏ"
+  },
+  {
+    "id": 918,
+    "titulo": "The Silent Wife",
+    "precio": 12.34,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "A. S. A. Harrison"
+  },
+  {
+    "id": 919,
+    "titulo": "The Silent Twin (Detective Jennifer Knight #3)",
+    "precio": 36.25,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 920,
+    "titulo": "The Selfish Gene",
+    "precio": 29.45,
+    "categoria": "Science",
+    "rating": 1,
+    "autor": "Richard Dawkins"
+  },
+  {
+    "id": 921,
+    "titulo": "The Secret Healer",
+    "precio": 34.56,
+    "categoria": "Historical Fiction",
+    "rating": 3,
+    "autor": "Ellin Carsta"
+  },
+  {
+    "id": 922,
+    "titulo": "The Sandman, Vol. 1: Preludes and Nocturnes (The Sandman (volumes) #1)",
+    "precio": 54.12,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 923,
+    "titulo": "The Republic",
+    "precio": 33.78,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Scott Lynch"
+  },
+  {
+    "id": 924,
+    "titulo": "The Odyssey",
+    "precio": 29.64,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "Όμηρος"
+  },
+  {
+    "id": 925,
+    "titulo": "The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1)",
+    "precio": 57.7,
+    "categoria": "Mystery",
+    "rating": 4,
+    "autor": "Alexander McCall Smith"
+  },
+  {
+    "id": 926,
+    "titulo": "The Nicomachean Ethics",
+    "precio": 36.34,
+    "categoria": "Philosophy",
+    "rating": 1,
+    "autor": "Thomas Aquinas"
+  },
+  {
+    "id": 927,
+    "titulo": "The Name of the Wind (The Kingkiller Chronicle #1)",
+    "precio": 50.59,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 928,
+    "titulo": "The Mirror & the Maze (The Wrath and the Dawn #1.5)",
+    "precio": 29.38,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": "Agatha Christie"
+  },
+  {
+    "id": 929,
+    "titulo": "The Little Prince",
+    "precio": 45.42,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "Thomas Barichella"
+  },
+  {
+    "id": 930,
+    "titulo": "The Light of the Fireflies",
+    "precio": 54.43,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "Paul Pen"
+  },
+  {
+    "id": 931,
+    "titulo": "The Last Girl (The Dominion Trilogy #1)",
+    "precio": 36.26,
+    "categoria": "Science Fiction",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 932,
+    "titulo": "The Iliad",
+    "precio": 16.16,
+    "categoria": "Add a comment",
+    "rating": 1,
+    "autor": "Όμηρος"
+  },
+  {
+    "id": 933,
+    "titulo": "The Hook Up (Game On #1)",
+    "precio": 36.29,
+    "categoria": "New Adult",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 934,
+    "titulo": "The Haters",
+    "precio": 27.89,
+    "categoria": "Young Adult",
+    "rating": 5,
+    "autor": "Jesse Andrews"
+  },
+  {
+    "id": 935,
+    "titulo": "The Girl You Lost",
+    "precio": 12.29,
+    "categoria": "Mystery",
+    "rating": 5,
+    "autor": "Croft, Kathryn (Novelist)"
+  },
+  {
+    "id": 936,
+    "titulo": "The Girl In The Ice (DCI Erika Foster #1)",
+    "precio": 15.85,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 937,
+    "titulo": "The End of the Jesus Era (An Investigation #1)",
+    "precio": 14.4,
+    "categoria": "Nonfiction",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 938,
+    "titulo": "The Edge of Reason (Bridget Jones #2)",
+    "precio": 19.18,
+    "categoria": "Womens Fiction",
+    "rating": 4,
+    "autor": "Helen Fielding"
+  },
+  {
+    "id": 939,
+    "titulo": "The Complete Maus (Maus #1-2)",
+    "precio": 10.64,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": "Art Spiegelman"
+  },
+  {
+    "id": 940,
+    "titulo": "The Communist Manifesto",
+    "precio": 14.76,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "David Boyle"
+  },
+  {
+    "id": 941,
+    "titulo": "The Bhagavad Gita",
+    "precio": 57.49,
+    "categoria": "Religion",
+    "rating": 3,
+    "autor": "Juan Mascaró"
+  },
+  {
+    "id": 942,
+    "titulo": "The Bette Davis Club",
+    "precio": 30.66,
+    "categoria": "Fiction",
+    "rating": 3,
+    "autor": "Jane Lotter"
+  },
+  {
+    "id": 943,
+    "titulo": "The Art of Not Breathing",
+    "precio": 40.83,
+    "categoria": "Young Adult",
+    "rating": 4,
+    "autor": "Sarah Alexander"
+  },
+  {
+    "id": 944,
+    "titulo": "Taking Shots (Assassins #1)",
+    "precio": 18.88,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 945,
+    "titulo": "Starlark",
+    "precio": 25.83,
+    "categoria": "Historical Fiction",
+    "rating": 3,
+    "autor": "Cael Percy"
+  },
+  {
+    "id": 946,
+    "titulo": "Skip Beat!, Vol. 01 (Skip Beat! #1)",
+    "precio": 42.12,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 947,
+    "titulo": "Sister Sable (The Mad Queen #1)",
+    "precio": 13.33,
+    "categoria": "Fantasy",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 948,
+    "titulo": "Shatter Me (Shatter Me #1)",
+    "precio": 42.4,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "Tahereh Mafi"
+  },
+  {
+    "id": 949,
+    "titulo": "Shameless",
+    "precio": 58.35,
+    "categoria": "New Adult",
+    "rating": 3,
+    "autor": "Karen Robards"
+  },
+  {
+    "id": 950,
+    "titulo": "Shadow Rites (Jane Yellowrock #10)",
+    "precio": 21.72,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "Faith Hunter"
+  },
+  {
+    "id": 951,
+    "titulo": "Settling the Score (The Summer Games #1)",
+    "precio": 44.91,
+    "categoria": "Sports and Games",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 952,
+    "titulo": "Sense and Sensibility",
+    "precio": 37.46,
+    "categoria": "Classics",
+    "rating": 1,
+    "autor": "Jane Austen"
+  },
+  {
+    "id": 953,
+    "titulo": "Saga, Volume 1 (Saga (Collected Editions) #1)",
+    "precio": 28.48,
+    "categoria": "Sequential Art",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 954,
+    "titulo": "Rhythm, Chord & Malykhin",
+    "precio": 28.34,
+    "categoria": "Romance",
+    "rating": 2,
+    "autor": "Mariana Zapata"
+  },
+  {
+    "id": 955,
+    "titulo": "Rat Queens, Vol. 1: Sass & Sorcery (Rat Queens (Collected Editions) #1-5)",
+    "precio": 46.96,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 956,
+    "titulo": "Paradise Lost (Paradise #1)",
+    "precio": 24.96,
+    "categoria": "Default",
+    "rating": 1,
+    "autor": "John Milton"
+  },
+  {
+    "id": 957,
+    "titulo": "Paper Girls, Vol. 1 (Paper Girls #1-5)",
+    "precio": 21.71,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": "Brian K. Vaughan"
+  },
+  {
+    "id": 958,
+    "titulo": "Ouran High School Host Club, Vol. 1 (Ouran High School Host Club #1)",
+    "precio": 29.87,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": "Bisco Hatori"
+  },
+  {
+    "id": 959,
+    "titulo": "Origins (Alphas 0.5)",
+    "precio": 28.99,
+    "categoria": "Fantasy",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 960,
+    "titulo": "One Second (Seven #7)",
+    "precio": 52.94,
+    "categoria": "Fantasy",
+    "rating": 2,
+    "autor": "Dannika Dark"
+  },
+  {
+    "id": 961,
+    "titulo": "On the Road (Duluoz Legend)",
+    "precio": 32.36,
+    "categoria": "Default",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 962,
+    "titulo": "Old Records Never Die: One Man's Quest for His Vinyl and His Past",
+    "precio": 55.66,
+    "categoria": "Music",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 963,
+    "titulo": "Off Sides (Off #1)",
+    "precio": 39.45,
+    "categoria": "New Adult",
+    "rating": 5,
+    "autor": "Daily"
+  },
+  {
+    "id": 964,
+    "titulo": "Of Mice and Men",
+    "precio": 47.11,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "John Steinbeck"
+  },
+  {
+    "id": 965,
+    "titulo": "Myriad (Prentor #1)",
+    "precio": 58.75,
+    "categoria": "Fantasy",
+    "rating": 4,
+    "autor": "Mona Hanna"
+  },
+  {
+    "id": 966,
+    "titulo": "My Perfect Mistake (Over the Top #1)",
+    "precio": 38.92,
+    "categoria": "Romance",
+    "rating": 2,
+    "autor": null
+  },
+  {
+    "id": 967,
+    "titulo": "Ms. Marvel, Vol. 1: No Normal (Ms. Marvel (2014-2015) #1)",
+    "precio": 39.39,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 968,
+    "titulo": "Meditations",
+    "precio": 25.89,
+    "categoria": "Philosophy",
+    "rating": 2,
+    "autor": "Marcus Aurelius"
+  },
+  {
+    "id": 969,
+    "titulo": "Matilda",
+    "precio": 28.34,
+    "categoria": "Childrens",
+    "rating": 1,
+    "autor": "Roald Dahl"
+  },
+  {
+    "id": 970,
+    "titulo": "Lost Among the Living",
+    "precio": 27.7,
+    "categoria": "Historical Fiction",
+    "rating": 4,
+    "autor": "Simone St. James"
+  },
+  {
+    "id": 971,
+    "titulo": "Lord of the Flies",
+    "precio": 24.89,
+    "categoria": "Add a comment",
+    "rating": 3,
+    "autor": "William Golding"
+  },
+  {
+    "id": 972,
+    "titulo": "Listen to Me (Fusion #1)",
+    "precio": 58.99,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 973,
+    "titulo": "Kitchens of the Great Midwest",
+    "precio": 57.2,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "J. Ryan Stradal"
+  },
+  {
+    "id": 974,
+    "titulo": "Jane Eyre",
+    "precio": 38.43,
+    "categoria": "Default",
+    "rating": 5,
+    "autor": "Charlotte Brontë"
+  },
+  {
+    "id": 975,
+    "titulo": "Imperfect Harmony",
+    "precio": 34.74,
+    "categoria": "Romance",
+    "rating": 4,
+    "autor": "Stacy Horn"
+  },
+  {
+    "id": 976,
+    "titulo": "Icing (Aces Hockey #2)",
+    "precio": 40.44,
+    "categoria": "Sports and Games",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 977,
+    "titulo": "Hawkeye, Vol. 1: My Life as a Weapon (Hawkeye #1)",
+    "precio": 45.24,
+    "categoria": "Sequential Art",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 978,
+    "titulo": "Having the Barbarian's Baby (Ice Planet Barbarians #7.5)",
+    "precio": 34.96,
+    "categoria": "Science Fiction",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 979,
+    "titulo": "Giant Days, Vol. 1 (Giant Days #1-4)",
+    "precio": 56.76,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": "John Allison"
+  },
+  {
+    "id": 980,
+    "titulo": "Fruits Basket, Vol. 1 (Fruits Basket #1)",
+    "precio": 40.28,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 981,
+    "titulo": "Frankenstein",
+    "precio": 38.0,
+    "categoria": "Default",
+    "rating": 2,
+    "autor": "Mary Shelley"
+  },
+  {
+    "id": 982,
+    "titulo": "Forever Rockers (The Rocker #12)",
+    "precio": 28.8,
+    "categoria": "Music",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 983,
+    "titulo": "Fighting Fate (Fighting #6)",
+    "precio": 39.24,
+    "categoria": "Romance",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 984,
+    "titulo": "Emma",
+    "precio": 32.93,
+    "categoria": "Classics",
+    "rating": 2,
+    "autor": "Jane Austen"
+  },
+  {
+    "id": 985,
+    "titulo": "Eat, Pray, Love",
+    "precio": 51.32,
+    "categoria": "Nonfiction",
+    "rating": 3,
+    "autor": "Elizabeth Gilbert"
+  },
+  {
+    "id": 986,
+    "titulo": "Deep Under (Walker Security #1)",
+    "precio": 47.09,
+    "categoria": "Romance",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 987,
+    "titulo": "Choosing Our Religion: The Spiritual Lives of America's Nones",
+    "precio": 28.42,
+    "categoria": "Religion",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 988,
+    "titulo": "Charlie and the Chocolate Factory (Charlie Bucket #1)",
+    "precio": 22.85,
+    "categoria": "Childrens",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 989,
+    "titulo": "Charity's Cross (Charles Towne Belles #4)",
+    "precio": 41.24,
+    "categoria": "Romance",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 990,
+    "titulo": "Bright Lines",
+    "precio": 39.07,
+    "categoria": "Fiction",
+    "rating": 5,
+    "autor": "Susan Peirce Thompson"
+  },
+  {
+    "id": 991,
+    "titulo": "Bridget Jones's Diary (Bridget Jones #1)",
+    "precio": 29.82,
+    "categoria": "Womens Fiction",
+    "rating": 1,
+    "autor": "Helen Fielding"
+  },
+  {
+    "id": 992,
+    "titulo": "Bounty (Colorado Mountain #7)",
+    "precio": 37.26,
+    "categoria": "Romance",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 993,
+    "titulo": "Blood Defense (Samantha Brinkman #1)",
+    "precio": 20.3,
+    "categoria": "Mystery",
+    "rating": 3,
+    "autor": null
+  },
+  {
+    "id": 994,
+    "titulo": "Bleach, Vol. 1: Strawberry and the Soul Reapers (Bleach #1)",
+    "precio": 34.65,
+    "categoria": "Sequential Art",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 995,
+    "titulo": "Beyond Good and Evil",
+    "precio": 43.38,
+    "categoria": "Philosophy",
+    "rating": 1,
+    "autor": "Friedrich Nietzsche"
+  },
+  {
+    "id": 996,
+    "titulo": "Alice in Wonderland (Alice's Adventures in Wonderland #1)",
+    "precio": 55.53,
+    "categoria": "Classics",
+    "rating": 1,
+    "autor": "Lewis Carroll"
+  },
+  {
+    "id": 997,
+    "titulo": "Ajin: Demi-Human, Volume 1 (Ajin: Demi-Human #1)",
+    "precio": 57.06,
+    "categoria": "Sequential Art",
+    "rating": 4,
+    "autor": null
+  },
+  {
+    "id": 998,
+    "titulo": "A Spy's Devotion (The Regency Spies of London #1)",
+    "precio": 16.97,
+    "categoria": "Historical Fiction",
+    "rating": 5,
+    "autor": null
+  },
+  {
+    "id": 999,
+    "titulo": "1st to Die (Women's Murder Club #1)",
+    "precio": 53.98,
+    "categoria": "Mystery",
+    "rating": 1,
+    "autor": null
+  },
+  {
+    "id": 1000,
+    "titulo": "1,000 Places to See Before You Die",
+    "precio": 26.08,
+    "categoria": "Travel",
+    "rating": 5,
+    "autor": "Patricia Schultz"
+  }
+]

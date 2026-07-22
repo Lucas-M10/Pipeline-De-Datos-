@@ -1,0 +1,202 @@
+{
+  "Poetry": {
+    "id": 1,
+    "categoria": "Poetry"
+  },
+  "Historical Fiction": {
+    "id": 2,
+    "categoria": "Historical Fiction"
+  },
+  "Fiction": {
+    "id": 3,
+    "categoria": "Fiction"
+  },
+  "Mystery": {
+    "id": 4,
+    "categoria": "Mystery"
+  },
+  "History": {
+    "id": 5,
+    "categoria": "History"
+  },
+  "Young Adult": {
+    "id": 6,
+    "categoria": "Young Adult"
+  },
+  "Business": {
+    "id": 7,
+    "categoria": "Business"
+  },
+  "Default": {
+    "id": 8,
+    "categoria": "Default"
+  },
+  "Sequential Art": {
+    "id": 9,
+    "categoria": "Sequential Art"
+  },
+  "Music": {
+    "id": 10,
+    "categoria": "Music"
+  },
+  "Science Fiction": {
+    "id": 11,
+    "categoria": "Science Fiction"
+  },
+  "Politics": {
+    "id": 12,
+    "categoria": "Politics"
+  },
+  "Travel": {
+    "id": 13,
+    "categoria": "Travel"
+  },
+  "Thriller": {
+    "id": 14,
+    "categoria": "Thriller"
+  },
+  "Food and Drink": {
+    "id": 15,
+    "categoria": "Food and Drink"
+  },
+  "Romance": {
+    "id": 16,
+    "categoria": "Romance"
+  },
+  "Childrens": {
+    "id": 17,
+    "categoria": "Childrens"
+  },
+  "Nonfiction": {
+    "id": 18,
+    "categoria": "Nonfiction"
+  },
+  "Art": {
+    "id": 19,
+    "categoria": "Art"
+  },
+  "Spirituality": {
+    "id": 20,
+    "categoria": "Spirituality"
+  },
+  "Philosophy": {
+    "id": 21,
+    "categoria": "Philosophy"
+  },
+  "New Adult": {
+    "id": 22,
+    "categoria": "New Adult"
+  },
+  "Contemporary": {
+    "id": 23,
+    "categoria": "Contemporary"
+  },
+  "Fantasy": {
+    "id": 24,
+    "categoria": "Fantasy"
+  },
+  "Add a comment": {
+    "id": 25,
+    "categoria": "Add a comment"
+  },
+  "Science": {
+    "id": 26,
+    "categoria": "Science"
+  },
+  "Health": {
+    "id": 27,
+    "categoria": "Health"
+  },
+  "Horror": {
+    "id": 28,
+    "categoria": "Horror"
+  },
+  "Self Help": {
+    "id": 29,
+    "categoria": "Self Help"
+  },
+  "Religion": {
+    "id": 30,
+    "categoria": "Religion"
+  },
+  "Christian": {
+    "id": 31,
+    "categoria": "Christian"
+  },
+  "Crime": {
+    "id": 32,
+    "categoria": "Crime"
+  },
+  "Autobiography": {
+    "id": 33,
+    "categoria": "Autobiography"
+  },
+  "Christian Fiction": {
+    "id": 34,
+    "categoria": "Christian Fiction"
+  },
+  "Biography": {
+    "id": 35,
+    "categoria": "Biography"
+  },
+  "Womens Fiction": {
+    "id": 36,
+    "categoria": "Womens Fiction"
+  },
+  "Erotica": {
+    "id": 37,
+    "categoria": "Erotica"
+  },
+  "Cultural": {
+    "id": 38,
+    "categoria": "Cultural"
+  },
+  "Psychology": {
+    "id": 39,
+    "categoria": "Psychology"
+  },
+  "Humor": {
+    "id": 40,
+    "categoria": "Humor"
+  },
+  "Historical": {
+    "id": 41,
+    "categoria": "Historical"
+  },
+  "Novels": {
+    "id": 42,
+    "categoria": "Novels"
+  },
+  "Short Stories": {
+    "id": 43,
+    "categoria": "Short Stories"
+  },
+  "Suspense": {
+    "id": 44,
+    "categoria": "Suspense"
+  },
+  "Classics": {
+    "id": 45,
+    "categoria": "Classics"
+  },
+  "Academic": {
+    "id": 46,
+    "categoria": "Academic"
+  },
+  "Sports and Games": {
+    "id": 47,
+    "categoria": "Sports and Games"
+  },
+  "Adult Fiction": {
+    "id": 48,
+    "categoria": "Adult Fiction"
+  },
+  "Parenting": {
+    "id": 49,
+    "categoria": "Parenting"
+  },
+  "Paranormal": {
+    "id": 50,
+    "categoria": "Paranormal"
+  }
+}

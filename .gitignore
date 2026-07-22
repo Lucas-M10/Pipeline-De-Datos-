@@ -1,0 +1,10 @@
+﻿# Archivos que no quiero subir
+live-codign.py
+preguntas_a_estudiar.docx
+
+# Entorno virtual y temporales
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db-journal

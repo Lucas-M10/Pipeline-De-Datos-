@@ -1,0 +1,4349 @@
+{
+  "Shel Silverstein": {
+    "id": 1,
+    "nombre": "Shel Silverstein",
+    "id_externo": "OL548174A",
+    "año_nacimiento": 1932,
+    "work_count": 151,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sarah Waters": {
+    "id": 2,
+    "nombre": "Sarah Waters",
+    "id_externo": "OL39232A",
+    "año_nacimiento": 1966,
+    "work_count": 36,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Michel Houellebecq": {
+    "id": 3,
+    "nombre": "Michel Houellebecq",
+    "id_externo": "OL300477A",
+    "año_nacimiento": 1956,
+    "work_count": 95,
+    "nacionalidad": "France",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Gillian Flynn": {
+    "id": 4,
+    "nombre": "Gillian Flynn",
+    "id_externo": "OL1433006A",
+    "año_nacimiento": 1971,
+    "work_count": 41,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "BookNation": {
+    "id": 5,
+    "nombre": "BookNation",
+    "id_externo": "OL10035774A",
+    "año_nacimiento": null,
+    "work_count": 107,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brynn Chapman": {
+    "id": 6,
+    "nombre": "Brynn Chapman",
+    "id_externo": "OL3905230A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Don Raskin": {
+    "id": 7,
+    "nombre": "Don Raskin",
+    "id_externo": "OL7607124A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Aracelis Girmay": {
+    "id": 8,
+    "nombre": "Aracelis Girmay",
+    "id_externo": "OL1391804A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "James Schiffer": {
+    "id": 9,
+    "nombre": "James Schiffer",
+    "id_externo": "OL712330A",
+    "año_nacimiento": null,
+    "work_count": 9,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Denise Robins": {
+    "id": 10,
+    "nombre": "Denise Robins",
+    "id_externo": "OL232498A",
+    "año_nacimiento": 1897,
+    "work_count": 264,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Bryan Lee O'Malley": {
+    "id": 11,
+    "nombre": "Bryan Lee O'Malley",
+    "id_externo": "OL1438837A",
+    "año_nacimiento": 1979,
+    "work_count": 43,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Simon Reynolds": {
+    "id": 12,
+    "nombre": "Simon Reynolds",
+    "id_externo": "OL222766A",
+    "año_nacimiento": 1963,
+    "work_count": 25,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tyehimba Jess": {
+    "id": 13,
+    "nombre": "Tyehimba Jess",
+    "id_externo": "OL1425543A",
+    "año_nacimiento": null,
+    "work_count": 6,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Todd Seavey": {
+    "id": 14,
+    "nombre": "Todd Seavey",
+    "id_externo": "OL7606986A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "S. Bedford": {
+    "id": 15,
+    "nombre": "S. Bedford",
+    "id_externo": "OL8084708A",
+    "año_nacimiento": 1806,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Amanda Jennings": {
+    "id": 16,
+    "nombre": "Amanda Jennings",
+    "id_externo": "OL7337750A",
+    "año_nacimiento": null,
+    "work_count": 11,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Byrne": {
+    "id": 17,
+    "nombre": "David Byrne",
+    "id_externo": "OL1239603A",
+    "año_nacimiento": 1952,
+    "work_count": 48,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Adrian Phoenix": {
+    "id": 18,
+    "nombre": "Adrian Phoenix",
+    "id_externo": "OL3732164A",
+    "año_nacimiento": null,
+    "work_count": 16,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Arthur Michell Ransome": {
+    "id": 19,
+    "nombre": "Arthur Michell Ransome",
+    "id_externo": "OL4342369A",
+    "año_nacimiento": 1884,
+    "work_count": 174,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Banksy": {
+    "id": 20,
+    "nombre": "Banksy",
+    "id_externo": "OL2987207A",
+    "año_nacimiento": 1974,
+    "work_count": 21,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ruiz, Miguel, 1952-": {
+    "id": 21,
+    "nombre": "Ruiz, Miguel, 1952-",
+    "id_externo": "OL7444922A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "R. D. Ronald": {
+    "id": 22,
+    "nombre": "R. D. Ronald",
+    "id_externo": "OL7325773A",
+    "año_nacimiento": 1927,
+    "work_count": 91,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Litchfield": {
+    "id": 23,
+    "nombre": "David Litchfield",
+    "id_externo": "OL2638349A",
+    "año_nacimiento": 1947,
+    "work_count": 72,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kathleen Martin": {
+    "id": 24,
+    "nombre": "Kathleen Martin",
+    "id_externo": "OL1237590A",
+    "año_nacimiento": 1947,
+    "work_count": 694,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ruth Ware": {
+    "id": 25,
+    "nombre": "Ruth Ware",
+    "id_externo": "OL7764121A",
+    "año_nacimiento": 1977,
+    "work_count": 50,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jane Donnelly": {
+    "id": 26,
+    "nombre": "Jane Donnelly",
+    "id_externo": "OL531473A",
+    "año_nacimiento": null,
+    "work_count": 130,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Matt Haig": {
+    "id": 27,
+    "nombre": "Matt Haig",
+    "id_externo": "OL1416857A",
+    "año_nacimiento": 1975,
+    "work_count": 140,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "James Patterson": {
+    "id": 28,
+    "nombre": "James Patterson",
+    "id_externo": "OL22258A",
+    "año_nacimiento": 1947,
+    "work_count": 706,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Emery Lord": {
+    "id": 29,
+    "nombre": "Emery Lord",
+    "id_externo": "OL7488548A",
+    "año_nacimiento": null,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kaitlyn Greenidge": {
+    "id": 30,
+    "nombre": "Kaitlyn Greenidge",
+    "id_externo": "OL7607068A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julia Ember": {
+    "id": 31,
+    "nombre": "Julia Ember",
+    "id_externo": "OL7482272A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mariko Tamaki": {
+    "id": 32,
+    "nombre": "Mariko Tamaki",
+    "id_externo": "OL1497568A",
+    "año_nacimiento": 1975,
+    "work_count": 95,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Varsha Bajaj": {
+    "id": 33,
+    "nombre": "Varsha Bajaj",
+    "id_externo": "OL1516245A",
+    "año_nacimiento": null,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brian Farrey": {
+    "id": 34,
+    "nombre": "Brian Farrey",
+    "id_externo": "OL7061772A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ree Drummond": {
+    "id": 35,
+    "nombre": "Ree Drummond",
+    "id_externo": "OL6788565A",
+    "año_nacimiento": null,
+    "work_count": 60,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jackson Burnett": {
+    "id": 36,
+    "nombre": "Jackson Burnett",
+    "id_externo": "OL10495431A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Faith Erin Hicks": {
+    "id": 37,
+    "nombre": "Faith Erin Hicks",
+    "id_externo": "OL3905115A",
+    "año_nacimiento": null,
+    "work_count": 47,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Worth Books Staff": {
+    "id": 38,
+    "nombre": "Worth Books Staff",
+    "id_externo": "OL13097190A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Eric Hebborn": {
+    "id": 39,
+    "nombre": "Eric Hebborn",
+    "id_externo": "OL543078A",
+    "año_nacimiento": 1934,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "A. C. Grayling": {
+    "id": 40,
+    "nombre": "A. C. Grayling",
+    "id_externo": "OL382986A",
+    "año_nacimiento": 1949,
+    "work_count": 86,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Brackett": {
+    "id": 41,
+    "nombre": "David Brackett",
+    "id_externo": "OL589560A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Benjamin Graham": {
+    "id": 42,
+    "nombre": "Benjamin Graham",
+    "id_externo": "OL69672A",
+    "año_nacimiento": 1894,
+    "work_count": 48,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Isabel Miller": {
+    "id": 43,
+    "nombre": "Isabel Miller",
+    "id_externo": "OL536078A",
+    "año_nacimiento": 1924,
+    "work_count": 20,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Bruce Hammack": {
+    "id": 44,
+    "nombre": "Bruce Hammack",
+    "id_externo": "OL8924207A",
+    "año_nacimiento": null,
+    "work_count": 25,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jennifer L. Armentrout": {
+    "id": 45,
+    "nombre": "Jennifer L. Armentrout",
+    "id_externo": "OL7173196A",
+    "año_nacimiento": null,
+    "work_count": 393,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stephanie Burgis": {
+    "id": 46,
+    "nombre": "Stephanie Burgis",
+    "id_externo": "OL6729545A",
+    "año_nacimiento": 1977,
+    "work_count": 24,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Johanna Lindsey": {
+    "id": 47,
+    "nombre": "Johanna Lindsey",
+    "id_externo": "OL8119892A",
+    "año_nacimiento": 1952,
+    "work_count": 251,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Allison": {
+    "id": 48,
+    "nombre": "John Allison",
+    "id_externo": "OL1004721A",
+    "año_nacimiento": 1976,
+    "work_count": 249,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "E. L. James": {
+    "id": 49,
+    "nombre": "E. L. James",
+    "id_externo": "OL7093600A",
+    "año_nacimiento": 1963,
+    "work_count": 7390,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brad Warner": {
+    "id": 50,
+    "nombre": "Brad Warner",
+    "id_externo": "OL2924744A",
+    "año_nacimiento": null,
+    "work_count": 14,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sarah J. Maas": {
+    "id": 51,
+    "nombre": "Sarah J. Maas",
+    "id_externo": "OL7115219A",
+    "año_nacimiento": 1986,
+    "work_count": 58,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Steven T. Seagle": {
+    "id": 52,
+    "nombre": "Steven T. Seagle",
+    "id_externo": "OL359809A",
+    "año_nacimiento": 1965,
+    "work_count": 29,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "William Gibson": {
+    "id": 53,
+    "nombre": "William Gibson",
+    "id_externo": "OL26283A",
+    "año_nacimiento": 1914,
+    "work_count": 45,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tina Fey": {
+    "id": 54,
+    "nombre": "Tina Fey",
+    "id_externo": "OL6893262A",
+    "año_nacimiento": 1970,
+    "work_count": 4,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Gene Luen Yang": {
+    "id": 55,
+    "nombre": "Gene Luen Yang",
+    "id_externo": "OL3127125A",
+    "año_nacimiento": null,
+    "work_count": 105,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julie McElwain": {
+    "id": 56,
+    "nombre": "Julie McElwain",
+    "id_externo": "OL7290448A",
+    "año_nacimiento": null,
+    "work_count": 11,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Samantha Mabry": {
+    "id": 57,
+    "nombre": "Samantha Mabry",
+    "id_externo": "OL7526128A",
+    "año_nacimiento": null,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Molly Prentiss": {
+    "id": 58,
+    "nombre": "Molly Prentiss",
+    "id_externo": "OL7607067A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "James McDonald": {
+    "id": 59,
+    "nombre": "James McDonald",
+    "id_externo": "OL5599993A",
+    "año_nacimiento": 1953,
+    "work_count": 75,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Worth Books": {
+    "id": 60,
+    "nombre": "Worth Books",
+    "id_externo": "OL9102926A",
+    "año_nacimiento": null,
+    "work_count": 130,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jay Asher": {
+    "id": 61,
+    "nombre": "Jay Asher",
+    "id_externo": "OL3319277A",
+    "año_nacimiento": 1975,
+    "work_count": 37,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Danielle Steel": {
+    "id": 62,
+    "nombre": "Danielle Steel",
+    "id_externo": "OL24452A",
+    "año_nacimiento": 1947,
+    "work_count": 773,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Emma Straub": {
+    "id": 63,
+    "nombre": "Emma Straub",
+    "id_externo": "OL7027813A",
+    "año_nacimiento": null,
+    "work_count": 22,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mark Twain": {
+    "id": 64,
+    "nombre": "Mark Twain",
+    "id_externo": "OL18319A",
+    "año_nacimiento": 1835,
+    "work_count": 7390,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David A. Gemmell": {
+    "id": 65,
+    "nombre": "David A. Gemmell",
+    "id_externo": "OL2644937A",
+    "año_nacimiento": 1948,
+    "work_count": 130,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "The Secret The Secret Footballer": {
+    "id": 66,
+    "nombre": "The Secret The Secret Footballer",
+    "id_externo": "OL7808822A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Manuel Gonzales": {
+    "id": 67,
+    "nombre": "Manuel Gonzales",
+    "id_externo": "OL3545513A",
+    "año_nacimiento": 1974,
+    "work_count": 9,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Graeme Simsion": {
+    "id": 68,
+    "nombre": "Graeme Simsion",
+    "id_externo": "OL715418A",
+    "año_nacimiento": 1956,
+    "work_count": 17,
+    "nacionalidad": "Australia",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Khaled Hosseini": {
+    "id": 69,
+    "nombre": "Khaled Hosseini",
+    "id_externo": "OL1412764A",
+    "año_nacimiento": 1965,
+    "work_count": 44,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Eleanor Farnes": {
+    "id": 70,
+    "nombre": "Eleanor Farnes",
+    "id_externo": "OL3401651A",
+    "año_nacimiento": 1906,
+    "work_count": 52,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Richelle Mead": {
+    "id": 71,
+    "nombre": "Richelle Mead",
+    "id_externo": "OL2834855A",
+    "año_nacimiento": 1976,
+    "work_count": 278,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paula Hawkins": {
+    "id": 72,
+    "nombre": "Paula Hawkins",
+    "id_externo": "OL2789840A",
+    "año_nacimiento": 1972,
+    "work_count": 25,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jennifer Ackerman": {
+    "id": 73,
+    "nombre": "Jennifer Ackerman",
+    "id_externo": "OL588788A",
+    "año_nacimiento": 1959,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "j. a. lath": {
+    "id": 74,
+    "nombre": "j. a. lath",
+    "id_externo": "OL15355888A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jory John": {
+    "id": 75,
+    "nombre": "Jory John",
+    "id_externo": "OL6973142A",
+    "año_nacimiento": null,
+    "work_count": 127,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "孙武 (Sun Tzu)": {
+    "id": 76,
+    "nombre": "孙武 (Sun Tzu)",
+    "id_externo": "OL30553A",
+    "año_nacimiento": null,
+    "work_count": 328,
+    "nacionalidad": "Qi",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Maggie Nelson": {
+    "id": 77,
+    "nombre": "Maggie Nelson",
+    "id_externo": "OL1424506A",
+    "año_nacimiento": 1973,
+    "work_count": 14,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Barbie Bohrman": {
+    "id": 78,
+    "nombre": "Barbie Bohrman",
+    "id_externo": "OL7721134A",
+    "año_nacimiento": null,
+    "work_count": 6,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Will McIntosh": {
+    "id": 79,
+    "nombre": "Will McIntosh",
+    "id_externo": "OL7304239A",
+    "año_nacimiento": null,
+    "work_count": 28,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jon Ronson": {
+    "id": 80,
+    "nombre": "Jon Ronson",
+    "id_externo": "OL1433728A",
+    "año_nacimiento": 1967,
+    "work_count": 18,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anna Breslaw": {
+    "id": 81,
+    "nombre": "Anna Breslaw",
+    "id_externo": "OL7608156A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Francine Rivers": {
+    "id": 82,
+    "nombre": "Francine Rivers",
+    "id_externo": "OL24635A",
+    "año_nacimiento": 1947,
+    "work_count": 181,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anthony Holden": {
+    "id": 83,
+    "nombre": "Anthony Holden",
+    "id_externo": "OL39830A",
+    "año_nacimiento": 1947,
+    "work_count": 43,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Marjorie Warby": {
+    "id": 84,
+    "nombre": "Marjorie Warby",
+    "id_externo": "OL2774921A",
+    "año_nacimiento": null,
+    "work_count": 33,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ocean Vuong": {
+    "id": 85,
+    "nombre": "Ocean Vuong",
+    "id_externo": "OL7607606A",
+    "año_nacimiento": 1988,
+    "work_count": 10,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Victoria Kelly": {
+    "id": 86,
+    "nombre": "Victoria Kelly",
+    "id_externo": "OL7513208A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Aziz Ansari": {
+    "id": 87,
+    "nombre": "Aziz Ansari",
+    "id_externo": "OL7293409A",
+    "año_nacimiento": 1983,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sarah Mountbatten-Windsor Duchess of York": {
+    "id": 88,
+    "nombre": "Sarah Mountbatten-Windsor Duchess of York",
+    "id_externo": "OL241347A",
+    "año_nacimiento": 1959,
+    "work_count": 74,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Roger Hargreaves": {
+    "id": 89,
+    "nombre": "Roger Hargreaves",
+    "id_externo": "OL627874A",
+    "año_nacimiento": 1935,
+    "work_count": 1840,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Edwards, Mark (Fiction writer)": {
+    "id": 90,
+    "nombre": "Edwards, Mark (Fiction writer)",
+    "id_externo": "OL8533258A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stephen King": {
+    "id": 91,
+    "nombre": "Stephen King",
+    "id_externo": "OL19981A",
+    "año_nacimiento": 1947,
+    "work_count": 606,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Pam Godwin`": {
+    "id": 92,
+    "nombre": "Pam Godwin`",
+    "id_externo": "OL9110447A",
+    "año_nacimiento": null,
+    "work_count": 33,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brené Brown": {
+    "id": 93,
+    "nombre": "Brené Brown",
+    "id_externo": "OL3121637A",
+    "año_nacimiento": 1965,
+    "work_count": 57,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Christina Dodd": {
+    "id": 94,
+    "nombre": "Christina Dodd",
+    "id_externo": "OL601275A",
+    "año_nacimiento": null,
+    "work_count": 257,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jeph Loeb": {
+    "id": 95,
+    "nombre": "Jeph Loeb",
+    "id_externo": "OL69125A",
+    "año_nacimiento": null,
+    "work_count": 226,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Frank Miller": {
+    "id": 96,
+    "nombre": "Frank Miller",
+    "id_externo": "OL2598986A",
+    "año_nacimiento": 1957,
+    "work_count": 1249,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mariko Tatsumoto": {
+    "id": 97,
+    "nombre": "Mariko Tatsumoto",
+    "id_externo": "OL7680382A",
+    "año_nacimiento": null,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Somme Sketcher": {
+    "id": 98,
+    "nombre": "Somme Sketcher",
+    "id_externo": "OL9855993A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ernie Rosenberg": {
+    "id": 99,
+    "nombre": "Ernie Rosenberg",
+    "id_externo": "OL9868205A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brown, Tanya (Life coach)": {
+    "id": 100,
+    "nombre": "Brown, Tanya (Life coach)",
+    "id_externo": "OL10601007A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Maite López Las Heras": {
+    "id": 101,
+    "nombre": "Maite López Las Heras",
+    "id_externo": "OL12708578A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Reza Aslan": {
+    "id": 102,
+    "nombre": "Reza Aslan",
+    "id_externo": "OL10051593A",
+    "año_nacimiento": 1972,
+    "work_count": 25,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brianna Wiest": {
+    "id": 103,
+    "nombre": "Brianna Wiest",
+    "id_externo": "OL8946931A",
+    "año_nacimiento": null,
+    "work_count": 13,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jung Chang": {
+    "id": 104,
+    "nombre": "Jung Chang",
+    "id_externo": "OL662333A",
+    "año_nacimiento": 1952,
+    "work_count": 10,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Teddy Slater": {
+    "id": 105,
+    "nombre": "Teddy Slater",
+    "id_externo": "OL218768A",
+    "año_nacimiento": null,
+    "work_count": 143,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jane Smiley": {
+    "id": 106,
+    "nombre": "Jane Smiley",
+    "id_externo": "OL32519A",
+    "año_nacimiento": 1949,
+    "work_count": 154,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Emily Carroll": {
+    "id": 107,
+    "nombre": "Emily Carroll",
+    "id_externo": "OL7353774A",
+    "año_nacimiento": 1983,
+    "work_count": 9,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Marieke Nijkamp": {
+    "id": 108,
+    "nombre": "Marieke Nijkamp",
+    "id_externo": "OL7395027A",
+    "año_nacimiento": 1986,
+    "work_count": 24,
+    "nacionalidad": "Kingdom of the Netherlands",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Joan Didion": {
+    "id": 109,
+    "nombre": "Joan Didion",
+    "id_externo": "OL4441955A",
+    "año_nacimiento": 1934,
+    "work_count": 61,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David McCullough": {
+    "id": 110,
+    "nombre": "David McCullough",
+    "id_externo": "OL2652669A",
+    "año_nacimiento": 1933,
+    "work_count": 67,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mitch Albom": {
+    "id": 111,
+    "nombre": "Mitch Albom",
+    "id_externo": "OL218444A",
+    "año_nacimiento": 1958,
+    "work_count": 56,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Colm Tóibín": {
+    "id": 112,
+    "nombre": "Colm Tóibín",
+    "id_externo": "OL82249A",
+    "año_nacimiento": 1955,
+    "work_count": 242,
+    "nacionalidad": "Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Roshani Chokshi": {
+    "id": 113,
+    "nombre": "Roshani Chokshi",
+    "id_externo": "OL7414674A",
+    "año_nacimiento": null,
+    "work_count": 32,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dimitrios Spyridon Chytiris": {
+    "id": 114,
+    "nombre": "Dimitrios Spyridon Chytiris",
+    "id_externo": "OL9249554A",
+    "año_nacimiento": null,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Madeline Miller": {
+    "id": 115,
+    "nombre": "Madeline Miller",
+    "id_externo": "OL1926056A",
+    "año_nacimiento": 1978,
+    "work_count": 6,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alice Hoffman": {
+    "id": 116,
+    "nombre": "Alice Hoffman",
+    "id_externo": "OL25149A",
+    "año_nacimiento": 1952,
+    "work_count": 82,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Andrew Michael Hurley": {
+    "id": 117,
+    "nombre": "Andrew Michael Hurley",
+    "id_externo": "OL3711235A",
+    "año_nacimiento": 1975,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Baldacci": {
+    "id": 118,
+    "nombre": "David Baldacci",
+    "id_externo": "OL28165A",
+    "año_nacimiento": 1960,
+    "work_count": 181,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rebecca Skloot": {
+    "id": 119,
+    "nombre": "Rebecca Skloot",
+    "id_externo": "OL6720423A",
+    "año_nacimiento": 1972,
+    "work_count": 7,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Pennington": {
+    "id": 120,
+    "nombre": "John Pennington",
+    "id_externo": "OL3448121A",
+    "año_nacimiento": 1698,
+    "work_count": 645,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Gena Showalter,": {
+    "id": 121,
+    "nombre": "Gena Showalter,",
+    "id_externo": "OL3481861A",
+    "año_nacimiento": 1975,
+    "work_count": 381,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Cassandra Clare": {
+    "id": 122,
+    "nombre": "Cassandra Clare",
+    "id_externo": "OL2821271A",
+    "año_nacimiento": 1973,
+    "work_count": 445,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Steve Berry": {
+    "id": 123,
+    "nombre": "Steve Berry",
+    "id_externo": "OL4777673A",
+    "año_nacimiento": 1955,
+    "work_count": 203,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Lisa Black": {
+    "id": 124,
+    "nombre": "Lisa Black",
+    "id_externo": "OL3747815A",
+    "año_nacimiento": 1963,
+    "work_count": 30,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mary Burchell": {
+    "id": 125,
+    "nombre": "Mary Burchell",
+    "id_externo": "OL892147A",
+    "año_nacimiento": 1904,
+    "work_count": 125,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anna Quindlen": {
+    "id": 126,
+    "nombre": "Anna Quindlen",
+    "id_externo": "OL227752A",
+    "año_nacimiento": 1953,
+    "work_count": 151,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Walter Isaacson": {
+    "id": 127,
+    "nombre": "Walter Isaacson",
+    "id_externo": "OL832299A",
+    "año_nacimiento": 1952,
+    "work_count": 24,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jem Lester": {
+    "id": 128,
+    "nombre": "Jem Lester",
+    "id_externo": "OL7614835A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Patricia Highsmith": {
+    "id": 129,
+    "nombre": "Patricia Highsmith",
+    "id_externo": "OL28577A",
+    "año_nacimiento": 1921,
+    "work_count": 370,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tom King": {
+    "id": 130,
+    "nombre": "Tom King",
+    "id_externo": "OL1472863A",
+    "año_nacimiento": 1978,
+    "work_count": 143,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jerry Dennis": {
+    "id": 131,
+    "nombre": "Jerry Dennis",
+    "id_externo": "OL221317A",
+    "año_nacimiento": 1954,
+    "work_count": 21,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Leila Sales": {
+    "id": 132,
+    "nombre": "Leila Sales",
+    "id_externo": "OL6857471A",
+    "año_nacimiento": null,
+    "work_count": 18,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Elizabeth Strout": {
+    "id": 133,
+    "nombre": "Elizabeth Strout",
+    "id_externo": "OL26232A",
+    "año_nacimiento": 1956,
+    "work_count": 33,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mr. William Norwich": {
+    "id": 134,
+    "nombre": "Mr. William Norwich",
+    "id_externo": "OL9279356A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Robin Reul": {
+    "id": 135,
+    "nombre": "Robin Reul",
+    "id_externo": "OL7608696A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Terry Farish": {
+    "id": 136,
+    "nombre": "Terry Farish",
+    "id_externo": "OL39081A",
+    "año_nacimiento": null,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jessica Knoll": {
+    "id": 137,
+    "nombre": "Jessica Knoll",
+    "id_externo": "OL7290155A",
+    "año_nacimiento": 1983,
+    "work_count": 4,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Annie F. Downs": {
+    "id": 138,
+    "nombre": "Annie F. Downs",
+    "id_externo": "OL7306397A",
+    "año_nacimiento": 1980,
+    "work_count": 38,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Terry Hayes": {
+    "id": 139,
+    "nombre": "Terry Hayes",
+    "id_externo": "OL1556669A",
+    "año_nacimiento": 1951,
+    "work_count": 21,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Becca Fitzpatrick": {
+    "id": 140,
+    "nombre": "Becca Fitzpatrick",
+    "id_externo": "OL6616523A",
+    "año_nacimiento": null,
+    "work_count": 83,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Clark Ridpath": {
+    "id": 141,
+    "nombre": "John Clark Ridpath",
+    "id_externo": "OL159280A",
+    "año_nacimiento": 1840,
+    "work_count": 77,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Thomas Hardy": {
+    "id": 142,
+    "nombre": "Thomas Hardy",
+    "id_externo": "OL18277A",
+    "año_nacimiento": 1840,
+    "work_count": 3759,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tamara Ireland Stone": {
+    "id": 143,
+    "nombre": "Tamara Ireland Stone",
+    "id_externo": "OL7086218A",
+    "año_nacimiento": null,
+    "work_count": 18,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Cece Bell": {
+    "id": 144,
+    "nombre": "Cece Bell",
+    "id_externo": "OL1516305A",
+    "año_nacimiento": null,
+    "work_count": 43,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Laura Dave": {
+    "id": 145,
+    "nombre": "Laura Dave",
+    "id_externo": "OL2660286A",
+    "año_nacimiento": null,
+    "work_count": 81,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mark Hyman": {
+    "id": 146,
+    "nombre": "Mark Hyman",
+    "id_externo": "OL5182226A",
+    "año_nacimiento": 1959,
+    "work_count": 101,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kurt Dinan": {
+    "id": 147,
+    "nombre": "Kurt Dinan",
+    "id_externo": "OL7608694A",
+    "año_nacimiento": null,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rick Riordan": {
+    "id": 148,
+    "nombre": "Rick Riordan",
+    "id_externo": "OL30765A",
+    "año_nacimiento": 1964,
+    "work_count": 153,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Katherine Reay": {
+    "id": 149,
+    "nombre": "Katherine Reay",
+    "id_externo": "OL7836418A",
+    "año_nacimiento": 1970,
+    "work_count": 16,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jay Correia": {
+    "id": 150,
+    "nombre": "Jay Correia",
+    "id_externo": "OL10445867A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Chris Tomlin": {
+    "id": 151,
+    "nombre": "Chris Tomlin",
+    "id_externo": "OL1390616A",
+    "año_nacimiento": null,
+    "work_count": 40,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Elizabeth Wein": {
+    "id": 152,
+    "nombre": "Elizabeth Wein",
+    "id_externo": "OL772148A",
+    "año_nacimiento": 1964,
+    "work_count": 52,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dan brown": {
+    "id": 153,
+    "nombre": "Dan brown",
+    "id_externo": "OL11110504A",
+    "año_nacimiento": 1964,
+    "work_count": 47,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mimi O'Connor": {
+    "id": 154,
+    "nombre": "Mimi O'Connor",
+    "id_externo": "OL7304633A",
+    "año_nacimiento": null,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Glennon Melton": {
+    "id": 155,
+    "nombre": "Glennon Melton",
+    "id_externo": "OL7318996A",
+    "año_nacimiento": 1976,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paul Adams / Bookhabits": {
+    "id": 156,
+    "nombre": "Paul Adams / Bookhabits",
+    "id_externo": "OL11465197A",
+    "año_nacimiento": null,
+    "work_count": 153,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ina Garten": {
+    "id": 157,
+    "nombre": "Ina Garten",
+    "id_externo": "OL218844A",
+    "año_nacimiento": 1948,
+    "work_count": 28,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Megan Atwood": {
+    "id": 158,
+    "nombre": "Megan Atwood",
+    "id_externo": "OL6936562A",
+    "año_nacimiento": null,
+    "work_count": 136,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Shaun Simon": {
+    "id": 159,
+    "nombre": "Shaun Simon",
+    "id_externo": "OL7603130A",
+    "año_nacimiento": null,
+    "work_count": 13,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Benjamin Alire Sáenz": {
+    "id": 160,
+    "nombre": "Benjamin Alire Sáenz",
+    "id_externo": "OL6352340A",
+    "año_nacimiento": 1954,
+    "work_count": 56,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Karen Kingsbury": {
+    "id": 161,
+    "nombre": "Karen Kingsbury",
+    "id_externo": "OL32066A",
+    "año_nacimiento": 1963,
+    "work_count": 140,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dan Brown": {
+    "id": 162,
+    "nombre": "Dan Brown",
+    "id_externo": "OL39307A",
+    "año_nacimiento": 1964,
+    "work_count": 47,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anthony Doerr": {
+    "id": 163,
+    "nombre": "Anthony Doerr",
+    "id_externo": "OL1392722A",
+    "año_nacimiento": 1973,
+    "work_count": 20,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Christoph Niemann": {
+    "id": 164,
+    "nombre": "Christoph Niemann",
+    "id_externo": "OL2675871A",
+    "año_nacimiento": 1970,
+    "work_count": 28,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Connolly": {
+    "id": 165,
+    "nombre": "John Connolly",
+    "id_externo": "OL2693783A",
+    "año_nacimiento": 1968,
+    "work_count": 248,
+    "nacionalidad": "Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Inc Diamond Comic Distributors": {
+    "id": 166,
+    "nombre": "Inc Diamond Comic Distributors",
+    "id_externo": "OL8092140A",
+    "año_nacimiento": null,
+    "work_count": 46,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Howard Zinn": {
+    "id": 167,
+    "nombre": "Howard Zinn",
+    "id_externo": "OL2684549A",
+    "año_nacimiento": 1922,
+    "work_count": 167,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "FastReads": {
+    "id": 168,
+    "nombre": "FastReads",
+    "id_externo": "OL7660268A",
+    "año_nacimiento": null,
+    "work_count": 80,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John H.T. Francis": {
+    "id": 169,
+    "nombre": "John H.T. Francis",
+    "id_externo": "OL9767133A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John H. T. Francis": {
+    "id": 170,
+    "nombre": "John H. T. Francis",
+    "id_externo": "OL10738928A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Daniel O'Malley": {
+    "id": 171,
+    "nombre": "Daniel O'Malley",
+    "id_externo": "OL6946524A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": "Australia",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Nora Zelevansky": {
+    "id": 172,
+    "nombre": "Nora Zelevansky",
+    "id_externo": "OL7097095A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Neil Simon": {
+    "id": 173,
+    "nombre": "Neil Simon",
+    "id_externo": "OL6577620A",
+    "año_nacimiento": 1927,
+    "work_count": 77,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anne Frank": {
+    "id": 174,
+    "nombre": "Anne Frank",
+    "id_externo": "OL446842A",
+    "año_nacimiento": 1929,
+    "work_count": 159,
+    "nacionalidad": "Nazi Germany",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Edith Nesbit": {
+    "id": 175,
+    "nombre": "Edith Nesbit",
+    "id_externo": "OL18053A",
+    "año_nacimiento": 1858,
+    "work_count": 279,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Norris, Donald (Electrical engineer)": {
+    "id": 176,
+    "nombre": "Norris, Donald (Electrical engineer)",
+    "id_externo": "OL7603185A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Celeste Bradley": {
+    "id": 177,
+    "nombre": "Celeste Bradley",
+    "id_externo": "OL1422811A",
+    "año_nacimiento": 1964,
+    "work_count": 31,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Cindy Anstey": {
+    "id": 178,
+    "nombre": "Cindy Anstey",
+    "id_externo": "OL7535846A",
+    "año_nacimiento": null,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rainbow Rowell": {
+    "id": 179,
+    "nombre": "Rainbow Rowell",
+    "id_externo": "OL6864487A",
+    "año_nacimiento": null,
+    "work_count": 85,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Michelle Gable": {
+    "id": 180,
+    "nombre": "Michelle Gable",
+    "id_externo": "OL7487458A",
+    "año_nacimiento": null,
+    "work_count": 13,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Georgette Heyer": {
+    "id": 181,
+    "nombre": "Georgette Heyer",
+    "id_externo": "OL766555A",
+    "año_nacimiento": 1902,
+    "work_count": 85,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Hannah Rothschild": {
+    "id": 182,
+    "nombre": "Hannah Rothschild",
+    "id_externo": "OL7406852A",
+    "año_nacimiento": 1962,
+    "work_count": 13,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alejandro Cremades": {
+    "id": 183,
+    "nombre": "Alejandro Cremades",
+    "id_externo": "OL7607667A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Derek Landy": {
+    "id": 184,
+    "nombre": "Derek Landy",
+    "id_externo": "OL2632021A",
+    "año_nacimiento": 1974,
+    "work_count": 155,
+    "nacionalidad": "Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Graham Swift": {
+    "id": 185,
+    "nombre": "Graham Swift",
+    "id_externo": "OL5489179A",
+    "año_nacimiento": 1949,
+    "work_count": 44,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kate Siegel": {
+    "id": 186,
+    "nombre": "Kate Siegel",
+    "id_externo": "OL7290445A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Patti Smith": {
+    "id": 187,
+    "nombre": "Patti Smith",
+    "id_externo": "OL227412A",
+    "año_nacimiento": 1946,
+    "work_count": 36,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Martha Hall Kelly": {
+    "id": 188,
+    "nombre": "Martha Hall Kelly",
+    "id_externo": "OL7290226A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kristy Woodson Harvey": {
+    "id": 189,
+    "nombre": "Kristy Woodson Harvey",
+    "id_externo": "OL7652152A",
+    "año_nacimiento": null,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Hope Jahren": {
+    "id": 190,
+    "nombre": "Hope Jahren",
+    "id_externo": "OL7367831A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Lisa Beazley": {
+    "id": 191,
+    "nombre": "Lisa Beazley",
+    "id_externo": "OL7606448A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "E. K. Johnston": {
+    "id": 192,
+    "nombre": "E. K. Johnston",
+    "id_externo": "OL7232144A",
+    "año_nacimiento": 1962,
+    "work_count": 30,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rosemary Carter": {
+    "id": 193,
+    "nombre": "Rosemary Carter",
+    "id_externo": "OL887984A",
+    "año_nacimiento": null,
+    "work_count": 82,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "William R. Forstchen": {
+    "id": 194,
+    "nombre": "William R. Forstchen",
+    "id_externo": "OL1475013A",
+    "año_nacimiento": 1950,
+    "work_count": 74,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paulo Coelho": {
+    "id": 195,
+    "nombre": "Paulo Coelho",
+    "id_externo": "OL66700A",
+    "año_nacimiento": 1902,
+    "work_count": 759,
+    "nacionalidad": "Brazil",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dennis Craig Smith": {
+    "id": 196,
+    "nombre": "Dennis Craig Smith",
+    "id_externo": "OL860214A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alan Moore": {
+    "id": 197,
+    "nombre": "Alan Moore",
+    "id_externo": "OL440715A",
+    "año_nacimiento": 1953,
+    "work_count": 286,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Catherine Carrigan": {
+    "id": 198,
+    "nombre": "Catherine Carrigan",
+    "id_externo": "OL196647A",
+    "año_nacimiento": null,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Eva Pasco": {
+    "id": 199,
+    "nombre": "Eva Pasco",
+    "id_externo": "OL3764422A",
+    "año_nacimiento": null,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "William P. Young": {
+    "id": 200,
+    "nombre": "William P. Young",
+    "id_externo": "OL7378792A",
+    "año_nacimiento": 1955,
+    "work_count": 22,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Michael Goldberg": {
+    "id": 201,
+    "nombre": "Michael Goldberg",
+    "id_externo": "OL4420131A",
+    "año_nacimiento": 1950,
+    "work_count": 31,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Joseph Smith, Jr.": {
+    "id": 202,
+    "nombre": "Joseph Smith, Jr.",
+    "id_externo": "OL2626157A",
+    "año_nacimiento": 1805,
+    "work_count": 123,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jeff Volek": {
+    "id": 203,
+    "nombre": "Jeff Volek",
+    "id_externo": "OL2815014A",
+    "año_nacimiento": null,
+    "work_count": 6,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Trel W Sidoruk": {
+    "id": 204,
+    "nombre": "Trel W Sidoruk",
+    "id_externo": "OL9279876A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kristy Kurjan": {
+    "id": 205,
+    "nombre": "Kristy Kurjan",
+    "id_externo": "OL9358231A",
+    "año_nacimiento": null,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jason Petersen": {
+    "id": 206,
+    "nombre": "Jason Petersen",
+    "id_externo": "OL8654110A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Sedaris": {
+    "id": 207,
+    "nombre": "David Sedaris",
+    "id_externo": "OL393550A",
+    "año_nacimiento": 1956,
+    "work_count": 35,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "P. D. Workman": {
+    "id": 208,
+    "nombre": "P. D. Workman",
+    "id_externo": "OL8508587A",
+    "año_nacimiento": null,
+    "work_count": 167,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Whizbooks": {
+    "id": 209,
+    "nombre": "Whizbooks",
+    "id_externo": "OL13712235A",
+    "año_nacimiento": null,
+    "work_count": 312,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mindy Kaling": {
+    "id": 210,
+    "nombre": "Mindy Kaling",
+    "id_externo": "OL7454572A",
+    "año_nacimiento": 1979,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paul Kalanithi": {
+    "id": 211,
+    "nombre": "Paul Kalanithi",
+    "id_externo": "OL7290154A",
+    "año_nacimiento": 1977,
+    "work_count": 2,
+    "nacionalidad": "India",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rachel Joyce": {
+    "id": 212,
+    "nombre": "Rachel Joyce",
+    "id_externo": "OL7068593A",
+    "año_nacimiento": 1962,
+    "work_count": 38,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Betty Edwards": {
+    "id": 213,
+    "nombre": "Betty Edwards",
+    "id_externo": "OL27862A",
+    "año_nacimiento": 1926,
+    "work_count": 32,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "George du Maurier": {
+    "id": 214,
+    "nombre": "George du Maurier",
+    "id_externo": "OL232820A",
+    "año_nacimiento": 1834,
+    "work_count": 45,
+    "nacionalidad": "France",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Yann Martel": {
+    "id": 215,
+    "nombre": "Yann Martel",
+    "id_externo": "OL422052A",
+    "año_nacimiento": 1963,
+    "work_count": 20,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dana Elmendorf": {
+    "id": 216,
+    "nombre": "Dana Elmendorf",
+    "id_externo": "OL7608157A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Victoria Jamieson": {
+    "id": 217,
+    "nombre": "Victoria Jamieson",
+    "id_externo": "OL6480806A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Huntley Fitzpatrick": {
+    "id": 218,
+    "nombre": "Huntley Fitzpatrick",
+    "id_externo": "OL7000392A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Viktor E. Frankl": {
+    "id": 219,
+    "nombre": "Viktor E. Frankl",
+    "id_externo": "OL6200391A",
+    "año_nacimiento": 1905,
+    "work_count": 131,
+    "nacionalidad": "Austria",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ron Fournier": {
+    "id": 220,
+    "nombre": "Ron Fournier",
+    "id_externo": "OL895473A",
+    "año_nacimiento": null,
+    "work_count": 9,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Charles Baudelaire": {
+    "id": 221,
+    "nombre": "Charles Baudelaire",
+    "id_externo": "OL117429A",
+    "año_nacimiento": 1821,
+    "work_count": 3679,
+    "nacionalidad": "France",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jerry B. Jenkins": {
+    "id": 222,
+    "nombre": "Jerry B. Jenkins",
+    "id_externo": "OL32403A",
+    "año_nacimiento": 1949,
+    "work_count": 642,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jandy Nelson": {
+    "id": 223,
+    "nombre": "Jandy Nelson",
+    "id_externo": "OL6704789A",
+    "año_nacimiento": 1965,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Harlan Coben": {
+    "id": 224,
+    "nombre": "Harlan Coben",
+    "id_externo": "OL39821A",
+    "año_nacimiento": 1962,
+    "work_count": 72,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Means": {
+    "id": 225,
+    "nombre": "David Means",
+    "id_externo": "OL6520053A",
+    "año_nacimiento": 1961,
+    "work_count": 16,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Allen Ginsberg": {
+    "id": 226,
+    "nombre": "Allen Ginsberg",
+    "id_externo": "OL29479A",
+    "año_nacimiento": 1926,
+    "work_count": 240,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Umberto Eco": {
+    "id": 227,
+    "nombre": "Umberto Eco",
+    "id_externo": "OL20735A",
+    "año_nacimiento": 1932,
+    "work_count": 507,
+    "nacionalidad": "Italy",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Todd Burpo": {
+    "id": 228,
+    "nombre": "Todd Burpo",
+    "id_externo": "OL6850860A",
+    "año_nacimiento": null,
+    "work_count": 34,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alvin Toffler": {
+    "id": 229,
+    "nombre": "Alvin Toffler",
+    "id_externo": "OL433058A",
+    "año_nacimiento": 1928,
+    "work_count": 58,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Chris Ayres": {
+    "id": 230,
+    "nombre": "Chris Ayres",
+    "id_externo": "OL2795732A",
+    "año_nacimiento": 1975,
+    "work_count": 10,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ta-Nehisi Coates": {
+    "id": 231,
+    "nombre": "Ta-Nehisi Coates",
+    "id_externo": "OL3379613A",
+    "año_nacimiento": 1975,
+    "work_count": 66,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "EssentialReads": {
+    "id": 232,
+    "nombre": "EssentialReads",
+    "id_externo": "OL10638834A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Eric Ripert": {
+    "id": 233,
+    "nombre": "Eric Ripert",
+    "id_externo": "OL2678019A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "alex": {
+    "id": 234,
+    "nombre": "alex",
+    "id_externo": "OL9813648A",
+    "año_nacimiento": 1920,
+    "work_count": 380,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Frances Mayes": {
+    "id": 235,
+    "nombre": "Frances Mayes",
+    "id_externo": "OL20984A",
+    "año_nacimiento": 1940,
+    "work_count": 46,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julia Donaldson": {
+    "id": 236,
+    "nombre": "Julia Donaldson",
+    "id_externo": "OL232548A",
+    "año_nacimiento": 1948,
+    "work_count": 643,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "E. H. Gombrich": {
+    "id": 237,
+    "nombre": "E. H. Gombrich",
+    "id_externo": "OL54037A",
+    "año_nacimiento": 1909,
+    "work_count": 217,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Charles Darwin": {
+    "id": 238,
+    "nombre": "Charles Darwin",
+    "id_externo": "OL35839A",
+    "año_nacimiento": 1809,
+    "work_count": 1971,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "F. Scott Fitzgerald": {
+    "id": 239,
+    "nombre": "F. Scott Fitzgerald",
+    "id_externo": "OL27349A",
+    "año_nacimiento": 1896,
+    "work_count": 1276,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mary Kubica": {
+    "id": 240,
+    "nombre": "Mary Kubica",
+    "id_externo": "OL7290097A",
+    "año_nacimiento": 1978,
+    "work_count": 52,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jeannette Walls": {
+    "id": 241,
+    "nombre": "Jeannette Walls",
+    "id_externo": "OL34287A",
+    "año_nacimiento": 1960,
+    "work_count": 18,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Caitlín R. Kiernan": {
+    "id": 242,
+    "nombre": "Caitlín R. Kiernan",
+    "id_externo": "OL397402A",
+    "año_nacimiento": 1964,
+    "work_count": 114,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Robert Ludlum": {
+    "id": 243,
+    "nombre": "Robert Ludlum",
+    "id_externo": "OL13591455A",
+    "año_nacimiento": 1927,
+    "work_count": 757,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Robert Crumb": {
+    "id": 244,
+    "nombre": "Robert Crumb",
+    "id_externo": "OL2821171A",
+    "año_nacimiento": null,
+    "work_count": 208,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Howard, J.J": {
+    "id": 245,
+    "nombre": "Howard, J.J",
+    "id_externo": "OL7364000A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kate William": {
+    "id": 246,
+    "nombre": "Kate William",
+    "id_externo": "OL597215A",
+    "año_nacimiento": null,
+    "work_count": 173,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Robert T. Kiyosaki": {
+    "id": 247,
+    "nombre": "Robert T. Kiyosaki",
+    "id_externo": "OL242220A",
+    "año_nacimiento": 1947,
+    "work_count": 284,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kate DiCamillo": {
+    "id": 248,
+    "nombre": "Kate DiCamillo",
+    "id_externo": "OL27358A",
+    "año_nacimiento": 1964,
+    "work_count": 103,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Peter H. Reynolds": {
+    "id": 249,
+    "nombre": "Peter H. Reynolds",
+    "id_externo": "OL336445A",
+    "año_nacimiento": 1961,
+    "work_count": 45,
+    "nacionalidad": "Canada",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Meghann Foye": {
+    "id": 250,
+    "nombre": "Meghann Foye",
+    "id_externo": "OL7608855A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Arthur Golden": {
+    "id": 251,
+    "nombre": "Arthur Golden",
+    "id_externo": "OL2645460A",
+    "año_nacimiento": 1956,
+    "work_count": 3,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Melissa Tagg": {
+    "id": 252,
+    "nombre": "Melissa Tagg",
+    "id_externo": "OL7454224A",
+    "año_nacimiento": null,
+    "work_count": 13,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jill Williamson": {
+    "id": 253,
+    "nombre": "Jill Williamson",
+    "id_externo": "OL7162019A",
+    "año_nacimiento": null,
+    "work_count": 44,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Seanan McGuire": {
+    "id": 254,
+    "nombre": "Seanan McGuire",
+    "id_externo": "OL6807570A",
+    "año_nacimiento": 1978,
+    "work_count": 283,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Elizabeth Jane Howard": {
+    "id": 255,
+    "nombre": "Elizabeth Jane Howard",
+    "id_externo": "OL421342A",
+    "año_nacimiento": 1923,
+    "work_count": 80,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Marilyn Brant": {
+    "id": 256,
+    "nombre": "Marilyn Brant",
+    "id_externo": "OL6792839A",
+    "año_nacimiento": null,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Bill Bryson": {
+    "id": 257,
+    "nombre": "Bill Bryson",
+    "id_externo": "OL21718A",
+    "año_nacimiento": 1951,
+    "work_count": 74,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Norma Frances Greco": {
+    "id": 258,
+    "nombre": "Norma Frances Greco",
+    "id_externo": "OL690438A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "WILLIAM L. SHIRER": {
+    "id": 259,
+    "nombre": "WILLIAM L. SHIRER",
+    "id_externo": "OL9943758A",
+    "año_nacimiento": 1904,
+    "work_count": 90,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stephen Chbosky": {
+    "id": 260,
+    "nombre": "Stephen Chbosky",
+    "id_externo": "OL76675A",
+    "año_nacimiento": 1970,
+    "work_count": 6,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Oliver Sacks": {
+    "id": 261,
+    "nombre": "Oliver Sacks",
+    "id_externo": "OL217344A",
+    "año_nacimiento": 1933,
+    "work_count": 50,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Chandler Alexander": {
+    "id": 262,
+    "nombre": "Chandler Alexander",
+    "id_externo": "OL9149654A",
+    "año_nacimiento": 1809,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Irma S. Rombauer": {
+    "id": 263,
+    "nombre": "Irma S. Rombauer",
+    "id_externo": "OL2162882A",
+    "año_nacimiento": 1877,
+    "work_count": 19,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sue Monk Kidd": {
+    "id": 264,
+    "nombre": "Sue Monk Kidd",
+    "id_externo": "OL448584A",
+    "año_nacimiento": 1948,
+    "work_count": 63,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paul Theroux": {
+    "id": 265,
+    "nombre": "Paul Theroux",
+    "id_externo": "OL4416468A",
+    "año_nacimiento": 1941,
+    "work_count": 264,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Richard Dawkins": {
+    "id": 266,
+    "nombre": "Richard Dawkins",
+    "id_externo": "OL236174A",
+    "año_nacimiento": 1941,
+    "work_count": 131,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jojo Moyes": {
+    "id": 267,
+    "nombre": "Jojo Moyes",
+    "id_externo": "OL1478799A",
+    "año_nacimiento": 1969,
+    "work_count": 93,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alison Sage": {
+    "id": 268,
+    "nombre": "Alison Sage",
+    "id_externo": "OL883989A",
+    "año_nacimiento": null,
+    "work_count": 80,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Richard J. Finneran": {
+    "id": 269,
+    "nombre": "Richard J. Finneran",
+    "id_externo": "OL664192A",
+    "año_nacimiento": null,
+    "work_count": 47,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Carol Rifka Brunt": {
+    "id": 270,
+    "nombre": "Carol Rifka Brunt",
+    "id_externo": "OL7145305A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jane Austen": {
+    "id": 271,
+    "nombre": "Jane Austen",
+    "id_externo": "OL21594A",
+    "año_nacimiento": 1775,
+    "work_count": 2217,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Key Key Summaries": {
+    "id": 272,
+    "nombre": "Key Key Summaries",
+    "id_externo": "OL10679461A",
+    "año_nacimiento": null,
+    "work_count": 18,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "C. S. Lewis": {
+    "id": 273,
+    "nombre": "C. S. Lewis",
+    "id_externo": "OL31574A",
+    "año_nacimiento": 1898,
+    "work_count": 1419,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rachel Banks": {
+    "id": 274,
+    "nombre": "Rachel Banks",
+    "id_externo": "OL13669842A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Truman Capote": {
+    "id": 275,
+    "nombre": "Truman Capote",
+    "id_externo": "OL239800A",
+    "año_nacimiento": 1924,
+    "work_count": 101,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dale Carnegie": {
+    "id": 276,
+    "nombre": "Dale Carnegie",
+    "id_externo": "OL107569A",
+    "año_nacimiento": 1888,
+    "work_count": 407,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Naja Marie Aidt": {
+    "id": 277,
+    "nombre": "Naja Marie Aidt",
+    "id_externo": "OL8073329A",
+    "año_nacimiento": 1963,
+    "work_count": 12,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Susanna Kaysen": {
+    "id": 278,
+    "nombre": "Susanna Kaysen",
+    "id_externo": "OL721824A",
+    "año_nacimiento": 1948,
+    "work_count": 15,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Better Homes and Gardens": {
+    "id": 279,
+    "nombre": "Better Homes and Gardens",
+    "id_externo": "OL2727286A",
+    "año_nacimiento": null,
+    "work_count": 1082,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Peter Mayle": {
+    "id": 280,
+    "nombre": "Peter Mayle",
+    "id_externo": "OL29023A",
+    "año_nacimiento": 1939,
+    "work_count": 240,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Green": {
+    "id": 281,
+    "nombre": "John Green",
+    "id_externo": "OL5046634A",
+    "año_nacimiento": 1977,
+    "work_count": 738,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Randall Munroe": {
+    "id": 282,
+    "nombre": "Randall Munroe",
+    "id_externo": "OL7235207A",
+    "año_nacimiento": 1984,
+    "work_count": 5,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Nora Roberts": {
+    "id": 283,
+    "nombre": "Nora Roberts",
+    "id_externo": "OL18977A",
+    "año_nacimiento": 1950,
+    "work_count": 2198,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Frances Hodgson Burnett": {
+    "id": 284,
+    "nombre": "Frances Hodgson Burnett",
+    "id_externo": "OL23767A",
+    "año_nacimiento": 1849,
+    "work_count": 2104,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kuper, Peter": {
+    "id": 285,
+    "nombre": "Kuper, Peter",
+    "id_externo": "OL1392785A",
+    "año_nacimiento": 1958,
+    "work_count": 39,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Nina George": {
+    "id": 286,
+    "nombre": "Nina George",
+    "id_externo": "OL3171354A",
+    "año_nacimiento": 1973,
+    "work_count": 23,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Corrie ten Boom": {
+    "id": 287,
+    "nombre": "Corrie ten Boom",
+    "id_externo": "OL229401A",
+    "año_nacimiento": 1892,
+    "work_count": 108,
+    "nacionalidad": "Kingdom of the Netherlands",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stephen Hawking": {
+    "id": 288,
+    "nombre": "Stephen Hawking",
+    "id_externo": "OL2675573A",
+    "año_nacimiento": 1942,
+    "work_count": 88,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Grisham": {
+    "id": 289,
+    "nombre": "John Grisham",
+    "id_externo": "OL39329A",
+    "año_nacimiento": 1955,
+    "work_count": 681,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Janice Y. K. Lee": {
+    "id": 290,
+    "nombre": "Janice Y. K. Lee",
+    "id_externo": "OL6510027A",
+    "año_nacimiento": null,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Elizabeth Haynes": {
+    "id": 291,
+    "nombre": "Elizabeth Haynes",
+    "id_externo": "OL1425926A",
+    "año_nacimiento": 1971,
+    "work_count": 26,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kwame Alexander": {
+    "id": 292,
+    "nombre": "Kwame Alexander",
+    "id_externo": "OL1606245A",
+    "año_nacimiento": 1968,
+    "work_count": 54,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Richard Yancey": {
+    "id": 293,
+    "nombre": "Richard Yancey",
+    "id_externo": "OL1426790A",
+    "año_nacimiento": null,
+    "work_count": 23,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sarah Rees Brennan": {
+    "id": 294,
+    "nombre": "Sarah Rees Brennan",
+    "id_externo": "OL6478124A",
+    "año_nacimiento": null,
+    "work_count": 77,
+    "nacionalidad": "Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julie Buxbaum": {
+    "id": 295,
+    "nombre": "Julie Buxbaum",
+    "id_externo": "OL3379577A",
+    "año_nacimiento": 1977,
+    "work_count": 24,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Hermann Hesse": {
+    "id": 296,
+    "nombre": "Hermann Hesse",
+    "id_externo": "OL76437A",
+    "año_nacimiento": 1877,
+    "work_count": 1343,
+    "nacionalidad": "German Empire",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Christopher Pike": {
+    "id": 297,
+    "nombre": "Christopher Pike",
+    "id_externo": "OL92956A",
+    "año_nacimiento": 1954,
+    "work_count": 161,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Thomas Harris": {
+    "id": 298,
+    "nombre": "Thomas Harris",
+    "id_externo": "OL3941567A",
+    "año_nacimiento": 1940,
+    "work_count": 70,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anders Ericsson": {
+    "id": 299,
+    "nombre": "Anders Ericsson",
+    "id_externo": "OL6888054A",
+    "año_nacimiento": 1947,
+    "work_count": 10,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Penny Marshall": {
+    "id": 300,
+    "nombre": "Penny Marshall",
+    "id_externo": "OL2675425A",
+    "año_nacimiento": null,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Lee Child": {
+    "id": 301,
+    "nombre": "Lee Child",
+    "id_externo": "OL34328A",
+    "año_nacimiento": 1954,
+    "work_count": 145,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Goldy Moldavsky": {
+    "id": 302,
+    "nombre": "Goldy Moldavsky",
+    "id_externo": "OL7358790A",
+    "año_nacimiento": null,
+    "work_count": 11,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Gayle Forman": {
+    "id": 303,
+    "nombre": "Gayle Forman",
+    "id_externo": "OL2630880A",
+    "año_nacimiento": null,
+    "work_count": 102,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "J. K. Rowling": {
+    "id": 304,
+    "nombre": "J. K. Rowling",
+    "id_externo": "OL23919A",
+    "año_nacimiento": 1965,
+    "work_count": 425,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Fern Michaels": {
+    "id": 305,
+    "nombre": "Fern Michaels",
+    "id_externo": "OL20926A",
+    "año_nacimiento": 1933,
+    "work_count": 839,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Raina Telgemeier": {
+    "id": 306,
+    "nombre": "Raina Telgemeier",
+    "id_externo": "OL2980597A",
+    "año_nacimiento": 1977,
+    "work_count": 116,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Immanuel Kant": {
+    "id": 307,
+    "nombre": "Immanuel Kant",
+    "id_externo": "OL18074A",
+    "año_nacimiento": 1724,
+    "work_count": 2060,
+    "nacionalidad": "Kingdom of Prussia",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Markus Zusak": {
+    "id": 308,
+    "nombre": "Markus Zusak",
+    "id_externo": "OL1425869A",
+    "año_nacimiento": 1975,
+    "work_count": 12,
+    "nacionalidad": "Australia",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "George R. R. Martin": {
+    "id": 309,
+    "nombre": "George R. R. Martin",
+    "id_externo": "OL234664A",
+    "año_nacimiento": 1948,
+    "work_count": 694,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Bunyan": {
+    "id": 310,
+    "nombre": "John Bunyan",
+    "id_externo": "OL18112A",
+    "año_nacimiento": 1628,
+    "work_count": 628,
+    "nacionalidad": "Kingdom of England",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Margaret Elizabeth Child- Villiers (C": {
+    "id": 311,
+    "nombre": "Margaret Elizabeth Child- Villiers (C",
+    "id_externo": "OL13548010A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julie Berry": {
+    "id": 312,
+    "nombre": "Julie Berry",
+    "id_externo": "OL497820A",
+    "año_nacimiento": 1974,
+    "work_count": 34,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Suzanne Collins": {
+    "id": 313,
+    "nombre": "Suzanne Collins",
+    "id_externo": "OL1394359A",
+    "año_nacimiento": 1962,
+    "work_count": 19,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Arthur Conan Doyle": {
+    "id": 314,
+    "nombre": "Arthur Conan Doyle",
+    "id_externo": "OL161167A",
+    "año_nacimiento": 1859,
+    "work_count": 9194,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Pamela Haag": {
+    "id": 315,
+    "nombre": "Pamela Haag",
+    "id_externo": "OL20041A",
+    "año_nacimiento": null,
+    "work_count": 10,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Aya Shouoto": {
+    "id": 316,
+    "nombre": "Aya Shouoto",
+    "id_externo": "OL7468670A",
+    "año_nacimiento": 1977,
+    "work_count": 30,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Robert Mapplethorpe": {
+    "id": 317,
+    "nombre": "Robert Mapplethorpe",
+    "id_externo": "OL249569A",
+    "año_nacimiento": 1946,
+    "work_count": 70,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sophie Kinsella": {
+    "id": 318,
+    "nombre": "Sophie Kinsella",
+    "id_externo": "OL1393290A",
+    "año_nacimiento": 1969,
+    "work_count": 235,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rachel Caine": {
+    "id": 319,
+    "nombre": "Rachel Caine",
+    "id_externo": "OL1424340A",
+    "año_nacimiento": null,
+    "work_count": 291,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Diana Gabaldon": {
+    "id": 320,
+    "nombre": "Diana Gabaldon",
+    "id_externo": "OL531502A",
+    "año_nacimiento": 1952,
+    "work_count": 257,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jerry Hopkins": {
+    "id": 321,
+    "nombre": "Jerry Hopkins",
+    "id_externo": "OL549972A",
+    "año_nacimiento": 1935,
+    "work_count": 68,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Louisa May Alcott": {
+    "id": 322,
+    "nombre": "Louisa May Alcott",
+    "id_externo": "OL26680A",
+    "año_nacimiento": 1832,
+    "work_count": 2231,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Drew Struzan": {
+    "id": 323,
+    "nombre": "Drew Struzan",
+    "id_externo": "OL2843353A",
+    "año_nacimiento": null,
+    "work_count": 9,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Margaret Mitchell": {
+    "id": 324,
+    "nombre": "Margaret Mitchell",
+    "id_externo": "OL151749A",
+    "año_nacimiento": 1900,
+    "work_count": 68,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tracy Chevalier": {
+    "id": 325,
+    "nombre": "Tracy Chevalier",
+    "id_externo": "OL26745A",
+    "año_nacimiento": 1962,
+    "work_count": 130,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "高屋奈月": {
+    "id": 326,
+    "nombre": "高屋奈月",
+    "id_externo": "OL1437440A",
+    "año_nacimiento": 1973,
+    "work_count": 106,
+    "nacionalidad": "Japan",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jaci Burton": {
+    "id": 327,
+    "nombre": "Jaci Burton",
+    "id_externo": "OL2702288A",
+    "año_nacimiento": null,
+    "work_count": 126,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Voltaire": {
+    "id": 328,
+    "nombre": "Voltaire",
+    "id_externo": "OL32293A",
+    "año_nacimiento": 1694,
+    "work_count": 3976,
+    "nacionalidad": "France",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ayn Rand": {
+    "id": 329,
+    "nombre": "Ayn Rand",
+    "id_externo": "OL59188A",
+    "año_nacimiento": 1905,
+    "work_count": 199,
+    "nacionalidad": "Russian Empire",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "George Orwell": {
+    "id": 330,
+    "nombre": "George Orwell",
+    "id_externo": "OL118077A",
+    "año_nacimiento": 1903,
+    "work_count": 7390,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Nicholas Sparks": {
+    "id": 331,
+    "nombre": "Nicholas Sparks",
+    "id_externo": "OL19597A",
+    "año_nacimiento": 1965,
+    "work_count": 530,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Emily Brontë": {
+    "id": 332,
+    "nombre": "Emily Brontë",
+    "id_externo": "OL24529A",
+    "año_nacimiento": 1818,
+    "work_count": 398,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Maria Semple": {
+    "id": 333,
+    "nombre": "Maria Semple",
+    "id_externo": "OL5118816A",
+    "año_nacimiento": 1964,
+    "work_count": 10,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Karen Joy Fowler": {
+    "id": 334,
+    "nombre": "Karen Joy Fowler",
+    "id_externo": "OL387505A",
+    "año_nacimiento": 1950,
+    "work_count": 36,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Katie McGarry": {
+    "id": 335,
+    "nombre": "Katie McGarry",
+    "id_externo": "OL7171917A",
+    "año_nacimiento": null,
+    "work_count": 36,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jon Jon": {
+    "id": 336,
+    "nombre": "Jon Jon",
+    "id_externo": "OL15058281A",
+    "año_nacimiento": 1961,
+    "work_count": 192,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Levithan": {
+    "id": 337,
+    "nombre": "David Levithan",
+    "id_externo": "OL1394624A",
+    "año_nacimiento": 1972,
+    "work_count": 83,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stephenie Meyer": {
+    "id": 338,
+    "nombre": "Stephenie Meyer",
+    "id_externo": "OL1391085A",
+    "año_nacimiento": 1973,
+    "work_count": 161,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Suzanne Rindell": {
+    "id": 339,
+    "nombre": "Suzanne Rindell",
+    "id_externo": "OL7173144A",
+    "año_nacimiento": null,
+    "work_count": 11,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Daniel Kahneman": {
+    "id": 340,
+    "nombre": "Daniel Kahneman",
+    "id_externo": "OL2066695A",
+    "año_nacimiento": 1934,
+    "work_count": 667,
+    "nacionalidad": "Israel",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Peter Brown": {
+    "id": 341,
+    "nombre": "Peter Brown",
+    "id_externo": "OL1388278A",
+    "año_nacimiento": 1948,
+    "work_count": 184,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Audrey Niffenegger": {
+    "id": 342,
+    "nombre": "Audrey Niffenegger",
+    "id_externo": "OL3056525A",
+    "año_nacimiento": 1963,
+    "work_count": 72,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ali Benjamin": {
+    "id": 343,
+    "nombre": "Ali Benjamin",
+    "id_externo": "OL7341477A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Deb Perelman": {
+    "id": 344,
+    "nombre": "Deb Perelman",
+    "id_externo": "OL7106680A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Edmund Morris": {
+    "id": 345,
+    "nombre": "Edmund Morris",
+    "id_externo": "OL235524A",
+    "año_nacimiento": 1940,
+    "work_count": 231,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Douglas Adams": {
+    "id": 346,
+    "nombre": "Douglas Adams",
+    "id_externo": "OL272947A",
+    "año_nacimiento": 1952,
+    "work_count": 115,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anita Diamant": {
+    "id": 347,
+    "nombre": "Anita Diamant",
+    "id_externo": "OL223753A",
+    "año_nacimiento": 1951,
+    "work_count": 66,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rick Warren": {
+    "id": 348,
+    "nombre": "Rick Warren",
+    "id_externo": "OL7485345A",
+    "año_nacimiento": 1954,
+    "work_count": 252,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Oscar Wilde": {
+    "id": 349,
+    "nombre": "Oscar Wilde",
+    "id_externo": "OL20646A",
+    "año_nacimiento": 1854,
+    "work_count": 5546,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paula McLain": {
+    "id": 350,
+    "nombre": "Paula McLain",
+    "id_externo": "OL2950778A",
+    "año_nacimiento": null,
+    "work_count": 33,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Danielle Lori": {
+    "id": 351,
+    "nombre": "Danielle Lori",
+    "id_externo": "OL9144423A",
+    "año_nacimiento": null,
+    "work_count": 9,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kristin Hannah": {
+    "id": 352,
+    "nombre": "Kristin Hannah",
+    "id_externo": "OL30522A",
+    "año_nacimiento": 1960,
+    "work_count": 132,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Amy Spalding": {
+    "id": 353,
+    "nombre": "Amy Spalding",
+    "id_externo": "OL7346608A",
+    "año_nacimiento": null,
+    "work_count": 15,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Emma McLaughlin": {
+    "id": 354,
+    "nombre": "Emma McLaughlin",
+    "id_externo": "OL1391792A",
+    "año_nacimiento": 1880,
+    "work_count": 60,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Francis Pope": {
+    "id": 355,
+    "nombre": "Francis Pope",
+    "id_externo": "OL2357206A",
+    "año_nacimiento": 1936,
+    "work_count": 215,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "James Dashner": {
+    "id": 356,
+    "nombre": "James Dashner",
+    "id_externo": "OL1514025A",
+    "año_nacimiento": 1972,
+    "work_count": 116,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Louis L'Amour": {
+    "id": 357,
+    "nombre": "Louis L'Amour",
+    "id_externo": "OL19482A",
+    "año_nacimiento": 1908,
+    "work_count": 523,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dominic Smith": {
+    "id": 358,
+    "nombre": "Dominic Smith",
+    "id_externo": "OL2820596A",
+    "año_nacimiento": 1971,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kate Hattemer": {
+    "id": 359,
+    "nombre": "Kate Hattemer",
+    "id_externo": "OL7413234A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Deutsch": {
+    "id": 360,
+    "nombre": "David Deutsch",
+    "id_externo": "OL384038A",
+    "año_nacimiento": 1756,
+    "work_count": 19,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Liane Moriarty": {
+    "id": 361,
+    "nombre": "Liane Moriarty",
+    "id_externo": "OL1436339A",
+    "año_nacimiento": 1966,
+    "work_count": 74,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Barbara Tuchman": {
+    "id": 362,
+    "nombre": "Barbara Tuchman",
+    "id_externo": "OL551291A",
+    "año_nacimiento": 1912,
+    "work_count": 58,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mary Ann Shaffer": {
+    "id": 363,
+    "nombre": "Mary Ann Shaffer",
+    "id_externo": "OL3379576A",
+    "año_nacimiento": 1934,
+    "work_count": 3,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Donna Tartt": {
+    "id": 364,
+    "nombre": "Donna Tartt",
+    "id_externo": "OL841112A",
+    "año_nacimiento": 1963,
+    "work_count": 7,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mike Carey": {
+    "id": 365,
+    "nombre": "Mike Carey",
+    "id_externo": "OL1437759A",
+    "año_nacimiento": 1959,
+    "work_count": 292,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Cinda Williams Chima": {
+    "id": 366,
+    "nombre": "Cinda Williams Chima",
+    "id_externo": "OL1435789A",
+    "año_nacimiento": 1952,
+    "work_count": 47,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Evelyn Gick": {
+    "id": 367,
+    "nombre": "Evelyn Gick",
+    "id_externo": "OL9475243A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Drew Daywalt": {
+    "id": 368,
+    "nombre": "Drew Daywalt",
+    "id_externo": "OL7237387A",
+    "año_nacimiento": 1970,
+    "work_count": 27,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Anne Sexton": {
+    "id": 369,
+    "nombre": "Anne Sexton",
+    "id_externo": "OL686634A",
+    "año_nacimiento": 1928,
+    "work_count": 77,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "J. D. Salinger": {
+    "id": 370,
+    "nombre": "J. D. Salinger",
+    "id_externo": "OL540486A",
+    "año_nacimiento": 1919,
+    "work_count": 41,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Immanuel Bourne": {
+    "id": 371,
+    "nombre": "Immanuel Bourne",
+    "id_externo": "OL4699356A",
+    "año_nacimiento": 1590,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Harold Bloom": {
+    "id": 372,
+    "nombre": "Harold Bloom",
+    "id_externo": "OL29809A",
+    "año_nacimiento": 1930,
+    "work_count": 2327,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Chad Harbach": {
+    "id": 373,
+    "nombre": "Chad Harbach",
+    "id_externo": "OL6941842A",
+    "año_nacimiento": null,
+    "work_count": 13,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julie Kagawa": {
+    "id": 374,
+    "nombre": "Julie Kagawa",
+    "id_externo": "OL6794847A",
+    "año_nacimiento": 1982,
+    "work_count": 185,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sarah Thornton": {
+    "id": 375,
+    "nombre": "Sarah Thornton",
+    "id_externo": "OL458412A",
+    "año_nacimiento": null,
+    "work_count": 21,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Carlo Rovelli": {
+    "id": 376,
+    "nombre": "Carlo Rovelli",
+    "id_externo": "OL5465670A",
+    "año_nacimiento": 1956,
+    "work_count": 46,
+    "nacionalidad": "Italy",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tatiana de Rosnay": {
+    "id": 377,
+    "nombre": "Tatiana de Rosnay",
+    "id_externo": "OL268666A",
+    "año_nacimiento": 1961,
+    "work_count": 74,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Augusten Burroughs": {
+    "id": 378,
+    "nombre": "Augusten Burroughs",
+    "id_externo": "OL1392877A",
+    "año_nacimiento": 1965,
+    "work_count": 57,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jason Fried": {
+    "id": 379,
+    "nombre": "Jason Fried",
+    "id_externo": "OL2804440A",
+    "año_nacimiento": null,
+    "work_count": 7,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jennifer Lohmann": {
+    "id": 380,
+    "nombre": "Jennifer Lohmann",
+    "id_externo": "OL7310588A",
+    "año_nacimiento": null,
+    "work_count": 18,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Liesl Shurtliff": {
+    "id": 381,
+    "nombre": "Liesl Shurtliff",
+    "id_externo": "OL7102606A",
+    "año_nacimiento": null,
+    "work_count": 17,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ernest Cline": {
+    "id": 382,
+    "nombre": "Ernest Cline",
+    "id_externo": "OL6941868A",
+    "año_nacimiento": 1972,
+    "work_count": 11,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Goldmine Reads": {
+    "id": 383,
+    "nombre": "Goldmine Reads",
+    "id_externo": "OL9353067A",
+    "año_nacimiento": null,
+    "work_count": 67,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "BookCaps Study Guides Staff": {
+    "id": 384,
+    "nombre": "BookCaps Study Guides Staff",
+    "id_externo": "OL13524430A",
+    "año_nacimiento": null,
+    "work_count": 310,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kirstin Cronn-Mills": {
+    "id": 385,
+    "nombre": "Kirstin Cronn-Mills",
+    "id_externo": "OL6463778A",
+    "año_nacimiento": 1968,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Piper Kerman": {
+    "id": 386,
+    "nombre": "Piper Kerman",
+    "id_externo": "OL7469388A",
+    "año_nacimiento": 1969,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "William S. Burroughs": {
+    "id": 387,
+    "nombre": "William S. Burroughs",
+    "id_externo": "OL30256A",
+    "año_nacimiento": 1914,
+    "work_count": 341,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Irving Stone": {
+    "id": 388,
+    "nombre": "Irving Stone",
+    "id_externo": "OL2645050A",
+    "año_nacimiento": 1903,
+    "work_count": 76,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Diana Abu-Jaber": {
+    "id": 389,
+    "nombre": "Diana Abu-Jaber",
+    "id_externo": "OL576943A",
+    "año_nacimiento": 1960,
+    "work_count": 16,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kate Atkinson": {
+    "id": 390,
+    "nombre": "Kate Atkinson",
+    "id_externo": "OL381568A",
+    "año_nacimiento": 1951,
+    "work_count": 142,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sam Harris": {
+    "id": 391,
+    "nombre": "Sam Harris",
+    "id_externo": "OL709883A",
+    "año_nacimiento": 1967,
+    "work_count": 25,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jennie Goodrich": {
+    "id": 392,
+    "nombre": "Jennie Goodrich",
+    "id_externo": "OL1656153A",
+    "año_nacimiento": 1979,
+    "work_count": 4,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Washington Irving": {
+    "id": 393,
+    "nombre": "Washington Irving",
+    "id_externo": "OL19725A",
+    "año_nacimiento": 1783,
+    "work_count": 1955,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Christopher Moore": {
+    "id": 394,
+    "nombre": "Christopher Moore",
+    "id_externo": "OL7202898A",
+    "año_nacimiento": 1957,
+    "work_count": 138,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Michael Crichton": {
+    "id": 395,
+    "nombre": "Michael Crichton",
+    "id_externo": "OL28257A",
+    "año_nacimiento": 1942,
+    "work_count": 149,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jon Krakauer": {
+    "id": 396,
+    "nombre": "Jon Krakauer",
+    "id_externo": "OL237257A",
+    "año_nacimiento": 1954,
+    "work_count": 23,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stephen Harvard": {
+    "id": 397,
+    "nombre": "Stephen Harvard",
+    "id_externo": "OL1549720A",
+    "año_nacimiento": null,
+    "work_count": 6,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Terri Blackstock": {
+    "id": 398,
+    "nombre": "Terri Blackstock",
+    "id_externo": "OL7155900A",
+    "año_nacimiento": 1957,
+    "work_count": 98,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Malala Yousafzai": {
+    "id": 399,
+    "nombre": "Malala Yousafzai",
+    "id_externo": "OL7172738A",
+    "año_nacimiento": 1997,
+    "work_count": 38,
+    "nacionalidad": "Pakistan",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Lisa Lillien": {
+    "id": 400,
+    "nombre": "Lisa Lillien",
+    "id_externo": "OL5033721A",
+    "año_nacimiento": null,
+    "work_count": 25,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mark Z. Danielewski": {
+    "id": 401,
+    "nombre": "Mark Z. Danielewski",
+    "id_externo": "OL27918A",
+    "año_nacimiento": 1966,
+    "work_count": 22,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dyckman, Ame": {
+    "id": 402,
+    "nombre": "Dyckman, Ame",
+    "id_externo": "OL7367423A",
+    "año_nacimiento": null,
+    "work_count": 28,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Amanda Sun": {
+    "id": 403,
+    "nombre": "Amanda Sun",
+    "id_externo": "OL7326919A",
+    "año_nacimiento": null,
+    "work_count": 9,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Monica Hesse": {
+    "id": 404,
+    "nombre": "Monica Hesse",
+    "id_externo": "OL7363654A",
+    "año_nacimiento": null,
+    "work_count": 15,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Speedyreads": {
+    "id": 405,
+    "nombre": "Speedyreads",
+    "id_externo": "OL13712690A",
+    "año_nacimiento": null,
+    "work_count": 33,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Christopher Paolini": {
+    "id": 406,
+    "nombre": "Christopher Paolini",
+    "id_externo": "OL1425963A",
+    "año_nacimiento": 1983,
+    "work_count": 24,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mark Cotta Vaz": {
+    "id": 407,
+    "nombre": "Mark Cotta Vaz",
+    "id_externo": "OL250494A",
+    "año_nacimiento": null,
+    "work_count": 87,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Frank Herbert": {
+    "id": 408,
+    "nombre": "Frank Herbert",
+    "id_externo": "OL79034A",
+    "año_nacimiento": 1872,
+    "work_count": 269,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Bram Stoker": {
+    "id": 409,
+    "nombre": "Bram Stoker",
+    "id_externo": "OL31727A",
+    "año_nacimiento": 1847,
+    "work_count": 805,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Karen Marie Moning": {
+    "id": 410,
+    "nombre": "Karen Marie Moning",
+    "id_externo": "OL1386032A",
+    "año_nacimiento": 1964,
+    "work_count": 103,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kevin Kwan": {
+    "id": 411,
+    "nombre": "Kevin Kwan",
+    "id_externo": "OL3279480A",
+    "año_nacimiento": 1973,
+    "work_count": 21,
+    "nacionalidad": "Singapore",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Melanie Conklin": {
+    "id": 412,
+    "nombre": "Melanie Conklin",
+    "id_externo": "OL7537527A",
+    "año_nacimiento": null,
+    "work_count": 5,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Carl Sagan": {
+    "id": 413,
+    "nombre": "Carl Sagan",
+    "id_externo": "OL450295A",
+    "año_nacimiento": 1934,
+    "work_count": 67,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sigmund Freud": {
+    "id": 414,
+    "nombre": "Sigmund Freud",
+    "id_externo": "OL108452A",
+    "año_nacimiento": 1856,
+    "work_count": 2007,
+    "nacionalidad": "Austrian Empire",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Rowan Black": {
+    "id": 415,
+    "nombre": "Rowan Black",
+    "id_externo": "OL7550898A",
+    "año_nacimiento": null,
+    "work_count": 120,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Carter Burwell": {
+    "id": 416,
+    "nombre": "Carter Burwell",
+    "id_externo": "OL6788699A",
+    "año_nacimiento": 1768,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Cheryl Strayed": {
+    "id": 417,
+    "nombre": "Cheryl Strayed",
+    "id_externo": "OL1426174A",
+    "año_nacimiento": 1968,
+    "work_count": 20,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Yana Toboso": {
+    "id": 418,
+    "nombre": "Yana Toboso",
+    "id_externo": "OL6811111A",
+    "año_nacimiento": 1984,
+    "work_count": 165,
+    "nacionalidad": "Japan",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ruta Sepetys": {
+    "id": 419,
+    "nombre": "Ruta Sepetys",
+    "id_externo": "OL6776575A",
+    "año_nacimiento": 1967,
+    "work_count": 27,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Seamus Heaney": {
+    "id": 420,
+    "nombre": "Seamus Heaney",
+    "id_externo": "OL217115A",
+    "año_nacimiento": 1939,
+    "work_count": 378,
+    "nacionalidad": "Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Svetlana Chmakova": {
+    "id": 421,
+    "nombre": "Svetlana Chmakova",
+    "id_externo": "OL6582814A",
+    "año_nacimiento": 1979,
+    "work_count": 31,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Frank McCourt": {
+    "id": 422,
+    "nombre": "Frank McCourt",
+    "id_externo": "OL26363A",
+    "año_nacimiento": 1930,
+    "work_count": 84,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Frans de Waal": {
+    "id": 423,
+    "nombre": "Frans de Waal",
+    "id_externo": "OL2628905A",
+    "año_nacimiento": 1948,
+    "work_count": 26,
+    "nacionalidad": "Kingdom of the Netherlands",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Nancy Garden": {
+    "id": 424,
+    "nombre": "Nancy Garden",
+    "id_externo": "OL33536A",
+    "año_nacimiento": 1938,
+    "work_count": 45,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Agatha Christie": {
+    "id": 425,
+    "nombre": "Agatha Christie",
+    "id_externo": "OL27695A",
+    "año_nacimiento": 1890,
+    "work_count": 1205,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jennifer Egan": {
+    "id": 426,
+    "nombre": "Jennifer Egan",
+    "id_externo": "OL451020A",
+    "año_nacimiento": 1962,
+    "work_count": 19,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dave Eggers": {
+    "id": 427,
+    "nombre": "Dave Eggers",
+    "id_externo": "OL32722A",
+    "año_nacimiento": 1970,
+    "work_count": 210,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Christina G. Hibbert": {
+    "id": 428,
+    "nombre": "Christina G. Hibbert",
+    "id_externo": "OL7599737A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Julian Barnes": {
+    "id": 429,
+    "nombre": "Julian Barnes",
+    "id_externo": "OL238796A",
+    "año_nacimiento": 1946,
+    "work_count": 342,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alain De Botton": {
+    "id": 430,
+    "nombre": "Alain De Botton",
+    "id_externo": "OL32383A",
+    "año_nacimiento": 1969,
+    "work_count": 230,
+    "nacionalidad": "Switzerland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "wattpad.com": {
+    "id": 431,
+    "nombre": "wattpad.com",
+    "id_externo": "OL14051577A",
+    "año_nacimiento": null,
+    "work_count": 87,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Hanya Yanagihara": {
+    "id": 432,
+    "nombre": "Hanya Yanagihara",
+    "id_externo": "OL9325164A",
+    "año_nacimiento": 1974,
+    "work_count": 15,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sharon Hurley": {
+    "id": 433,
+    "nombre": "Sharon Hurley",
+    "id_externo": "OL11400431A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Helen Macdonald": {
+    "id": 434,
+    "nombre": "Helen Macdonald",
+    "id_externo": "OL3047207A",
+    "año_nacimiento": 1970,
+    "work_count": 11,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Zoe Sugg": {
+    "id": 435,
+    "nombre": "Zoe Sugg",
+    "id_externo": "OL7358064A",
+    "año_nacimiento": 1990,
+    "work_count": 13,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ann Howard Creel": {
+    "id": 436,
+    "nombre": "Ann Howard Creel",
+    "id_externo": "OL24999A",
+    "año_nacimiento": null,
+    "work_count": 23,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Nicole Fiorina": {
+    "id": 437,
+    "nombre": "Nicole Fiorina",
+    "id_externo": "OL8303375A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Berger": {
+    "id": 438,
+    "nombre": "John Berger",
+    "id_externo": "OL2822822A",
+    "año_nacimiento": 1926,
+    "work_count": 380,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "樋野 まつり": {
+    "id": 439,
+    "nombre": "樋野 まつり",
+    "id_externo": "OL2993116A",
+    "año_nacimiento": null,
+    "work_count": 86,
+    "nacionalidad": "Japan",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Chloe Neill": {
+    "id": 440,
+    "nombre": "Chloe Neill",
+    "id_externo": "OL6508428A",
+    "año_nacimiento": null,
+    "work_count": 87,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "J. Simon Harris": {
+    "id": 441,
+    "nombre": "J. Simon Harris",
+    "id_externo": "OL11172941A",
+    "año_nacimiento": null,
+    "work_count": 1,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Kyun Hŏ": {
+    "id": 442,
+    "nombre": "Kyun Hŏ",
+    "id_externo": "OL1326611A",
+    "año_nacimiento": 1569,
+    "work_count": 35,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "A. S. A. Harrison": {
+    "id": 443,
+    "nombre": "A. S. A. Harrison",
+    "id_externo": "OL2015434A",
+    "año_nacimiento": 1822,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Ellin Carsta": {
+    "id": 444,
+    "nombre": "Ellin Carsta",
+    "id_externo": "OL7663756A",
+    "año_nacimiento": null,
+    "work_count": 26,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Scott Lynch": {
+    "id": 445,
+    "nombre": "Scott Lynch",
+    "id_externo": "OL2787719A",
+    "año_nacimiento": 1978,
+    "work_count": 47,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Όμηρος": {
+    "id": 446,
+    "nombre": "Όμηρος",
+    "id_externo": "OL18404A",
+    "año_nacimiento": null,
+    "work_count": 1928,
+    "nacionalidad": "Ionian League",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Alexander McCall Smith": {
+    "id": 447,
+    "nombre": "Alexander McCall Smith",
+    "id_externo": "OL336504A",
+    "año_nacimiento": 1948,
+    "work_count": 246,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Thomas Aquinas": {
+    "id": 448,
+    "nombre": "Thomas Aquinas",
+    "id_externo": "OL38887A",
+    "año_nacimiento": 1225,
+    "work_count": 1984,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Thomas Barichella": {
+    "id": 449,
+    "nombre": "Thomas Barichella",
+    "id_externo": "OL7317905A",
+    "año_nacimiento": null,
+    "work_count": 3,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Paul Pen": {
+    "id": 450,
+    "nombre": "Paul Pen",
+    "id_externo": "OL7415122A",
+    "año_nacimiento": null,
+    "work_count": 11,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jesse Andrews": {
+    "id": 451,
+    "nombre": "Jesse Andrews",
+    "id_externo": "OL7018805A",
+    "año_nacimiento": null,
+    "work_count": 14,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Croft, Kathryn (Novelist)": {
+    "id": 452,
+    "nombre": "Croft, Kathryn (Novelist)",
+    "id_externo": "OL7613361A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Helen Fielding": {
+    "id": 453,
+    "nombre": "Helen Fielding",
+    "id_externo": "OL38952A",
+    "año_nacimiento": 1958,
+    "work_count": 38,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Art Spiegelman": {
+    "id": 454,
+    "nombre": "Art Spiegelman",
+    "id_externo": "OL250856A",
+    "año_nacimiento": 1948,
+    "work_count": 53,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "David Boyle": {
+    "id": 455,
+    "nombre": "David Boyle",
+    "id_externo": "OL994155A",
+    "año_nacimiento": 1958,
+    "work_count": 69,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Juan Mascaró": {
+    "id": 456,
+    "nombre": "Juan Mascaró",
+    "id_externo": "OL5821010A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Jane Lotter": {
+    "id": 457,
+    "nombre": "Jane Lotter",
+    "id_externo": "OL9160649A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Sarah Alexander": {
+    "id": 458,
+    "nombre": "Sarah Alexander",
+    "id_externo": "OL4994097A",
+    "año_nacimiento": 1809,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Cael Percy": {
+    "id": 459,
+    "nombre": "Cael Percy",
+    "id_externo": "OL14614076A",
+    "año_nacimiento": null,
+    "work_count": 2,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Tahereh Mafi": {
+    "id": 460,
+    "nombre": "Tahereh Mafi",
+    "id_externo": "OL6964763A",
+    "año_nacimiento": 1988,
+    "work_count": 63,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Karen Robards": {
+    "id": 461,
+    "nombre": "Karen Robards",
+    "id_externo": "OL22260A",
+    "año_nacimiento": 1954,
+    "work_count": 252,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Faith Hunter": {
+    "id": 462,
+    "nombre": "Faith Hunter",
+    "id_externo": "OL2726134A",
+    "año_nacimiento": null,
+    "work_count": 71,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mariana Zapata": {
+    "id": 463,
+    "nombre": "Mariana Zapata",
+    "id_externo": "OL7940797A",
+    "año_nacimiento": null,
+    "work_count": 18,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Milton": {
+    "id": 464,
+    "nombre": "John Milton",
+    "id_externo": "OL68333A",
+    "año_nacimiento": 1608,
+    "work_count": 6648,
+    "nacionalidad": "Kingdom of England",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Brian K. Vaughan": {
+    "id": 465,
+    "nombre": "Brian K. Vaughan",
+    "id_externo": "OL1399650A",
+    "año_nacimiento": 1976,
+    "work_count": 300,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Bisco Hatori": {
+    "id": 466,
+    "nombre": "Bisco Hatori",
+    "id_externo": "OL2993097A",
+    "año_nacimiento": null,
+    "work_count": 60,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Dannika Dark": {
+    "id": 467,
+    "nombre": "Dannika Dark",
+    "id_externo": "OL7477459A",
+    "año_nacimiento": null,
+    "work_count": 29,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Daily": {
+    "id": 468,
+    "nombre": "Daily",
+    "id_externo": "OL2674833A",
+    "año_nacimiento": 1944,
+    "work_count": 1066,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "John Steinbeck": {
+    "id": 469,
+    "nombre": "John Steinbeck",
+    "id_externo": "OL25788A",
+    "año_nacimiento": 1902,
+    "work_count": 309,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mona Hanna": {
+    "id": 470,
+    "nombre": "Mona Hanna",
+    "id_externo": "OL14283103A",
+    "año_nacimiento": null,
+    "work_count": 12,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Marcus Aurelius": {
+    "id": 471,
+    "nombre": "Marcus Aurelius",
+    "id_externo": "OL133986A",
+    "año_nacimiento": null,
+    "work_count": 480,
+    "nacionalidad": "Ancient Rome",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Roald Dahl": {
+    "id": 472,
+    "nombre": "Roald Dahl",
+    "id_externo": "OL34184A",
+    "año_nacimiento": 1916,
+    "work_count": 750,
+    "nacionalidad": "Norway",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Simone St. James": {
+    "id": 473,
+    "nombre": "Simone St. James",
+    "id_externo": "OL6992104A",
+    "año_nacimiento": null,
+    "work_count": 16,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "William Golding": {
+    "id": 474,
+    "nombre": "William Golding",
+    "id_externo": "OL335424A",
+    "año_nacimiento": 1911,
+    "work_count": 115,
+    "nacionalidad": "United Kingdom",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "J. Ryan Stradal": {
+    "id": 475,
+    "nombre": "J. Ryan Stradal",
+    "id_externo": "OL7290291A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Charlotte Brontë": {
+    "id": 476,
+    "nombre": "Charlotte Brontë",
+    "id_externo": "OL113362A",
+    "año_nacimiento": 1816,
+    "work_count": 1136,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Stacy Horn": {
+    "id": 477,
+    "nombre": "Stacy Horn",
+    "id_externo": "OL386901A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Mary Shelley": {
+    "id": 478,
+    "nombre": "Mary Shelley",
+    "id_externo": "OL25342A",
+    "año_nacimiento": 1797,
+    "work_count": 683,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Elizabeth Gilbert": {
+    "id": 479,
+    "nombre": "Elizabeth Gilbert",
+    "id_externo": "OL30835A",
+    "año_nacimiento": 1969,
+    "work_count": 47,
+    "nacionalidad": "United States",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Susan Peirce Thompson": {
+    "id": 480,
+    "nombre": "Susan Peirce Thompson",
+    "id_externo": "OL7613580A",
+    "año_nacimiento": null,
+    "work_count": 8,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Friedrich Nietzsche": {
+    "id": 481,
+    "nombre": "Friedrich Nietzsche",
+    "id_externo": "OL20157A",
+    "año_nacimiento": 1844,
+    "work_count": 3655,
+    "nacionalidad": "Kingdom of Prussia",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Lewis Carroll": {
+    "id": 482,
+    "nombre": "Lewis Carroll",
+    "id_externo": "OL22098A",
+    "año_nacimiento": 1832,
+    "work_count": 2655,
+    "nacionalidad": "United Kingdom of Great Britain and Ireland",
+    "api_source": "OpenLibrary + Wikidata"
+  },
+  "Patricia Schultz": {
+    "id": 483,
+    "nombre": "Patricia Schultz",
+    "id_externo": "OL2625971A",
+    "año_nacimiento": null,
+    "work_count": 62,
+    "nacionalidad": null,
+    "api_source": "OpenLibrary + Wikidata"
+  }
+}
